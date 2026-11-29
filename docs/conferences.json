@@ -1,114 +1,7 @@
 {
- "updated": "2026-11-28",
- "count": 524,
+ "updated": "2026-11-29",
+ "count": 522,
  "conferences": [
-  {
-   "name": "FOSS for All Conference",
-   "url": "https://2026.fossforall.org",
-   "category": "industry",
-   "source": "confs.tech",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "location": "Seoul, South Korea",
-   "country": "South Korea",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "networking",
-    "opensource"
-   ],
-   "rank": "",
-   "notes": "",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "foss-for-all-conference-2026",
-   "region": "Asia",
-   "state": ""
-  },
-  {
-   "name": "HackEPS",
-   "url": "https://hackeps.dev/",
-   "category": "hackathon",
-   "source": "mlh",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "location": "Lleida, Lleida, Spain",
-   "country": "Spain",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "In-person",
-    "MLH"
-   ],
-   "rank": "",
-   "notes": "",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "hackeps-2026",
-   "region": "Europe",
-   "state": ""
-  },
-  {
-   "name": "HackSheffield11",
-   "url": "https://hacksheffield.uk",
-   "category": "hackathon",
-   "source": "mlh",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "location": "Sheffield, South Yorkshire",
-   "country": "United Kingdom",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "In-person",
-    "Software",
-    "MLH"
-   ],
-   "rank": "",
-   "notes": "",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "hacksheffield11-2026",
-   "region": "Europe",
-   "state": ""
-  },
-  {
-   "name": "HACKRISE'26 ",
-   "url": "https://hackrise-26.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-11-29",
-   "end": "2027-01-31",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "DevOps",
-    "Machine Learning/AI",
-    "₹ 1,000 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by Mulearn MBCCET ",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "hackrise-26-2026",
-   "region": "Online",
-   "state": ""
-  },
   {
    "name": "The Dawn of Superintelligence | Kaya AI Grand Challenge ",
    "url": "https://kaya-ai-grand-challenge.devpost.com/",
@@ -1087,6 +980,33 @@
    "id": "revolution-2026",
    "region": "North America",
    "state": ""
+  },
+  {
+   "name": "Sapiens: A hackathon for human intelligence",
+   "url": "https://sapiens-hackathon.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "location": "San Francisco, CA (Entrepreneurs First)",
+   "country": "United States",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Beginner Friendly",
+    "Education"
+   ],
+   "rank": "",
+   "notes": "Hosted by Entrepreneurs First & 529 Labs",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-11-29",
+   "id": "sapiens-a-hackathon-for-human-intelligence-2026",
+   "region": "North America",
+   "state": "California"
   },
   {
    "name": "Hackstead: Winterfest",
@@ -3492,7 +3412,8 @@
    "topics": [
     "Online",
     "AR/VR",
-    "Machine Learning/AI"
+    "Machine Learning/AI",
+    "$2,000 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by BurHacks",
@@ -10399,6 +10320,31 @@
    "first_seen": "2026-11-07",
    "id": "icdcs-2027",
    "region": "Oceania",
+   "state": ""
+  },
+  {
+   "name": "SAT 2027",
+   "url": "https://satisfiability.org/SAT27/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-07-05",
+   "end": "2027-07-09",
+   "location": "Barcelona, Spain",
+   "country": "Spain",
+   "online": false,
+   "deadline": "2027-02-22",
+   "deadline_label": "Paper",
+   "deadline_url": "",
+   "topics": [
+    "Theory"
+   ],
+   "rank": "CCF B · CORE A",
+   "notes": "International Conference on Theory and Applications of Satisfiability Testing",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-11-29",
+   "id": "sat-2027",
+   "region": "Europe",
    "state": ""
   },
   {
