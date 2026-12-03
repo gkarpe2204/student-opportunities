@@ -1,107 +1,7 @@
 {
- "updated": "2026-12-02",
- "count": 523,
+ "updated": "2026-12-03",
+ "count": 525,
  "conferences": [
-  {
-   "name": "Oh My Hack",
-   "url": "https://omhconf.pl",
-   "category": "industry",
-   "source": "confs.tech",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "location": "Warsaw, Poland",
-   "country": "Poland",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "security"
-   ],
-   "rank": "",
-   "notes": "",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-16",
-   "id": "oh-my-hack-2026",
-   "region": "Europe",
-   "state": ""
-  },
-  {
-   "name": "SETTA 2026",
-   "url": "https://www.setta2026.sg/",
-   "category": "academic",
-   "source": "ccfddl",
-   "start": "2026-12-02",
-   "end": "2026-12-04",
-   "location": "Singapore",
-   "country": "Singapore",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Theory"
-   ],
-   "rank": "CCF C",
-   "notes": "Symposium on Dependable Software Engineering: Theories, Tools and Applications",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "setta-2026",
-   "region": "Asia",
-   "state": ""
-  },
-  {
-   "name": "Tech Leader Summit",
-   "url": "https://techleadersummit.io",
-   "category": "industry",
-   "source": "confs.tech",
-   "start": "2026-12-02",
-   "end": "2026-12-04",
-   "location": "Clearwater, FL, U.S.A.",
-   "country": "United States",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "leadership"
-   ],
-   "rank": "",
-   "notes": "",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "tech-leader-summit-2026",
-   "region": "North America",
-   "state": "Florida"
-  },
-  {
-   "name": "WiCON 2026",
-   "url": "https://wicon.eai-conferences.org/2026/",
-   "category": "academic",
-   "source": "ccfddl",
-   "start": "2026-12-02",
-   "end": "2026-12-04",
-   "location": "Bratislava, Slovakia (Hybrid)",
-   "country": "Slovakia",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Networking"
-   ],
-   "rank": "",
-   "notes": "International Wireless Internet Conference",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "wicon-2026",
-   "region": "Europe",
-   "state": ""
-  },
   {
    "name": "Write the Docs Australia",
    "url": "https://www.writethedocs.org/conf/australia/2026",
@@ -158,7 +58,7 @@
    "category": "hackathon",
    "source": "devpost",
    "start": "2026-12-04",
-   "end": "2026-12-11",
+   "end": "2026-12-24",
    "location": "",
    "country": "Online",
    "online": true,
@@ -387,6 +287,33 @@
    "state": "Minnesota"
   },
   {
+   "name": "Hack the Ridge 2026",
+   "url": "https://hack-the-ridge-2026.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "location": "Oakville, ON L6H 5M1, Canada (Iroquois Ridge Highschool)",
+   "country": "Canada",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Beginner Friendly",
+    "Design"
+   ],
+   "rank": "",
+   "notes": "Hosted by Hack The Ridge",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-03",
+   "id": "hack-the-ridge-2026",
+   "region": "North America",
+   "state": ""
+  },
+  {
    "name": "HackSussex GameJam 2026",
    "url": "https://hacksussex-gamejam-2026.devpost.com/",
    "category": "hackathon",
@@ -438,33 +365,6 @@
    "id": "revolution-2026",
    "region": "North America",
    "state": ""
-  },
-  {
-   "name": "Sapiens: A hackathon for human intelligence",
-   "url": "https://sapiens-hackathon.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "location": "San Francisco, CA (Entrepreneurs First)",
-   "country": "United States",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "In-person",
-    "Beginner Friendly",
-    "Education"
-   ],
-   "rank": "",
-   "notes": "Hosted by Entrepreneurs First & 529 Labs",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-29",
-   "id": "sapiens-a-hackathon-for-human-intelligence-2026",
-   "region": "North America",
-   "state": "California"
   },
   {
    "name": "Westlake_Chaparrals_Hack",
@@ -671,34 +571,6 @@
    "first_seen": "2026-11-07",
    "id": "conext-2026",
    "region": "Europe",
-   "state": ""
-  },
-  {
-   "name": "Econet E-Novate Hackathon 2026",
-   "url": "https://econet-e-novate-hackathon-2026.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-07",
-   "end": "2026-12-09",
-   "location": "Harare, Zimbabwe (Rainbow Towers, Harare)",
-   "country": "Zimbabwe",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "In-person",
-    "Education",
-    "Fintech",
-    "$15,000 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by Econet Wireless Zimbabwe",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-02",
-   "id": "econet-e-novate-hackathon-2026",
-   "region": "Other",
    "state": ""
   },
   {
@@ -1056,7 +928,7 @@
     "Online",
     "Education",
     "Beginner Friendly",
-    "$3,260 in prizes"
+    "$2,720 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by ryze",
@@ -1373,6 +1245,33 @@
    "dates_auto": false,
    "first_seen": "2026-11-07",
    "id": "ai-for-developers-2026",
+   "region": "Online",
+   "state": ""
+  },
+  {
+   "name": "hack55",
+   "url": "https://hack55.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2026-12-18",
+   "end": "2026-12-21",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Beginner Friendly",
+    "Social Good"
+   ],
+   "rank": "",
+   "notes": "Hosted by hack55",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-03",
+   "id": "hack55-2026",
    "region": "Online",
    "state": ""
   },
@@ -1772,6 +1671,34 @@
    "dates_auto": false,
    "first_seen": "2026-11-24",
    "id": "steel-city-codes-healthcare-hackathon-2027",
+   "region": "Online",
+   "state": ""
+  },
+  {
+   "name": "FrostByte",
+   "url": "https://frost-byte.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-02",
+   "end": "2027-01-10",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Health",
+    "Machine Learning/AI",
+    "$500 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by Vraelis",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-03",
+   "id": "frostbyte-2027",
    "region": "Online",
    "state": ""
   },
@@ -2863,6 +2790,34 @@
    "state": ""
   },
   {
+   "name": "QHacks",
+   "url": "https://qhacks.io",
+   "category": "hackathon",
+   "source": "mlh",
+   "start": "2027-01-29",
+   "end": "2027-01-31",
+   "location": "Kingston, Ontario",
+   "country": "Canada",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Software",
+    "Hardware",
+    "MLH"
+   ],
+   "rank": "",
+   "notes": "",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-03",
+   "id": "qhacks-2027",
+   "region": "North America",
+   "state": ""
+  },
+  {
    "name": "Code for Change",
    "url": "https://code-4-change.com/",
    "category": "hackathon",
@@ -2970,6 +2925,38 @@
    "first_seen": "2026-12-02",
    "id": "leedshack-2027",
    "region": "Europe",
+   "state": ""
+  },
+  {
+   "name": "Makeathon 9.0",
+   "url": "https://makeathon9.mlsctiet.com/",
+   "category": "hackathon",
+   "source": "mlh",
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "location": "Patiala, Punjab",
+   "country": "India",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Software",
+    "Hardware",
+    "AI",
+    "Healthcare",
+    "Beginner",
+    "Cybersecurity",
+    "MLH"
+   ],
+   "rank": "",
+   "notes": "",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-03",
+   "id": "makeathon-9-0-2027",
+   "region": "Asia",
    "state": ""
   },
   {
@@ -3176,7 +3163,7 @@
     "Online",
     "AR/VR",
     "Machine Learning/AI",
-    "$2,000 in prizes"
+    "$2,090 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by BurHacks",
@@ -3427,7 +3414,7 @@
    "state": "Rhode Island"
   },
   {
-   "name": "Hack_NCState",
+   "name": "Hack_NCState 2027",
    "url": "https://hackncstate.org/",
    "category": "hackathon",
    "source": "mlh",
@@ -4085,6 +4072,34 @@
    "id": "ticket-to-hack-uva-2027",
    "region": "North America",
    "state": "Virginia"
+  },
+  {
+   "name": "ATM: Agents, Trust & Money | Agentic Payments Hackathon Toronto 2.0",
+   "url": "https://atmhackathon.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-02-21",
+   "end": "2027-02-28",
+   "location": "Toronto, ON M5H 2W9, Canada (Highline Beta Hub)",
+   "country": "Canada",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Blockchain",
+    "Fintech",
+    "$CAD 2,223 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by Caitlin Carter",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-03",
+   "id": "atm-agents-trust-money-agentic-payments-hackathon-toronto-2-0-2027",
+   "region": "North America",
+   "state": ""
   },
   {
    "name": "FAST 2027",
@@ -6837,8 +6852,8 @@
    "location": "Amsterdam, Netherlands",
    "country": "Netherlands",
    "online": false,
-   "deadline": null,
-   "deadline_label": "",
+   "deadline": "2026-12-15",
+   "deadline_label": "Paper",
    "deadline_url": "",
    "topics": [
     "AI/ML"
@@ -7209,34 +7224,6 @@
    "id": "bearhacks-2027",
    "region": "North America",
    "state": ""
-  },
-  {
-   "name": "Desert Dev Lab 2027",
-   "url": "https://desert-dev-lab-2027.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2027-04-24",
-   "end": "2027-04-25",
-   "location": "Albuquerque, NM",
-   "country": "United States",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "In-person",
-    "Beginner Friendly",
-    "Health",
-    "$1,000 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by NM Tech Talks",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "desert-dev-lab-2027",
-   "region": "North America",
-   "state": "New Mexico"
   },
   {
    "name": "ICPC 2027",
@@ -8579,8 +8566,8 @@
    "location": "Stuttgart, Germany",
    "country": "Germany",
    "online": false,
-   "deadline": "2026-12-02",
-   "deadline_label": "Paper",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "",
    "topics": [
     "Graphics/Multimedia"
@@ -9764,8 +9751,8 @@
    "location": "Bengaluru, India",
    "country": "India",
    "online": false,
-   "deadline": "2026-12-02",
-   "deadline_label": "Paper",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "",
    "topics": [
     "Theory"
@@ -9889,8 +9876,8 @@
    "location": "Berlin, Germany",
    "country": "Germany",
    "online": false,
-   "deadline": "2026-12-02",
-   "deadline_label": "Paper",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "",
    "topics": [
     "Security"
@@ -10264,8 +10251,8 @@
    "location": "Madrid, Spain",
    "country": "Spain",
    "online": false,
-   "deadline": "2026-12-02",
-   "deadline_label": "Paper",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "",
    "topics": [
     "Security"
@@ -10439,8 +10426,8 @@
    "location": "London, United Kingdom",
    "country": "United Kingdom",
    "online": false,
-   "deadline": null,
-   "deadline_label": "",
+   "deadline": "2026-12-15",
+   "deadline_label": "Paper",
    "deadline_url": "",
    "topics": [
     "Interdisciplinary"
@@ -11414,8 +11401,8 @@
    "location": "Amsterdam, Netherlands",
    "country": "Netherlands",
    "online": false,
-   "deadline": null,
-   "deadline_label": "",
+   "deadline": "2026-12-15",
+   "deadline_label": "Paper",
    "deadline_url": "",
    "topics": [
     "AI/ML"
@@ -11963,6 +11950,31 @@
    "state": "Washington"
   },
   {
+   "name": "PG 2027",
+   "url": "https://pacificgraphics2027.github.io/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-10-10",
+   "end": "2027-10-13",
+   "location": "Hong Kong, China",
+   "country": "China",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Graphics/Multimedia"
+   ],
+   "rank": "CCF B",
+   "notes": "Pacific Graphics, The Pacific Conference on Computer Graphics and Applications",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-03",
+   "id": "pg-2027",
+   "region": "Asia",
+   "state": ""
+  },
+  {
    "name": "CCS 2027",
    "url": "https://www.sigsac.org/ccs/CCS2027/",
    "category": "academic",
@@ -12061,6 +12073,31 @@
    "id": "aises-national-conference-2027",
    "region": "North America",
    "state": "Colorado"
+  },
+  {
+   "name": "FTC 2027",
+   "url": "https://saiconference.com/FTC",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-10-14",
+   "end": "2027-10-15",
+   "location": "Nice, France",
+   "country": "France",
+   "online": false,
+   "deadline": "2026-12-15",
+   "deadline_label": "Paper",
+   "deadline_url": "",
+   "topics": [
+    "Interdisciplinary"
+   ],
+   "rank": "",
+   "notes": "Future Technologies Conference",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-03",
+   "id": "ftc-2027",
+   "region": "Europe",
+   "state": ""
   },
   {
    "name": "SecureComm 2027",
@@ -12442,6 +12479,31 @@
    "id": "w-jax-2027",
    "region": "Europe",
    "state": ""
+  },
+  {
+   "name": "SC 2027",
+   "url": "https://sc27.supercomputing.org/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-11-14",
+   "end": "2027-11-19",
+   "location": "Denver, Colorado, USA",
+   "country": "United States",
+   "online": false,
+   "deadline": "2027-04-01",
+   "deadline_label": "Paper",
+   "deadline_url": "",
+   "topics": [
+    "Systems/Architecture"
+   ],
+   "rank": "CCF A · CORE A",
+   "notes": "International Conference for High Performance Computing, Networking, Storage, and Analysis",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-03",
+   "id": "sc-2027",
+   "region": "North America",
+   "state": "Colorado"
   },
   {
    "name": "ICDM 2027",

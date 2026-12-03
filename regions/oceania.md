@@ -1,8 +1,8 @@
 # 🌍 Student opportunities — Oceania
 
-11 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (204) · [Latin America & Caribbean](latin-america-caribbean.md) (10) · [Europe](europe.md) (153) · [Asia](asia.md) (76) · [Middle East & Africa](middle-east-africa.md) (6) · [Oceania](oceania.md) (11) · [Online](online.md) (42) · [Location TBA](location-tba.md) (19) · [Other](other.md) (2)
+11 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (205) · [Latin America & Caribbean](latin-america-caribbean.md) (10) · [Europe](europe.md) (152) · [Asia](asia.md) (77) · [Middle East & Africa](middle-east-africa.md) (6) · [Oceania](oceania.md) (11) · [Online](online.md) (44) · [Location TBA](location-tba.md) (19) · [Other](other.md) (1)
 
-_Last updated: December 2, 2026_
+_Last updated: December 3, 2026_
 
 ## 🖥️ CS & Tech Student Conferences
 
@@ -19,7 +19,7 @@ _Last updated: December 2, 2026_
 | **[IEEE VR 2027](https://ieeevr.org/2027/)** | Graphics/Multimedia | CCF A · CORE A* | Feb 27 – Mar 3, 2027 | Melbourne, Australia | — |
 | **[CSCWD 2027](https://cscwd2027.dailyeliteevents.com.au/)** | HCI | CCF C · CORE C | May 26–28, 2027 | Brisbane, Australia | — |
 | **[MDM 2027](https://mdm2027.github.io/index.html)** | Databases/Data Mining | CCF C · CORE B | Jun 28 – Jul 1, 2027 | Hamilton, New Zealand | Paper: Jan 25 |
-| **[PAKDD 2027](https://www.pakdd2027.org/)** | Databases/Data Mining | CCF C · CORE B | Jun 29 – Jul 2, 2027 | Wellington, New Zealand | Paper: Dec 4 ⏰ 2d |
+| **[PAKDD 2027](https://www.pakdd2027.org/)** | Databases/Data Mining | CCF C · CORE B | Jun 29 – Jul 2, 2027 | Wellington, New Zealand | Paper: Dec 4 ⏰ 1d |
 | **[CGI 2027](https://cgs-network.org/cgi27/)** | Graphics/Multimedia | CCF C · CORE C | Jul 5–9, 2027 | Cairns, Australia | Paper: Apr 21 |
 | **[ICDCS 2027](https://icdcs2027.icdcs.org/)** | Systems/Architecture | CCF B · CORE A | Jul 5–8, 2027 | Melbourne, Australia | Paper: Jan 13 |
 | **[ACISP 2027](https://acisp.org/)** | Security | CCF C | Jul 7–10, 2027 | Melbourne, Australia | Paper: Mar 1 |
