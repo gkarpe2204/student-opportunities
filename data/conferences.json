@@ -1,32 +1,7 @@
 {
- "updated": "2026-12-03",
- "count": 525,
+ "updated": "2026-12-04",
+ "count": 530,
  "conferences": [
-  {
-   "name": "Write the Docs Australia",
-   "url": "https://www.writethedocs.org/conf/australia/2026",
-   "category": "industry",
-   "source": "confs.tech",
-   "start": "2026-12-03",
-   "end": "2026-12-04",
-   "location": "Melbourne, Australia",
-   "country": "Australia",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "https://www.writethedocs.org/conf/australia/2026/cfp",
-   "topics": [
-    "tech-comm"
-   ],
-   "rank": "",
-   "notes": "",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "write-the-docs-australia-2026",
-   "region": "Oceania",
-   "state": ""
-  },
   {
    "name": "AI Coding Summit Berlin Edition",
    "url": "https://aicodingsummit.com/berlin",
@@ -50,33 +25,6 @@
    "first_seen": "2026-11-07",
    "id": "ai-coding-summit-berlin-edition-2026",
    "region": "Europe",
-   "state": ""
-  },
-  {
-   "name": "FRONTIER//26",
-   "url": "https://frontier26.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-04",
-   "end": "2026-12-24",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Machine Learning/AI",
-    "Beginner Friendly"
-   ],
-   "rank": "",
-   "notes": "Hosted by LoveHack",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-12",
-   "id": "frontier-26-2026",
-   "region": "Online",
    "state": ""
   },
   {
@@ -179,34 +127,6 @@
    "first_seen": "2026-11-07",
    "id": "react-day-berlin-2026",
    "region": "Europe",
-   "state": ""
-  },
-  {
-   "name": "Zero-G Hacks",
-   "url": "https://zero-g-hacks.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-04",
-   "end": "2026-12-07",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Beginner Friendly",
-    "Design",
-    "$120 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by Zero-G CAD",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-23",
-   "id": "zero-g-hacks-2026",
-   "region": "Online",
    "state": ""
   },
   {
@@ -337,6 +257,33 @@
    "first_seen": "2026-11-07",
    "id": "hacksussex-gamejam-2026",
    "region": "Europe",
+   "state": ""
+  },
+  {
+   "name": "northstar",
+   "url": "https://northstar.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "location": "Vancouver, BC V6B 0P7, Canada (DCTRL)",
+   "country": "Canada",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Beginner Friendly",
+    "Design"
+   ],
+   "rank": "",
+   "notes": "Hosted by northstar*",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-04",
+   "id": "northstar-2026",
+   "region": "North America",
    "state": ""
   },
   {
@@ -596,6 +543,34 @@
    "first_seen": "2026-11-07",
    "id": "globecom-2026",
    "region": "Asia",
+   "state": ""
+  },
+  {
+   "name": "Hack4Service: AcessHack",
+   "url": "https://hack4service-neurohack.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2026-12-07",
+   "end": "2026-12-18",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Design",
+    "Education",
+    "$35 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by Hack4Service",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-04",
+   "id": "hack4service-acesshack-2026",
+   "region": "Online",
    "state": ""
   },
   {
@@ -1514,6 +1489,34 @@
    "state": ""
   },
   {
+   "name": "ForgeHacks December 2026",
+   "url": "https://forgehacks-december-2026.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2026-12-20",
+   "end": "2026-12-27",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "$11,808 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by ForgeHacks",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-04",
+   "id": "forgehacks-december-2026",
+   "region": "Online",
+   "state": ""
+  },
+  {
    "name": "ISPA 2026",
    "url": "https://ieee-ai-for-science.org/2026/ispa/",
    "category": "academic",
@@ -1564,6 +1567,34 @@
    "first_seen": "2026-11-07",
    "id": "evensonarisnord-2026",
    "region": "Online",
+   "state": ""
+  },
+  {
+   "name": "Interloop AI Hackathon",
+   "url": "https://interloop-ai-hackathon.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-01",
+   "end": "2027-01-07",
+   "location": "New Delhi, Delhi, India (Delhi NCR)",
+   "country": "India",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Cybersecurity",
+    "E-commerce/Retail",
+    "₹ 100,000 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by Interloop Consulting",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-04",
+   "id": "interloop-ai-hackathon-2027",
+   "region": "Asia",
    "state": ""
   },
   {
@@ -1680,7 +1711,7 @@
    "category": "hackathon",
    "source": "devpost",
    "start": "2027-01-02",
-   "end": "2027-01-10",
+   "end": "2027-01-17",
    "location": "",
    "country": "Online",
    "online": true,
@@ -1691,7 +1722,7 @@
     "Online",
     "Health",
     "Machine Learning/AI",
-    "$500 in prizes"
+    "$1,000 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by Vraelis",
@@ -2337,6 +2368,33 @@
    "state": "Virginia"
   },
   {
+   "name": "McHacks 14",
+   "url": "https://mchacks.ca/",
+   "category": "hackathon",
+   "source": "mlh",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "location": "Montreal, Quebec",
+   "country": "Canada",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Software",
+    "MLH"
+   ],
+   "rank": "",
+   "notes": "",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-04",
+   "id": "mchacks-14-2027",
+   "region": "North America",
+   "state": ""
+  },
+  {
    "name": "nwHacks",
    "url": "https://nwhacks.io/",
    "category": "hackathon",
@@ -2463,6 +2521,32 @@
    "id": "jchampions-conference-2027",
    "region": "Online",
    "state": ""
+  },
+  {
+   "name": "Boilermake XIV",
+   "url": "https://boilermake.org/",
+   "category": "hackathon",
+   "source": "mlh",
+   "start": "2027-01-22",
+   "end": "2027-01-24",
+   "location": "West Lafayette, Indiana",
+   "country": "United States",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "MLH"
+   ],
+   "rank": "",
+   "notes": "",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-04",
+   "id": "boilermake-xiv-2027",
+   "region": "North America",
+   "state": "Indiana"
   },
   {
    "name": "Hoya Hacks",
@@ -2642,7 +2726,7 @@
     "In-person",
     "Enterprise",
     "IoT",
-    "$10,000 in prizes"
+    "$11,000 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by DevNetwork",
@@ -2786,6 +2870,34 @@
    "dates_auto": false,
    "first_seen": "2026-11-07",
    "id": "ellehacks-2027",
+   "region": "North America",
+   "state": ""
+  },
+  {
+   "name": "HackHive",
+   "url": "https://www.hackhive.ca/",
+   "category": "hackathon",
+   "source": "mlh",
+   "start": "2027-01-29",
+   "end": "2027-01-31",
+   "location": "Oshawa, Ontario",
+   "country": "Canada",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Software",
+    "Hardware",
+    "MLH"
+   ],
+   "rank": "",
+   "notes": "",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-04",
+   "id": "hackhive-2027",
    "region": "North America",
    "state": ""
   },
@@ -3278,7 +3390,7 @@
    "state": "Georgia"
   },
   {
-   "name": "AI for Human Impact: A Global BASIS Hackathon",
+   "name": "AI for Human Impact",
    "url": "https://basisglobalhackathon.devpost.com/",
    "category": "hackathon",
    "source": "devpost",
@@ -3297,11 +3409,11 @@
     "$10,200 in prizes"
    ],
    "rank": "",
-   "notes": "Hosted by BASIS Independent Silicon Valley",
+   "notes": "Hosted by AI for Human Impact",
    "funding": "",
    "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "ai-for-human-impact-a-global-basis-hackathon-2027",
+   "first_seen": "2026-12-04",
+   "id": "ai-for-human-impact-2027",
    "region": "Online",
    "state": ""
   },
@@ -3440,6 +3552,35 @@
    "id": "hack-ncstate-2027",
    "region": "North America",
    "state": "North Carolina"
+  },
+  {
+   "name": "Mac-a-Thon",
+   "url": "https://macathon.com/",
+   "category": "hackathon",
+   "source": "mlh",
+   "start": "2027-02-06",
+   "end": "2027-02-07",
+   "location": "Hamilton, ON",
+   "country": "Canada",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Software",
+    "Hardware",
+    "AI",
+    "MLH"
+   ],
+   "rank": "",
+   "notes": "",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-04",
+   "id": "mac-a-thon-2027",
+   "region": "North America",
+   "state": ""
   },
   {
    "name": "SpartaHack",
@@ -4446,35 +4587,6 @@
    "state": "Ohio"
   },
   {
-   "name": "RocketHacks",
-   "url": "https://www.rockethacks.org/",
-   "category": "hackathon",
-   "source": "mlh",
-   "start": "2027-02-27",
-   "end": "2027-02-28",
-   "location": "Toledo, Ohio",
-   "country": "United States",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "In-person",
-    "Software",
-    "AI",
-    "Beginner",
-    "MLH"
-   ],
-   "rank": "",
-   "notes": "",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-02",
-   "id": "rockethacks-2027",
-   "region": "North America",
-   "state": "Ohio"
-  },
-  {
    "name": "WiCHacks",
    "url": "https://wichacks.io/",
    "category": "hackathon",
@@ -5364,8 +5476,8 @@
    "location": "Salt Lake City, Utah, USA",
    "country": "United States",
    "online": false,
-   "deadline": "2026-12-03",
-   "deadline_label": "Paper",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "",
    "topics": [
     "Software Eng."
@@ -5378,33 +5490,6 @@
    "id": "cc-2027",
    "region": "North America",
    "state": "Utah"
-  },
-  {
-   "name": "Firebird Hacks 2027",
-   "url": "https://firebird-hacks-32077.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2027-03-20",
-   "end": "2027-03-20",
-   "location": "Oak Hall, VA (Arcadia High School - Gym)",
-   "country": "United States",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "In-person",
-    "Beginner Friendly",
-    "Cybersecurity"
-   ],
-   "rank": "",
-   "notes": "Hosted by Arcadia High School",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-12",
-   "id": "firebird-hacks-2027",
-   "region": "North America",
-   "state": "Virginia"
   },
   {
    "name": "HackUNCP 2027",
@@ -5557,6 +5642,35 @@
    "id": "pycascades-2027",
    "region": "North America",
    "state": "Washington"
+  },
+  {
+   "name": "RocketHacks",
+   "url": "https://www.rockethacks.org/",
+   "category": "hackathon",
+   "source": "mlh",
+   "start": "2027-03-20",
+   "end": "2027-03-21",
+   "location": "Toledo, Ohio",
+   "country": "United States",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Software",
+    "AI",
+    "Beginner",
+    "MLH"
+   ],
+   "rank": "",
+   "notes": "",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-02",
+   "id": "rockethacks-2027",
+   "region": "North America",
+   "state": "Ohio"
   },
   {
    "name": "WiCS Geaux Hack 2027",
@@ -6967,6 +7081,33 @@
    "id": "la-hacks-27-2027",
    "region": "North America",
    "state": "California"
+  },
+  {
+   "name": "Firebird Hacks 2027",
+   "url": "https://firebird-hacks-32077.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-04-17",
+   "end": "2027-04-17",
+   "location": "Oak Hall, VA (Arcadia High School - Gym)",
+   "country": "United States",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Beginner Friendly",
+    "Cybersecurity"
+   ],
+   "rank": "",
+   "notes": "Hosted by Arcadia High School",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-11-12",
+   "id": "firebird-hacks-2027",
+   "region": "North America",
+   "state": "Virginia"
   },
   {
    "name": "Java Day Istanbul",
