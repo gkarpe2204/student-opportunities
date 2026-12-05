@@ -1,8 +1,8 @@
 # 🌍 Student opportunities — Middle East & Africa
 
-6 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (210) · [Latin America & Caribbean](latin-america-caribbean.md) (10) · [Europe](europe.md) (152) · [Asia](asia.md) (78) · [Middle East & Africa](middle-east-africa.md) (6) · [Oceania](oceania.md) (10) · [Online](online.md) (44) · [Location TBA](location-tba.md) (19) · [Other](other.md) (1)
+6 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (205) · [Latin America & Caribbean](latin-america-caribbean.md) (10) · [Europe](europe.md) (149) · [Asia](asia.md) (79) · [Middle East & Africa](middle-east-africa.md) (6) · [Oceania](oceania.md) (10) · [Online](online.md) (41) · [Location TBA](location-tba.md) (19) · [Other](other.md) (1)
 
-_Last updated: December 4, 2026_
+_Last updated: December 5, 2026_
 
 ## 📚 Academic CS Conferences (paper deadlines)
 
