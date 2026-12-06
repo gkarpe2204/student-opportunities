@@ -1,28 +1,28 @@
 # 🌍 Student opportunities — Online
 
-41 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (205) · [Latin America & Caribbean](latin-america-caribbean.md) (10) · [Europe](europe.md) (149) · [Asia](asia.md) (79) · [Middle East & Africa](middle-east-africa.md) (6) · [Oceania](oceania.md) (10) · [Online](online.md) (41) · [Location TBA](location-tba.md) (19) · [Other](other.md) (1)
+41 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (205) · [Latin America & Caribbean](latin-america-caribbean.md) (10) · [Europe](europe.md) (149) · [Asia](asia.md) (79) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (41) · [Location TBA](location-tba.md) (19) · [Other](other.md) (1)
 
-_Last updated: December 5, 2026_
+_Last updated: December 6, 2026_
 
 ## 🏁 Hackathons
 
 | Hackathon | Dates | Location | Deadline | Format & focus |
 |---|---|---|---|---|
-| **[Hackstead: Winterfest](https://hackstead.devpost.com/)** | Dec 6–20, 2026 | 🌐 Online | — | Online, Beginner Friendly, Machine Learning/AI, $2,830 in prizes |
-| **[TechArenaX Vibe Coding Challenge — Season 01](https://techarenax-vcc-s01.devpost.com/)** | Dec 6–9, 2026 | 🌐 Online | — | Online, Beginner Friendly, $50 in prizes |
 | **[Hack4Service: AcessHack](https://hack4service-neurohack.devpost.com/)** 🆕 | Dec 7–18, 2026 | 🌐 Online | — | Online, Design, Education, $35 in prizes |
 | **[HackTheFashion Global'26](https://hackthefashion-global-26.devpost.com/)** | Dec 8–31, 2026 | 🌐 Online | — | Online, AR/VR, Beginner Friendly, $10,000 in prizes |
 | **[PromptWarsXSyntaxSquad](https://promptwarsxsyntaxsquad.devpost.com/)** | Dec 9, 2026 | 🌐 Online | — | Online, Beginner Friendly, Machine Learning/AI, ₹ 30,000 in prizes |
 | **[Arioron Think 2026](https://arioron-think-2026.devpost.com/)** | Dec 10–17, 2026 | 🌐 Online | — | Online, Beginner Friendly, Education |
-| **[Ryze Hacks 2026](https://ryzehacks.devpost.com/)** | Dec 10–18, 2026 | 🌐 Online | — | Online, Education, Beginner Friendly, $2,720 in prizes |
+| **[Meltdown Hacks](https://meltdown-hacks.devpost.com/)** 🆕 | Dec 10–16, 2026 | 🌐 Online | — | Online, Beginner Friendly, Gaming |
+| **[Ryze Hacks 2026](https://ryzehacks.devpost.com/)** | Dec 10–18, 2026 | 🌐 Online | — | Online, Education, Beginner Friendly, $3,260 in prizes |
 | **[Syntax Hacks 2026](https://syntax-hacks-2026.devpost.com/)** | Dec 14, 2026 – Jan 17, 2027 | 🌐 Online | — | Online, Open Ended |
-| **[Women in Data 2026](https://women-in-data-2026.devpost.com/)** 🆕 | Dec 15–18, 2026 | 🌐 Online | — | Online, Education, Fintech, €500 in prizes |
+| **[Women in Data 2026](https://women-in-data-2026.devpost.com/)** | Dec 15–18, 2026 | 🌐 Online | — | Online, Education, Fintech, €500 in prizes |
 | **[hack55](https://hack55.devpost.com/)** 🆕 | Dec 18–21, 2026 | 🌐 Online | — | Online, Beginner Friendly, Social Good |
 | **[OVO Hack 48](https://ovo-hack-48.devpost.com/)** | Dec 18–20, 2026 | 🌐 Online | — | Online, Beginner Friendly, Machine Learning/AI |
-| **[CodeTheCure Winter Hackathon](https://codethecure-winter-hackathon.devpost.com/)** | Dec 19, 2026 – Jan 6, 2027 | 🌐 Online | — | Online, Education, Health |
+| **[CodeTheCure Winter Hackathon: Advancing the Future of Oncology](https://codethecure-winter-hackathon.devpost.com/)** 🆕 | Dec 19, 2026 – Jan 6, 2027 | 🌐 Online | — | Online, Education, Health, $358,620 in prizes |
 | **[Cosmo Hacks 2026](https://cosmohacks.devpost.com/)** | Dec 19, 2026 – Jan 18, 2027 | 🌐 Online | — | Online, Beginner Friendly, Open Ended, $147,105 in prizes |
 | **[CrackleHacks](https://cracklehacks.devpost.com/)** | Dec 20–30, 2026 | 🌐 Online | — | Online, Education, Gaming |
 | **[ForgeHacks December 2026](https://forgehacks-december-2026.devpost.com/)** 🆕 | Dec 20–27, 2026 | 🌐 Online | — | Online, Beginner Friendly, Machine Learning/AI, $11,808 in prizes |
+| **[Global FinTech Innovation Challenge 2026](https://global-fintech-2026.devpost.com/)** 🆕 | Dec 20–27, 2026 | 🌐 Online | — | Online, Beginner Friendly, Fintech |
 | **[evensonarisnord](https://evensonarisnord.devpost.com/)** | Dec 31, 2026 | 🌐 Online | — | Online, Communication, Databases, $150 in prizes |
 | **[JanHacks™ 2027](https://janhacks-2027.devpost.com/)** | Jan 1 – Mar 1, 2027 | 🌐 Online | — | Online, Beginner Friendly, Design |
 | **[MACHINE AGE](https://machineage.devpost.com/)** | Jan 1 – Mar 31, 2027 | 🌐 Online | — | Online, Machine Learning/AI, $10,000 in prizes |
@@ -35,7 +35,7 @@ _Last updated: December 5, 2026_
 | **[GNEC Hackathon 2027 Winter - Compete For UN-Affiliated/NGO Internships & Prizes](https://gnec-hackathon-2027-winter.devpost.com/)** | Jan 26 – Mar 26, 2027 | 🌐 Online | — | Online, Beginner Friendly, Education, $700 in prizes |
 | **[Launchly Project Sprint](https://launchlyapp.devpost.com/)** | Jan 27 – Feb 24, 2027 | 🌐 Online | — | Online, Beginner Friendly, Open Ended, $1,500 in prizes |
 | **[HackTitan](https://hacktitan.devpost.com/)** | Feb 2–4, 2027 | 🌐 Online | — | Online, Beginner Friendly, Databases, $10,000 in prizes |
-| **[BurHacks - AI For The Little Things](https://burhacks.devpost.com/)** 🆕 | Feb 5–12, 2027 | 🌐 Online | — | Online, AR/VR, Machine Learning/AI, $2,090 in prizes |
+| **[BurHacks - AI For The Little Things](https://burhacks.devpost.com/)** | Feb 5–12, 2027 | 🌐 Online | — | Online, AR/VR, Machine Learning/AI, $2,090 in prizes |
 | **[AI for Human Impact](https://aiforhumanimpact.devpost.com/)** 🆕 | Feb 6–13, 2027 | 🌐 Online | — | Online, Beginner Friendly, Machine Learning/AI, $10,200 in prizes |
 | **[MEGA Hackathon 2027](https://megahackathon-27.devpost.com/)** | Feb 14–21, 2027 | 🌐 Online | — | Online, COVID-19, Health |
 | **[delete](https://lancerhacks-x-32289.devpost.com/)** 🆕 | Feb 27–28, 2027 | 🌐 Online | — | Online, Beginner Friendly, Machine Learning/AI |

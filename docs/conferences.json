@@ -1,112 +1,7 @@
 {
- "updated": "2026-12-05",
- "count": 520,
+ "updated": "2026-12-06",
+ "count": 519,
  "conferences": [
-  {
-   "name": "AICD Summit",
-   "url": "https://aicommunitydays.ai/events/aicd-summit-2026",
-   "category": "industry",
-   "source": "confs.tech",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "location": "Tunis, Tunisia",
-   "country": "Tunisia",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "data"
-   ],
-   "rank": "",
-   "notes": "",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-16",
-   "id": "aicd-summit-2026",
-   "region": "Middle East & Africa",
-   "state": ""
-  },
-  {
-   "name": "DevFestMN",
-   "url": "https://devfest.mn",
-   "category": "industry",
-   "source": "confs.tech",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "location": "Minneapolis, MN, U.S.A.",
-   "country": "United States",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "https://devfest.mn/speaker-cfp",
-   "topics": [
-    "general"
-   ],
-   "rank": "",
-   "notes": "",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "devfestmn-2026",
-   "region": "North America",
-   "state": "Minnesota"
-  },
-  {
-   "name": "Hackstead: Winterfest",
-   "url": "https://hackstead.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-06",
-   "end": "2026-12-20",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Beginner Friendly",
-    "Machine Learning/AI",
-    "$2,830 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by Hackstead",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-21",
-   "id": "hackstead-winterfest-2026",
-   "region": "Online",
-   "state": ""
-  },
-  {
-   "name": "TechArenaX Vibe Coding Challenge — Season 01",
-   "url": "https://techarenax-vcc-s01.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-06",
-   "end": "2026-12-09",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Beginner Friendly",
-    "$50 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by TecharenaX",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-26",
-   "id": "techarenax-vibe-coding-challenge-season-01-2026",
-   "region": "Online",
-   "state": ""
-  },
   {
    "name": "ACSAC 2026",
    "url": "https://www.acsac.org/2026/",
@@ -599,6 +494,33 @@
    "state": ""
   },
   {
+   "name": "Meltdown Hacks",
+   "url": "https://meltdown-hacks.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2026-12-10",
+   "end": "2026-12-16",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Beginner Friendly",
+    "Gaming"
+   ],
+   "rank": "",
+   "notes": "Hosted by Markham Hackers",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-06",
+   "id": "meltdown-hacks-2026",
+   "region": "Online",
+   "state": ""
+  },
+  {
    "name": "Ryze Hacks 2026",
    "url": "https://ryzehacks.devpost.com/",
    "category": "hackathon",
@@ -615,7 +537,7 @@
     "Online",
     "Education",
     "Beginner Friendly",
-    "$2,720 in prizes"
+    "$3,260 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by ryze",
@@ -1068,7 +990,7 @@
    "state": ""
   },
   {
-   "name": "CodeTheCure Winter Hackathon",
+   "name": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
    "url": "https://codethecure-winter-hackathon.devpost.com/",
    "category": "hackathon",
    "source": "devpost",
@@ -1083,14 +1005,15 @@
    "topics": [
     "Online",
     "Education",
-    "Health"
+    "Health",
+    "$358,620 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by CodeTheCure",
    "funding": "",
    "dates_auto": false,
-   "first_seen": "2026-11-19",
-   "id": "codethecure-winter-hackathon-2026",
+   "first_seen": "2026-12-06",
+   "id": "codethecure-winter-hackathon-advancing-the-future-of-oncology-2026",
    "region": "Online",
    "state": ""
   },
@@ -1226,6 +1149,33 @@
    "dates_auto": false,
    "first_seen": "2026-12-04",
    "id": "forgehacks-december-2026",
+   "region": "Online",
+   "state": ""
+  },
+  {
+   "name": "Global FinTech Innovation Challenge 2026",
+   "url": "https://global-fintech-2026.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2026-12-20",
+   "end": "2026-12-27",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Beginner Friendly",
+    "Fintech"
+   ],
+   "rank": "",
+   "notes": "Hosted by GlobalInnovationLeague",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-06",
+   "id": "global-fintech-innovation-challenge-2026",
    "region": "Online",
    "state": ""
   },
@@ -1438,7 +1388,7 @@
     "$1,000 in prizes"
    ],
    "rank": "",
-   "notes": "Hosted by Vraelis",
+   "notes": "Hosted by FrostByte",
    "funding": "",
    "dates_auto": false,
    "first_seen": "2026-12-03",
@@ -3282,7 +3232,6 @@
    "topics": [
     "In-person",
     "Software",
-    "Hardware",
     "AI",
     "MLH"
    ],
@@ -4720,31 +4669,6 @@
    "state": ""
   },
   {
-   "name": "EACL 2027",
-   "url": "https://2027.eacl.org/",
-   "category": "academic",
-   "source": "ccfddl",
-   "start": "2027-03-09",
-   "end": "2027-03-14",
-   "location": "Athens, Greece",
-   "country": "Greece",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "AI/ML"
-   ],
-   "rank": "CORE A",
-   "notes": "The Annual Conference of the European Chapter of the Association for Computational Linguistics",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "eacl-2027",
-   "region": "Europe",
-   "state": ""
-  },
-  {
    "name": "INTED",
    "url": "https://iated.org/inted",
    "category": "industry",
@@ -4791,6 +4715,31 @@
    "dates_auto": false,
    "first_seen": "2026-11-07",
    "id": "voxxed-days-z-rich-2027",
+   "region": "Europe",
+   "state": ""
+  },
+  {
+   "name": "EACL 2027",
+   "url": "https://2027.eacl.org/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-03-10",
+   "end": "2027-03-12",
+   "location": "Athens, Greece",
+   "country": "Greece",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "AI/ML"
+   ],
+   "rank": "CORE A",
+   "notes": "The Annual Conference of the European Chapter of the Association for Computational Linguistics",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-11-07",
+   "id": "eacl-2027",
    "region": "Europe",
    "state": ""
   },
@@ -10721,6 +10670,31 @@
    "state": "California"
   },
   {
+   "name": "CHASE 2027",
+   "url": "https://conferences.computer.org/chase2027/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-08-02",
+   "end": "2027-08-05",
+   "location": "Chapel Hill, NC, USA",
+   "country": "United States",
+   "online": false,
+   "deadline": "2027-01-31",
+   "deadline_label": "Paper",
+   "deadline_url": "",
+   "topics": [
+    "Interdisciplinary"
+   ],
+   "rank": "",
+   "notes": "IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-06",
+   "id": "chase-2027",
+   "region": "North America",
+   "state": "North Carolina"
+  },
+  {
    "name": "ICML 2027",
    "url": "https://icml.cc/Conferences/2027",
    "category": "academic",
@@ -11713,7 +11687,7 @@
    "location": "Athens, Greece",
    "country": "Greece",
    "online": false,
-   "deadline": "2027-04-14",
+   "deadline": "2027-04-30",
    "deadline_label": "Paper",
    "deadline_url": "",
    "topics": [
@@ -12595,8 +12569,8 @@
    "location": "Seattle, WA, USA",
    "country": "United States",
    "online": false,
-   "deadline": null,
-   "deadline_label": "",
+   "deadline": "2027-03-16",
+   "deadline_label": "Paper",
    "deadline_url": "",
    "topics": [
     "Systems/Architecture"
