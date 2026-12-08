@@ -1,235 +1,7 @@
 {
- "updated": "2026-12-07",
- "count": 522,
+ "updated": "2026-12-08",
+ "count": 517,
  "conferences": [
-  {
-   "name": "ACSAC 2026",
-   "url": "https://www.acsac.org/2026/",
-   "category": "academic",
-   "source": "ccfddl",
-   "start": "2026-12-07",
-   "end": "2026-12-11",
-   "location": "Los Angeles, California, USA",
-   "country": "United States",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Security"
-   ],
-   "rank": "CCF B · CORE A",
-   "notes": "Annual Computer Security Applications Conference",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "acsac-2026",
-   "region": "North America",
-   "state": "California"
-  },
-  {
-   "name": "APSEC 2026",
-   "url": "https://conf.researchr.org/home/apsec-2026",
-   "category": "academic",
-   "source": "ccfddl",
-   "start": "2026-12-07",
-   "end": "2026-12-10",
-   "location": "Bali, Indonesia",
-   "country": "Indonesia",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Software Eng."
-   ],
-   "rank": "CCF C · CORE C",
-   "notes": "Asia-Pacific Software Engineering Conference",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "apsec-2026",
-   "region": "Asia",
-   "state": ""
-  },
-  {
-   "name": "ArchConf",
-   "url": "https://archconf.com",
-   "category": "industry",
-   "source": "confs.tech",
-   "start": "2026-12-07",
-   "end": "2026-12-10",
-   "location": "Clearwater, FL, U.S.A.",
-   "country": "United States",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "general"
-   ],
-   "rank": "",
-   "notes": "",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "archconf-2026",
-   "region": "North America",
-   "state": "Florida"
-  },
-  {
-   "name": "ASIACRYPT 2026",
-   "url": "https://asiacrypt.iacr.org/2026/",
-   "category": "academic",
-   "source": "ccfddl",
-   "start": "2026-12-07",
-   "end": "2026-12-11",
-   "location": "Hong Kong, China",
-   "country": "China",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Security"
-   ],
-   "rank": "CCF B · CORE A",
-   "notes": "International Conference on the Theory and Application of Cryptology and Information Security",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "asiacrypt-2026",
-   "region": "Asia",
-   "state": ""
-  },
-  {
-   "name": "CoNEXT 2026",
-   "url": "https://conferences.sigcomm.org/co-next/2026/#!/home",
-   "category": "academic",
-   "source": "ccfddl",
-   "start": "2026-12-07",
-   "end": "2026-12-10",
-   "location": "Utrecht, The Netherlands",
-   "country": "Netherlands",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Networking"
-   ],
-   "rank": "CCF B · CORE A",
-   "notes": "International Conference on Emerging Networking Experiments and Technologies",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "conext-2026",
-   "region": "Europe",
-   "state": ""
-  },
-  {
-   "name": "GLOBECOM 2026",
-   "url": "https://globecom2026.ieee-globecom.org/",
-   "category": "academic",
-   "source": "ccfddl",
-   "start": "2026-12-07",
-   "end": "2026-12-11",
-   "location": "Macao, China",
-   "country": "China",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Networking"
-   ],
-   "rank": "CCF C · CORE B",
-   "notes": "IEEE Global Communications Conference",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "globecom-2026",
-   "region": "Asia",
-   "state": ""
-  },
-  {
-   "name": "ISAAC 2026",
-   "url": "https://www.algo-door.com/isaac2026/index.html",
-   "category": "academic",
-   "source": "ccfddl",
-   "start": "2026-12-07",
-   "end": "2026-12-09",
-   "location": "Hangzhou, China",
-   "country": "China",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Theory"
-   ],
-   "rank": "CCF C · CORE B",
-   "notes": "International Symposium on Algorithms and Computation",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "isaac-2026",
-   "region": "Asia",
-   "state": ""
-  },
-  {
-   "name": "IT-Tage",
-   "url": "https://www.it-tage.org",
-   "category": "industry",
-   "source": "confs.tech",
-   "start": "2026-12-07",
-   "end": "2026-12-10",
-   "location": "Frankfurt am Main, Germany",
-   "country": "Germany",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "https://www.ittage.informatik-aktuell.de/index.html",
-   "topics": [
-    "data",
-    "security",
-    "devops"
-   ],
-   "rank": "",
-   "notes": "",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "it-tage-2026",
-   "region": "Europe",
-   "state": ""
-  },
-  {
-   "name": "WiML Workshop (Women in Machine Learning)",
-   "url": "https://wimlworkshop.org",
-   "category": "tech",
-   "source": "watchlist",
-   "start": "2026-12-07",
-   "end": "2026-12-07",
-   "location": "Sydney, Australia",
-   "country": "Australia",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "ML research",
-    "Women in ML"
-   ],
-   "rank": "",
-   "notes": "Co-located with NeurIPS 2026",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "wiml-workshop-women-in-machine-learning-2026",
-   "region": "Oceania",
-   "state": ""
-  },
   {
    "name": "Conversations Roadshow: New York by CTO Craft",
    "url": "https://conversations.ctocraft.com/new-york",
@@ -256,33 +28,6 @@
    "state": "New York"
   },
   {
-   "name": "CSAI RESEARCH | WINTER 26",
-   "url": "https://csai-research-winter-26.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-08",
-   "end": "2026-12-31",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Machine Learning/AI",
-    "$1,000 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by Cal Poly San Luis Obispo",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-07",
-   "id": "csai-research-winter-26-2026",
-   "region": "Online",
-   "state": ""
-  },
-  {
    "name": "FPT 2026",
    "url": "https://fpt2026.uark.edu",
    "category": "academic",
@@ -306,34 +51,6 @@
    "id": "fpt-2026",
    "region": "North America",
    "state": "Hawaii"
-  },
-  {
-   "name": "HackTheFashion Global'26",
-   "url": "https://hackthefashion-global-26.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-08",
-   "end": "2026-12-31",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "AR/VR",
-    "Beginner Friendly",
-    "$5,000 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by AI SKILLS LAB KIET",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-24",
-   "id": "hackthefashion-global-26-2026",
-   "region": "Online",
-   "state": ""
   },
   {
    "name": "droidcon London",
@@ -518,6 +235,33 @@
    "id": "arioron-think-2026",
    "region": "Online",
    "state": ""
+  },
+  {
+   "name": "Mel AI Demo Day & Vice City Game Night",
+   "url": "https://miami-ai-hackathon.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "location": "Miami, FL (miami dade college)",
+   "country": "United States",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Beginner Friendly",
+    "E-commerce/Retail"
+   ],
+   "rank": "",
+   "notes": "Hosted by mel ",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-08",
+   "id": "mel-ai-demo-day-vice-city-game-night-2026",
+   "region": "North America",
+   "state": "Florida"
   },
   {
    "name": "Meltdown Hacks",
@@ -1167,7 +911,8 @@
    "topics": [
     "Online",
     "Education",
-    "Gaming"
+    "Gaming",
+    "$335 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by Hyperlattice",
@@ -1439,7 +1184,7 @@
     "Online",
     "Health",
     "Machine Learning/AI",
-    "$35,000 in prizes"
+    "$59,793 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by FrostByte",
@@ -1944,6 +1689,33 @@
    "state": "California"
   },
   {
+   "name": "Innovation AI",
+   "url": "https://innovation-ai.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-15",
+   "end": "2027-01-22",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Beginner Friendly",
+    "Mobile"
+   ],
+   "rank": "",
+   "notes": "Hosted by Butt Networks",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-08",
+   "id": "innovation-ai-2027",
+   "region": "Online",
+   "state": ""
+  },
+  {
    "name": "Techacks 5.0",
    "url": "https://techacks.tech",
    "category": "hackathon",
@@ -2340,33 +2112,6 @@
    "state": ""
   },
   {
-   "name": "Hackville 2027",
-   "url": "https://hackville.io/",
-   "category": "hackathon",
-   "source": "mlh",
-   "start": "2027-01-23",
-   "end": "2027-01-24",
-   "location": "Oakville, Ontario",
-   "country": "Canada",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "In-person",
-    "Hardware",
-    "MLH"
-   ],
-   "rank": "",
-   "notes": "",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "hackville-2027",
-   "region": "North America",
-   "state": ""
-  },
-  {
    "name": "CIDR 2027",
    "url": "https://www.cidrdb.org/cidr2027/",
    "category": "academic",
@@ -2584,7 +2329,7 @@
    "source": "mlh",
    "start": "2027-01-29",
    "end": "2027-01-31",
-   "location": "Toronto, Ontario",
+   "location": "North York, Ontario",
    "country": "Canada",
    "online": false,
    "deadline": null,
@@ -3278,6 +3023,34 @@
    "state": "North Carolina"
   },
   {
+   "name": "HackDuke",
+   "url": "https://hackduke.org/",
+   "category": "hackathon",
+   "source": "mlh",
+   "start": "2027-02-06",
+   "end": "2027-02-07",
+   "location": "Durham, North Carolina",
+   "country": "United States",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Software",
+    "Hardware",
+    "MLH"
+   ],
+   "rank": "",
+   "notes": "",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-08",
+   "id": "hackduke-2027",
+   "region": "North America",
+   "state": "North Carolina"
+  },
+  {
    "name": "Mac-a-Thon",
    "url": "https://macathon.com/",
    "category": "hackathon",
@@ -3854,6 +3627,33 @@
    "id": "cuhackit-2027",
    "region": "North America",
    "state": "South Carolina"
+  },
+  {
+   "name": "Hackville 2027",
+   "url": "https://hackville.io/",
+   "category": "hackathon",
+   "source": "mlh",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "location": "Oakville, Ontario",
+   "country": "Canada",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Hardware",
+    "MLH"
+   ],
+   "rank": "",
+   "notes": "",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-11-07",
+   "id": "hackville-2027",
+   "region": "North America",
+   "state": ""
   },
   {
    "name": "RebelHacks 2027",
@@ -6011,6 +5811,31 @@
    "first_seen": "2026-11-07",
    "id": "keanuhackthis-2027",
    "region": "Online",
+   "state": ""
+  },
+  {
+   "name": "NOSSDAV 2027",
+   "url": "https://nossdav.org/2027/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-04-02",
+   "end": "2027-04-02",
+   "location": "Ghent, Belgium",
+   "country": "Belgium",
+   "online": false,
+   "deadline": "2027-01-11",
+   "deadline_label": "Paper",
+   "deadline_url": "",
+   "topics": [
+    "Networking"
+   ],
+   "rank": "CCF B · CORE B",
+   "notes": "International Workshop on Network and Operating System Support for Digital Audio and Video",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-08",
+   "id": "nossdav-2027",
+   "region": "Europe",
    "state": ""
   },
   {
@@ -8558,8 +8383,8 @@
    "location": "Atlanta, Georgia, USA",
    "country": "United States",
    "online": false,
-   "deadline": "2026-12-07",
-   "deadline_label": "Paper",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "",
    "topics": [
     "Systems/Architecture"
@@ -8878,6 +8703,31 @@
    "state": ""
   },
   {
+   "name": "IWQoS 2027",
+   "url": "https://iwqos2027.ieee-iwqos.org/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-06-07",
+   "end": "2027-06-09",
+   "location": "Atlanta, Georgia, United States",
+   "country": "United States",
+   "online": false,
+   "deadline": "2027-02-01",
+   "deadline_label": "Paper",
+   "deadline_url": "",
+   "topics": [
+    "Networking"
+   ],
+   "rank": "CCF B · CORE B",
+   "notes": "IEEE/ACM International Symposium on Quality of Service",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-08",
+   "id": "iwqos-2027",
+   "region": "North America",
+   "state": "Georgia"
+  },
+  {
    "name": "SAIS 2027",
    "url": "https://www.usenix.org/conference/sais27",
    "category": "academic",
@@ -9113,8 +8963,8 @@
    "location": "Fort Collins, Colorado, USA",
    "country": "United States",
    "online": false,
-   "deadline": "2026-12-07",
-   "deadline_label": "Paper",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "",
    "topics": [
     "Security"
@@ -13428,6 +13278,32 @@
    "first_seen": "2026-11-07",
    "id": "wids-worldwide-conference-women-in-data-science-tba",
    "region": "Location TBA",
+   "state": ""
+  },
+  {
+   "name": "WiML Workshop (Women in Machine Learning)",
+   "url": "https://wimlworkshop.org",
+   "category": "tech",
+   "source": "watchlist",
+   "start": null,
+   "end": null,
+   "location": "Sydney, Australia",
+   "country": "Australia",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "ML research",
+    "Women in ML"
+   ],
+   "rank": "",
+   "notes": "Co-located with NeurIPS 2026",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-08",
+   "id": "wiml-workshop-women-in-machine-learning-tba",
+   "region": "Oceania",
    "state": ""
   }
  ]

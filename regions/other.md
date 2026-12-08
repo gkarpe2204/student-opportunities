@@ -1,13 +1,13 @@
 # 🌍 Student opportunities — Other
 
-1 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (205) · [Latin America & Caribbean](latin-america-caribbean.md) (10) · [Europe](europe.md) (149) · [Asia](asia.md) (80) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (43) · [Location TBA](location-tba.md) (19) · [Other](other.md) (1)
+1 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (206) · [Latin America & Caribbean](latin-america-caribbean.md) (10) · [Europe](europe.md) (148) · [Asia](asia.md) (76) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (42) · [Location TBA](location-tba.md) (19) · [Other](other.md) (1)
 
-_Last updated: December 7, 2026_
+_Last updated: December 8, 2026_
 
 ## 🏁 Hackathons
 
 | Hackathon | Dates | Location | Deadline | Format & focus |
 |---|---|---|---|---|
-| **[bitsxlaMarató 2026](https://bitsxlamarato-2026.devpost.com/)** 🆕 | Dec 11–13, 2026 | Les Corts, Spain (FIB(Facultat d'Informàtica de Barcelona)) | — | In-person, Beginner Friendly, Health |
+| **[bitsxlaMarató 2026](https://bitsxlamarato-2026.devpost.com/)** | Dec 11–13, 2026 | Les Corts, Spain (FIB(Facultat d'Informàtica de Barcelona)) | — | In-person, Beginner Friendly, Health |
 
 [⬆️ Back to top](#)

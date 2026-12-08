@@ -1,14 +1,14 @@
 # 🌍 Student opportunities — Oceania
 
-10 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (205) · [Latin America & Caribbean](latin-america-caribbean.md) (10) · [Europe](europe.md) (149) · [Asia](asia.md) (80) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (43) · [Location TBA](location-tba.md) (19) · [Other](other.md) (1)
+10 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (206) · [Latin America & Caribbean](latin-america-caribbean.md) (10) · [Europe](europe.md) (148) · [Asia](asia.md) (76) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (42) · [Location TBA](location-tba.md) (19) · [Other](other.md) (1)
 
-_Last updated: December 7, 2026_
+_Last updated: December 8, 2026_
 
 ## 🖥️ CS & Tech Student Conferences
 
 | Conference | Dates | Location | Deadline | Focus |
 |---|---|---|---|---|
-| **[WiML Workshop (Women in Machine Learning)](https://wimlworkshop.org)** | Dec 7, 2026 | Sydney, Australia | — | ML research, Women in ML |
+| **[WiML Workshop (Women in Machine Learning)](https://wimlworkshop.org)** 🆕 | TBA · Co-located with NeurIPS 2026 | Sydney, Australia | — | ML research, Women in ML |
 
 [⬆️ Back to top](#)
 
