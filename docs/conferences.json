@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06",
- "count": 519,
+ "updated": "2026-12-07",
+ "count": 522,
  "conferences": [
   {
    "name": "ACSAC 2026",
@@ -153,34 +153,6 @@
    "state": ""
   },
   {
-   "name": "Hack4Service: AcessHack",
-   "url": "https://hack4service-neurohack.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-07",
-   "end": "2026-12-18",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Design",
-    "Education",
-    "$35 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by Hack4Service",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-04",
-   "id": "hack4service-acesshack-2026",
-   "region": "Online",
-   "state": ""
-  },
-  {
    "name": "ISAAC 2026",
    "url": "https://www.algo-door.com/isaac2026/index.html",
    "category": "academic",
@@ -284,6 +256,33 @@
    "state": "New York"
   },
   {
+   "name": "CSAI RESEARCH | WINTER 26",
+   "url": "https://csai-research-winter-26.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2026-12-08",
+   "end": "2026-12-31",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Machine Learning/AI",
+    "$1,000 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by Cal Poly San Luis Obispo",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-07",
+   "id": "csai-research-winter-26-2026",
+   "region": "Online",
+   "state": ""
+  },
+  {
    "name": "FPT 2026",
    "url": "https://fpt2026.uark.edu",
    "category": "academic",
@@ -325,7 +324,7 @@
     "Online",
     "AR/VR",
     "Beginner Friendly",
-    "$10,000 in prizes"
+    "$5,000 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by AI SKILLS LAB KIET",
@@ -438,6 +437,33 @@
    "first_seen": "2026-11-07",
    "id": "rtss-2026",
    "region": "Asia",
+   "state": ""
+  },
+  {
+   "name": "AI in Finance: Investing & Financial Decisions",
+   "url": "https://ai-in-finance-investing.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2026-12-10",
+   "end": "2027-01-10",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Beginner Friendly",
+    "Fintech"
+   ],
+   "rank": "",
+   "notes": "Hosted by Open Health AI Collective",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-07",
+   "id": "ai-in-finance-investing-financial-decisions-2026",
+   "region": "Online",
    "state": ""
   },
   {
@@ -573,6 +599,34 @@
    "first_seen": "2026-11-30",
    "id": "bitsxlamarat-2026",
    "region": "Other",
+   "state": ""
+  },
+  {
+   "name": "AI Sprouts Winter Hackathon",
+   "url": "https://ai-sprouts-winter-hackathon.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "$100 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by AI Sprouts",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-07",
+   "id": "ai-sprouts-winter-hackathon-2026",
+   "region": "Online",
    "state": ""
   },
   {
@@ -1141,7 +1195,7 @@
     "Online",
     "Beginner Friendly",
     "Machine Learning/AI",
-    "$11,808 in prizes"
+    "$29,961 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by ForgeHacks",
@@ -1239,7 +1293,7 @@
    "source": "devpost",
    "start": "2027-01-01",
    "end": "2027-01-07",
-   "location": "New Delhi, Delhi, India (Delhi NCR)",
+   "location": "Gurugram, Haryana, India",
    "country": "India",
    "online": false,
    "deadline": null,
@@ -1249,7 +1303,7 @@
     "In-person",
     "Cybersecurity",
     "E-commerce/Retail",
-    "₹ 100,000 in prizes"
+    "₹ 65,000 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by Interloop Consulting",
@@ -1385,7 +1439,7 @@
     "Online",
     "Health",
     "Machine Learning/AI",
-    "$1,000 in prizes"
+    "$35,000 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by FrostByte",
@@ -1552,6 +1606,34 @@
    "state": ""
   },
   {
+   "name": "DeFy'27",
+   "url": "https://defy-27.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-08",
+   "end": "2027-01-10",
+   "location": "Kovilancheri, Tamil Nadu, India (VIT Chennai)",
+   "country": "India",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Beginner Friendly",
+    "Blockchain",
+    "₹ 100,000 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by VIT Chennai",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-07",
+   "id": "defy-27-2027",
+   "region": "Asia",
+   "state": ""
+  },
+  {
    "name": "Hack Canada 2027",
    "url": "https://hackcanada.org",
    "category": "hackathon",
@@ -1566,7 +1648,6 @@
    "deadline_url": "",
    "topics": [
     "In-person",
-    "Software",
     "Hardware",
     "MLH"
    ],
@@ -1672,7 +1753,6 @@
    "deadline_url": "",
    "topics": [
     "In-person",
-    "Software",
     "Hardware",
     "MLH"
    ],
@@ -1878,13 +1958,8 @@
    "deadline_url": "",
    "topics": [
     "In-person",
-    "Software",
-    "Hardware",
     "AI",
-    "Diversity",
-    "Healthcare",
     "Beginner",
-    "Cybersecurity",
     "MLH"
    ],
    "rank": "",
@@ -1963,8 +2038,6 @@
    "deadline_url": "",
    "topics": [
     "In-person",
-    "Software",
-    "Hardware",
     "MLH"
    ],
    "rank": "",
@@ -2018,7 +2091,6 @@
    "deadline_url": "",
    "topics": [
     "In-person",
-    "Software",
     "MLH"
    ],
    "rank": "",
@@ -2045,7 +2117,6 @@
    "deadline_url": "",
    "topics": [
     "In-person",
-    "Software",
     "MLH"
    ],
    "rank": "",
@@ -2098,6 +2169,7 @@
    "deadline_url": "",
    "topics": [
     "In-person",
+    "Diversity",
     "MLH"
    ],
    "rank": "",
@@ -2252,12 +2324,10 @@
    "deadline_url": "",
    "topics": [
     "In-person",
-    "Software",
     "Hardware",
     "AI",
     "Diversity",
     "Beginner",
-    "High School",
     "MLH"
    ],
    "rank": "",
@@ -2284,7 +2354,6 @@
    "deadline_url": "",
    "topics": [
     "In-person",
-    "Software",
     "Hardware",
     "MLH"
    ],
@@ -2551,7 +2620,6 @@
    "deadline_url": "",
    "topics": [
     "In-person",
-    "Software",
     "Hardware",
     "MLH"
    ],
@@ -2579,7 +2647,6 @@
    "deadline_url": "",
    "topics": [
     "In-person",
-    "Software",
     "Hardware",
     "MLH"
    ],
@@ -2607,7 +2674,6 @@
    "deadline_url": "",
    "topics": [
     "In-person",
-    "Software",
     "Hardware",
     "MLH"
    ],
@@ -2663,7 +2729,6 @@
    "deadline_url": "",
    "topics": [
     "In-person",
-    "Software",
     "MLH"
    ],
    "rank": "",
@@ -2690,7 +2755,6 @@
    "deadline_url": "",
    "topics": [
     "In-person",
-    "Software",
     "MLH"
    ],
    "rank": "",
@@ -2717,12 +2781,9 @@
    "deadline_url": "",
    "topics": [
     "In-person",
-    "Software",
     "Hardware",
     "AI",
-    "Healthcare",
     "Beginner",
-    "Cybersecurity",
     "MLH"
    ],
    "rank": "",
@@ -3010,7 +3071,7 @@
    "location": "Philadelphia, PA",
    "country": "United States",
    "online": false,
-   "deadline": "2026-12-06",
+   "deadline": "2027-01-06",
    "deadline_label": "Deadline ⚠️",
    "deadline_url": "",
    "topics": [
@@ -4067,7 +4128,7 @@
    "source": "devpost",
    "start": "2027-02-27",
    "end": "2027-02-28",
-   "location": "Vancouver, BC V6T 1Z3, Canada (Pharmacutical Sciences Building)",
+   "location": "University Endowment Lands, BC V6T 1Z3, Canada (Pharmacutical Sciences Building)",
    "country": "Canada",
    "online": false,
    "deadline": null,
@@ -4263,6 +4324,9 @@
    "deadline_url": "",
    "topics": [
     "In-person",
+    "Software",
+    "Diversity",
+    "Beginner",
     "MLH"
    ],
    "rank": "",
@@ -6553,8 +6617,8 @@
    "location": "Brussels, Belgium",
    "country": "Belgium",
    "online": false,
-   "deadline": "2026-12-06",
-   "deadline_label": "CFP",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "https://ocxconf.org/call-for-proposals",
    "topics": [
     "opensource"
@@ -9445,31 +9509,6 @@
    "state": ""
   },
   {
-   "name": "MLSys 2027",
-   "url": "https://mlsys.org/",
-   "category": "academic",
-   "source": "ccfddl",
-   "start": "2027-06-21",
-   "end": "2027-06-25",
-   "location": "Bellevue, Washington, USA",
-   "country": "United States",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Interdisciplinary"
-   ],
-   "rank": "",
-   "notes": "Conference on Machine Learning and Systems",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "mlsys-2027",
-   "region": "North America",
-   "state": "Washington"
-  },
-  {
    "name": "MobiSys 2027",
    "url": "https://www.sigmobile.org/mobisys/2027/",
    "category": "academic",
@@ -9693,6 +9732,31 @@
    "id": "dsn-2027",
    "region": "Europe",
    "state": ""
+  },
+  {
+   "name": "MLSys 2027",
+   "url": "https://mlsys.org/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-06-22",
+   "end": "2027-06-24",
+   "location": "Bellevue, Washington, USA",
+   "country": "United States",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Interdisciplinary"
+   ],
+   "rank": "",
+   "notes": "Conference on Machine Learning and Systems",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-11-07",
+   "id": "mlsys-2027",
+   "region": "North America",
+   "state": "Washington"
   },
   {
    "name": "BIS 2027",
