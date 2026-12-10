@@ -1,57 +1,7 @@
 {
- "updated": "2026-12-08",
- "count": 517,
+ "updated": "2026-12-09",
+ "count": 518,
  "conferences": [
-  {
-   "name": "Conversations Roadshow: New York by CTO Craft",
-   "url": "https://conversations.ctocraft.com/new-york",
-   "category": "industry",
-   "source": "confs.tech",
-   "start": "2026-12-08",
-   "end": "2026-12-09",
-   "location": "New York, NY, U.S.A.",
-   "country": "United States",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "general"
-   ],
-   "rank": "",
-   "notes": "",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "conversations-roadshow-new-york-by-cto-craft-2026",
-   "region": "North America",
-   "state": "New York"
-  },
-  {
-   "name": "FPT 2026",
-   "url": "https://fpt2026.uark.edu",
-   "category": "academic",
-   "source": "ccfddl",
-   "start": "2026-12-08",
-   "end": "2026-12-10",
-   "location": "Honolulu, Hawaii, USA",
-   "country": "United States",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Systems/Architecture"
-   ],
-   "rank": "CCF C",
-   "notes": "International Conference on Field Programmable Technology",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "fpt-2026",
-   "region": "North America",
-   "state": "Hawaii"
-  },
   {
    "name": "droidcon London",
    "url": "https://london.droidcon.com",
@@ -101,34 +51,6 @@
    "first_seen": "2026-11-07",
    "id": "great-international-ai-native-summit-gains-2026",
    "region": "Asia",
-   "state": ""
-  },
-  {
-   "name": "PromptWarsXSyntaxSquad",
-   "url": "https://promptwarsxsyntaxsquad.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Beginner Friendly",
-    "Machine Learning/AI",
-    "₹ 30,000 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by syntaxsquad",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-27",
-   "id": "promptwarsxsyntaxsquad-2026",
-   "region": "Online",
    "state": ""
   },
   {
@@ -803,8 +725,7 @@
    "topics": [
     "Online",
     "Education",
-    "Health",
-    "$358,620 in prizes"
+    "Health"
    ],
    "rank": "",
    "notes": "Hosted by CodeTheCure",
@@ -1184,7 +1105,7 @@
     "Online",
     "Health",
     "Machine Learning/AI",
-    "$59,793 in prizes"
+    "$64,343 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by FrostByte",
@@ -1482,6 +1403,33 @@
    "id": "deltahacks-2027",
    "region": "North America",
    "state": ""
+  },
+  {
+   "name": "Haxiom Winter Hackathon",
+   "url": "https://haxiom-winter-hackathon-32368.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "location": "Redmond, WA",
+   "country": "United States",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Machine Learning/AI",
+    "Mobile"
+   ],
+   "rank": "",
+   "notes": "Hosted by Haxiom",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-09",
+   "id": "haxiom-winter-hackathon-2027",
+   "region": "North America",
+   "state": "Washington"
   },
   {
    "name": "SB Hacks XIII",
@@ -2569,6 +2517,32 @@
    "state": "New York"
   },
   {
+   "name": "TAMUhack 2027",
+   "url": "https://th27.tamuhack.org/",
+   "category": "hackathon",
+   "source": "mlh",
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "location": "College Station, TX",
+   "country": "United States",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "MLH"
+   ],
+   "rank": "",
+   "notes": "",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-09",
+   "id": "tamuhack-2027",
+   "region": "North America",
+   "state": "Texas"
+  },
+  {
    "name": "3rd International Conference on Artificial Intelligence and Data Science",
    "url": "https://datascience.averconferences.com",
    "category": "industry",
@@ -3130,6 +3104,33 @@
    "id": "spartahack-12-2027",
    "region": "North America",
    "state": "Michigan"
+  },
+  {
+   "name": "Stevens QuackHacks 2027",
+   "url": "https://stevens-quackhacks-27.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-02-06",
+   "end": "2027-02-07",
+   "location": "Hoboken, NJ (SIT - Babbio Building)",
+   "country": "United States",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Beginner Friendly",
+    "Social Good"
+   ],
+   "rank": "",
+   "notes": "Hosted by Stevens Women in Computer Science",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-09",
+   "id": "stevens-quackhacks-2027",
+   "region": "North America",
+   "state": "New Jersey"
   },
   {
    "name": "FC 2027",
@@ -4218,6 +4219,33 @@
    "first_seen": "2026-11-07",
    "id": "build-beyond-hackathon-2027",
    "region": "Online",
+   "state": ""
+  },
+  {
+   "name": "JavaLand",
+   "url": "https://www.javaland.eu",
+   "category": "industry",
+   "source": "confs.tech",
+   "start": "2027-03-01",
+   "end": "2027-03-03",
+   "location": "Rust, Germany",
+   "country": "Germany",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "javascript",
+    "devops",
+    "java"
+   ],
+   "rank": "",
+   "notes": "",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-09",
+   "id": "javaland-2027",
+   "region": "Europe",
    "state": ""
   },
   {
@@ -7905,8 +7933,8 @@
    "location": "Dallas-Fort Worth, Texas, USA",
    "country": "United States",
    "online": false,
-   "deadline": "2026-12-08",
-   "deadline_label": "Paper",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "",
    "topics": [
     "Systems/Architecture"
@@ -10118,8 +10146,8 @@
    "location": "Baltimore, MD, USA",
    "country": "United States",
    "online": false,
-   "deadline": "2026-12-08",
-   "deadline_label": "Paper",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "",
    "topics": [
     "Software Eng."
