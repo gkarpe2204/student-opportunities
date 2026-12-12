@@ -1,60 +1,7 @@
 {
- "updated": "2026-12-10",
- "count": 512,
+ "updated": "2026-12-11",
+ "count": 515,
  "conferences": [
-  {
-   "name": "AMSA Future Physicians for Change (Annual Convention)",
-   "url": "https://fp4change.org",
-   "category": "premed",
-   "source": "watchlist",
-   "start": "2026-12-10",
-   "end": "2026-12-12",
-   "location": "Bethesda, MD",
-   "country": "United States",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Med & pre-med students",
-    "Career prep"
-   ],
-   "rank": "",
-   "notes": "",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "amsa-future-physicians-for-change-annual-convention-2026",
-   "region": "North America",
-   "state": "Maryland"
-  },
-  {
-   "name": "bitsxlaMarató 2026",
-   "url": "https://bitsxlamarato-2026.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-11",
-   "end": "2026-12-13",
-   "location": "Les Corts, Spain (FIB(Facultat d'Informàtica de Barcelona))",
-   "country": "Spain )",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "In-person",
-    "Beginner Friendly",
-    "Health"
-   ],
-   "rank": "",
-   "notes": "Hosted by Hackers@UPC",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-30",
-   "id": "bitsxlamarat-2026",
-   "region": "Other",
-   "state": ""
-  },
   {
    "name": "AI Sprouts Winter Hackathon",
    "url": "https://ai-sprouts-winter-hackathon.devpost.com/",
@@ -80,6 +27,33 @@
    "dates_auto": false,
    "first_seen": "2026-12-07",
    "id": "ai-sprouts-winter-hackathon-2026",
+   "region": "Online",
+   "state": ""
+  },
+  {
+   "name": "Global AI and Robotics Hackathon 2026",
+   "url": "https://aimlhacktathon2026.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Machine Learning/AI",
+    "Robotic Process Automation"
+   ],
+   "rank": "",
+   "notes": "Hosted by IEEE RAS Studendent Branch at COMSAT ATD",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-11",
+   "id": "global-ai-and-robotics-hackathon-2026",
    "region": "Online",
    "state": ""
   },
@@ -134,6 +108,34 @@
    "first_seen": "2026-11-07",
    "id": "indocrypt-2026",
    "region": "Asia",
+   "state": ""
+  },
+  {
+   "name": "NeuroAI Hackathon",
+   "url": "https://neuroai-hackathon.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2026-12-13",
+   "end": "2026-12-27",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Machine Learning/AI",
+    "Mobile",
+    "$50 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by NeuroAI Initiative",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-11",
+   "id": "neuroai-hackathon-2026",
+   "region": "Online",
    "state": ""
   },
   {
@@ -569,7 +571,7 @@
     "Online",
     "Beginner Friendly",
     "Open Ended",
-    "$147,105 in prizes"
+    "$705 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by Cosmo Hacks",
@@ -1377,6 +1379,34 @@
    "state": ""
   },
   {
+   "name": "AI-Agentathon",
+   "url": "https://ai-agentathon.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-12",
+   "end": "2027-01-18",
+   "location": "Kondampatty, Tamil Nadu, India (Sri Eshwar College of Engineering)",
+   "country": "India",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Education",
+    "Machine Learning/AI",
+    "$375 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by Students in AI",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-11",
+   "id": "ai-agentathon-2027",
+   "region": "Asia",
+   "state": ""
+  },
+  {
    "name": "PEPM 2027",
    "url": "https://popl27.sigplan.org/home/pepm-2027",
    "category": "academic",
@@ -1399,6 +1429,34 @@
    "first_seen": "2026-11-07",
    "id": "pepm-2027",
    "region": "North America",
+   "state": ""
+  },
+  {
+   "name": "Moss Inference Hackathon (Bengaluru Edition)",
+   "url": "https://moss-inference-hackathon-blb.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-13",
+   "end": "2027-01-19",
+   "location": "Bengaluru, Karnataka, India (OJone Building, Bengaluru.)",
+   "country": "India",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Databases",
+    "Machine Learning/AI",
+    "₹ 50,000 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by Moss",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-11",
+   "id": "moss-inference-hackathon-bengaluru-edition-2027",
+   "region": "Asia",
    "state": ""
   },
   {
@@ -2865,6 +2923,34 @@
    "id": "hackduke-2027",
    "region": "North America",
    "state": "North Carolina"
+  },
+  {
+   "name": "HackTU 8.0",
+   "url": "https://hacktu.ccstiet.com/",
+   "category": "hackathon",
+   "source": "mlh",
+   "start": "2027-02-06",
+   "end": "2027-02-07",
+   "location": "Patiala, Punjab",
+   "country": "India",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Software",
+    "Hardware",
+    "MLH"
+   ],
+   "rank": "",
+   "notes": "",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-11",
+   "id": "hacktu-8-0-2027",
+   "region": "Asia",
+   "state": ""
   },
   {
    "name": "Mac-a-Thon",
@@ -8783,8 +8869,8 @@
    "location": "Huntington Beach, California, USA",
    "country": "United States",
    "online": false,
-   "deadline": "2026-12-10",
-   "deadline_label": "Paper",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "",
    "topics": [
     "Databases/Data Mining"
