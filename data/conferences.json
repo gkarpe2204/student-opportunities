@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12",
- "count": 516,
+ "updated": "2026-12-13",
+ "count": 521,
  "conferences": [
   {
    "name": "INDOCRYPT 2026",
@@ -25,34 +25,6 @@
    "first_seen": "2026-11-07",
    "id": "indocrypt-2026",
    "region": "Asia",
-   "state": ""
-  },
-  {
-   "name": "NeuroAI Hackathon",
-   "url": "https://neuroai-hackathon.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-13",
-   "end": "2026-12-27",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Machine Learning/AI",
-    "Mobile",
-    "$50 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by NeuroAI Initiative",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-11",
-   "id": "neuroai-hackathon-2026",
-   "region": "Online",
    "state": ""
   },
   {
@@ -603,6 +575,88 @@
    "dates_auto": false,
    "first_seen": "2026-12-06",
    "id": "global-fintech-innovation-challenge-2026",
+   "region": "Online",
+   "state": ""
+  },
+  {
+   "name": "Agora Edtech Sprint (HCM)",
+   "url": "https://agora-edtech-sprint-hcm.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2026-12-22",
+   "end": "2026-12-28",
+   "location": "Ho Chi Minh, Vietnam",
+   "country": "Vietnam",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Communication",
+    "DevOps",
+    "$8,000 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by VisionTech",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-13",
+   "id": "agora-edtech-sprint-hcm-2026",
+   "region": "Asia",
+   "state": ""
+  },
+  {
+   "name": "Larpathon",
+   "url": "https://larpathon1.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Machine Learning/AI",
+    "Open Ended"
+   ],
+   "rank": "",
+   "notes": "Hosted by Ronak Sarda",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-13",
+   "id": "larpathon-2026",
+   "region": "Online",
+   "state": ""
+  },
+  {
+   "name": "12 days of AI",
+   "url": "https://12-days-of-ai.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2026-12-25",
+   "end": "2027-01-14",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Beginner Friendly",
+    "Machine Learning/AI"
+   ],
+   "rank": "",
+   "notes": "Hosted by Westwood AI Club",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-13",
+   "id": "12-days-of-ai-2026",
    "region": "Online",
    "state": ""
   },
@@ -1532,6 +1586,34 @@
    "id": "uottahack-9-2027",
    "region": "North America",
    "state": ""
+  },
+  {
+   "name": "CruzHacks 2027",
+   "url": "https://cruzhacks27.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "location": "Santa Cruz, CA (UC Santa Cruz - Stevenson Event Center)",
+   "country": "United States",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "$80,000 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by CruzHacks",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-13",
+   "id": "cruzhacks-2027",
+   "region": "North America",
+   "state": "California"
   },
   {
    "name": "DataHacks",
@@ -5235,8 +5317,8 @@
    "location": "Tokyo, Japan",
    "country": "Japan",
    "online": false,
-   "deadline": "2026-12-12",
-   "deadline_label": "Paper",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "",
    "topics": [
     "AI/ML"
@@ -7855,7 +7937,7 @@
    "location": "London, UK",
    "country": "United Kingdom",
    "online": false,
-   "deadline": "2026-12-15",
+   "deadline": "2026-12-22",
    "deadline_label": "Paper",
    "deadline_url": "",
    "topics": [
@@ -10684,6 +10766,31 @@
    "state": "Colorado"
   },
   {
+   "name": "UAI 2027",
+   "url": "https://www.auai.org/uai2027/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-08-17",
+   "end": "2027-08-19",
+   "location": "Toronto, Canada",
+   "country": "Canada",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "AI/ML"
+   ],
+   "rank": "CCF B · CORE A",
+   "notes": "Conference on Uncertainty in Artificial Intelligence",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-13",
+   "id": "uai-2027",
+   "region": "North America",
+   "state": ""
+  },
+  {
    "name": "ICDAR 2027",
    "url": "https://icdar2027.org/",
    "category": "academic",
@@ -10893,8 +11000,8 @@
    "location": "LinkÃ¶ping, Sweden",
    "country": "Sweden",
    "online": false,
-   "deadline": null,
-   "deadline_label": "",
+   "deadline": "2027-03-16",
+   "deadline_label": "Paper",
    "deadline_url": "",
    "topics": [
     "AI/ML"
@@ -10993,8 +11100,8 @@
    "location": "Eindhoven, The Netherlands",
    "country": "Netherlands",
    "online": false,
-   "deadline": null,
-   "deadline_label": "",
+   "deadline": "2027-03-12",
+   "deadline_label": "Paper",
    "deadline_url": "",
    "topics": [
     "Databases/Data Mining"
@@ -12629,6 +12736,32 @@
    "id": "alpfa-convention-tba",
    "region": "Location TBA",
    "state": ""
+  },
+  {
+   "name": "AMSA Future Physicians for Change (Annual Convention)",
+   "url": "https://fp4change.org",
+   "category": "premed",
+   "source": "watchlist",
+   "start": null,
+   "end": null,
+   "location": "Bethesda, MD",
+   "country": "United States",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Med & pre-med students",
+    "Career prep"
+   ],
+   "rank": "",
+   "notes": "",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-13",
+   "id": "amsa-future-physicians-for-change-annual-convention-tba",
+   "region": "North America",
+   "state": "Maryland"
   },
   {
    "name": "APAMSA National Conference",
