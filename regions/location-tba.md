@@ -1,8 +1,8 @@
 # 🌍 Student opportunities — Location TBA
 
-19 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (210) · [Latin America & Caribbean](latin-america-caribbean.md) (10) · [Europe](europe.md) (148) · [Asia](asia.md) (79) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (40) · [Location TBA](location-tba.md) (19)
+19 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (210) · [Latin America & Caribbean](latin-america-caribbean.md) (10) · [Europe](europe.md) (147) · [Asia](asia.md) (77) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (39) · [Location TBA](location-tba.md) (19)
 
-_Last updated: December 13, 2026_
+_Last updated: December 15, 2026_
 
 ## 🎓 Student & Diversity Conferences
 

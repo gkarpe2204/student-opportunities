@@ -1,158 +1,7 @@
 {
- "updated": "2026-12-13",
- "count": 521,
+ "updated": "2026-12-15",
+ "count": 517,
  "conferences": [
-  {
-   "name": "INDOCRYPT 2026",
-   "url": "https://indocrypt2026.cdacb.in/",
-   "category": "academic",
-   "source": "ccfddl",
-   "start": "2026-12-13",
-   "end": "2026-12-16",
-   "location": "Bengaluru, India",
-   "country": "India",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Security"
-   ],
-   "rank": "",
-   "notes": "International Conference on Cryptology in India",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "indocrypt-2026",
-   "region": "Asia",
-   "state": ""
-  },
-  {
-   "name": "SIGIR-AP 2026",
-   "url": "https://www.sigir-ap.org/sigir-ap-2026/",
-   "category": "academic",
-   "source": "ccfddl",
-   "start": "2026-12-13",
-   "end": "2026-12-15",
-   "location": "Singapore",
-   "country": "Singapore",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Databases/Data Mining"
-   ],
-   "rank": "",
-   "notes": "International ACM SIGIR Conference on Information Retrieval in the Asia Pacific",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "sigir-ap-2026",
-   "region": "Asia",
-   "state": ""
-  },
-  {
-   "name": "SLT 2026",
-   "url": "https://attend.ieee.org/slt-2026/",
-   "category": "academic",
-   "source": "ccfddl",
-   "start": "2026-12-13",
-   "end": "2026-12-16",
-   "location": "Palermo, Sicily, Italy",
-   "country": "Italy",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Graphics/Multimedia"
-   ],
-   "rank": "CCF C",
-   "notes": "IEEE Spoken Language Technology (SLT) Workshop",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "slt-2026",
-   "region": "Europe",
-   "state": ""
-  },
-  {
-   "name": "BigData 2026",
-   "url": "https://bigdataieee.org/BigData2026/",
-   "category": "academic",
-   "source": "ccfddl",
-   "start": "2026-12-14",
-   "end": "2026-12-17",
-   "location": "Phoenix, Arizona, United State",
-   "country": "United States",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Interdisciplinary"
-   ],
-   "rank": "CCF C · CORE B",
-   "notes": "IEEE International Conference on Big Data",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "bigdata-2026",
-   "region": "North America",
-   "state": "Arizona"
-  },
-  {
-   "name": "Middleware 2026",
-   "url": "https://middleware-conf.github.io/2026/",
-   "category": "academic",
-   "source": "ccfddl",
-   "start": "2026-12-14",
-   "end": "2026-12-18",
-   "location": "Universitat Rovira i Virgili, Tarragona, Spain",
-   "country": "Spain",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Software Eng."
-   ],
-   "rank": "CCF B · CORE A",
-   "notes": "International Middleware Conference",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "middleware-2026",
-   "region": "Europe",
-   "state": ""
-  },
-  {
-   "name": "Syntax Hacks 2026",
-   "url": "https://syntax-hacks-2026.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-14",
-   "end": "2027-01-17",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Open Ended"
-   ],
-   "rank": "",
-   "notes": "Hosted by Syntax Hacks Team",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-12",
-   "id": "syntax-hacks-2026",
-   "region": "Online",
-   "state": ""
-  },
   {
    "name": "MMAsia 2026",
    "url": "https://www.mmasia2026.org/",
@@ -176,34 +25,6 @@
    "first_seen": "2026-11-07",
    "id": "mmasia-2026",
    "region": "Asia",
-   "state": ""
-  },
-  {
-   "name": "TechFiesta'27",
-   "url": "https://techfiesta-27.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-15",
-   "end": "2026-12-20",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Fintech",
-    "Machine Learning/AI",
-    "₹ 350,000 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by Pune Institute of Computer Technology",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-10",
-   "id": "techfiesta-27-2026",
-   "region": "Online",
    "state": ""
   },
   {
@@ -575,6 +396,34 @@
    "dates_auto": false,
    "first_seen": "2026-12-06",
    "id": "global-fintech-innovation-challenge-2026",
+   "region": "Online",
+   "state": ""
+  },
+  {
+   "name": "checkpoint x lineage — unfinished business",
+   "url": "https://checkpoint-x-lineage.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2026-12-21",
+   "end": "2026-12-27",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "$16,000 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by Checkpoint",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-15",
+   "id": "checkpoint-x-lineage-unfinished-business-2026",
    "region": "Online",
    "state": ""
   },
@@ -1319,34 +1168,6 @@
    "first_seen": "2026-11-07",
    "id": "vmcai-2027",
    "region": "North America",
-   "state": ""
-  },
-  {
-   "name": "AI-Agentathon",
-   "url": "https://ai-agentathon.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2027-01-12",
-   "end": "2027-01-18",
-   "location": "Kondampatty, Tamil Nadu, India (Sri Eshwar College of Engineering)",
-   "country": "India",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "In-person",
-    "Education",
-    "Machine Learning/AI",
-    "$375 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by Students in AI",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-11",
-   "id": "ai-agentathon-2027",
-   "region": "Asia",
    "state": ""
   },
   {
@@ -2171,6 +1992,34 @@
    "state": ""
   },
   {
+   "name": "Build for Illinois 2027",
+   "url": "https://build-for-illinois-2027.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-29",
+   "end": "2027-01-31",
+   "location": "Champaign, IL (iSchool Hub, 4th Floor)",
+   "country": "United States",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Beginner Friendly",
+    "Design",
+    "$2,500 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by School of Information Sciences",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-15",
+   "id": "build-for-illinois-2027",
+   "region": "North America",
+   "state": "Illinois"
+  },
+  {
    "name": "ElleHacks",
    "url": "https://ellehacks.com/",
    "category": "hackathon",
@@ -2617,7 +2466,7 @@
     "Online",
     "AR/VR",
     "Machine Learning/AI",
-    "$2,090 in prizes"
+    "$4,590 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by BurHacks",
@@ -3820,33 +3669,6 @@
    "first_seen": "2026-11-07",
    "id": "hackudc-2027",
    "region": "Europe",
-   "state": ""
-  },
-  {
-   "name": "delete",
-   "url": "https://lancerhacks-x-32289.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2027-02-27",
-   "end": "2027-02-28",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Beginner Friendly",
-    "Machine Learning/AI"
-   ],
-   "rank": "",
-   "notes": "Hosted by Build305",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-02",
-   "id": "delete-2027",
-   "region": "Online",
    "state": ""
   },
   {
@@ -6900,6 +6722,33 @@
    "state": ""
   },
   {
+   "name": "SS Hacker Team Cybersecurity & AI Global Challenge 2.0",
+   "url": "https://ss-hacker-team-2-0.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-04-24",
+   "end": "2027-04-30",
+   "location": "Delhi, India (Global Online virtual online)",
+   "country": "India",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Cybersecurity",
+    "Machine Learning/AI"
+   ],
+   "rank": "",
+   "notes": "Hosted by ss hacker team",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-15",
+   "id": "ss-hacker-team-cybersecurity-ai-global-challenge-2-0-2027",
+   "region": "Asia",
+   "state": ""
+  },
+  {
    "name": "ICPC 2027",
    "url": "https://conf.researchr.org/home/icpc-2027",
    "category": "academic",
@@ -8390,8 +8239,8 @@
    "location": "Atlanta, Georgia, USA",
    "country": "United States",
    "online": false,
-   "deadline": "2026-12-13",
-   "deadline_label": "Paper",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "",
    "topics": [
     "Systems/Architecture"
@@ -9850,8 +9699,8 @@
    "location": "Columbia, SC, USA",
    "country": "United States",
    "online": false,
-   "deadline": "2026-12-14",
-   "deadline_label": "Paper",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "",
    "topics": [
     "AI/ML"
@@ -10138,6 +9987,33 @@
    "first_seen": "2026-11-07",
    "id": "sai-2027",
    "region": "Europe",
+   "state": ""
+  },
+  {
+   "name": "checkpoint 2 — build it better",
+   "url": "https://checkpoint-2.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-07-09",
+   "end": "2027-07-11",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Beginner Friendly",
+    "Machine Learning/AI"
+   ],
+   "rank": "",
+   "notes": "Hosted by Checkpoint",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-15",
+   "id": "checkpoint-2-build-it-better-2027",
+   "region": "Online",
    "state": ""
   },
   {
@@ -10775,8 +10651,8 @@
    "location": "Toronto, Canada",
    "country": "Canada",
    "online": false,
-   "deadline": null,
-   "deadline_label": "",
+   "deadline": "2027-02-26",
+   "deadline_label": "Paper",
    "deadline_url": "",
    "topics": [
     "AI/ML"
@@ -10950,8 +10826,8 @@
    "location": "Honolulu, Oâahu, Hawaii, USA",
    "country": "United States",
    "online": false,
-   "deadline": null,
-   "deadline_label": "",
+   "deadline": "2027-04-08",
+   "deadline_label": "Paper",
    "deadline_url": "",
    "topics": [
     "Databases/Data Mining"
@@ -11369,6 +11245,31 @@
    "first_seen": "2026-11-07",
    "id": "csfw-2027",
    "region": "Asia",
+   "state": ""
+  },
+  {
+   "name": "ESORICS 2027",
+   "url": "https://www.esorics2027.org/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-09-13",
+   "end": "2027-09-15",
+   "location": "Vienna, Austria",
+   "country": "Austria",
+   "online": false,
+   "deadline": "2027-01-08",
+   "deadline_label": "Paper",
+   "deadline_url": "",
+   "topics": [
+    "Security"
+   ],
+   "rank": "CCF B · CORE A",
+   "notes": "European Symposium on Research in Computer Security",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-15",
+   "id": "esorics-2027",
+   "region": "Europe",
    "state": ""
   },
   {
