@@ -1,32 +1,7 @@
 {
- "updated": "2026-12-15",
- "count": 517,
+ "updated": "2026-12-16",
+ "count": 515,
  "conferences": [
-  {
-   "name": "MMAsia 2026",
-   "url": "https://www.mmasia2026.org/",
-   "category": "academic",
-   "source": "ccfddl",
-   "start": "2026-12-15",
-   "end": "2026-12-18",
-   "location": "VinUniversity, Hanoi, Vietnam",
-   "country": "Vietnam",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Graphics/Multimedia"
-   ],
-   "rank": "CCF C · CORE C",
-   "notes": "ACM Multimedia Asia",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "mmasia-2026",
-   "region": "Asia",
-   "state": ""
-  },
   {
    "name": "ACCV 2026",
    "url": "https://accv2026.org/",
@@ -84,8 +59,8 @@
    "source": "devpost",
    "start": "2026-12-17",
    "end": "2026-12-18",
-   "location": "Bharatpur, Bagmati Province, Nepal (Bharatpur-11, Chitwan)",
-   "country": "Nepal",
+   "location": "Bharatpur-11, Chitwan",
+   "country": "Chitwan",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -102,7 +77,7 @@
    "dates_auto": false,
    "first_seen": "2026-12-05",
    "id": "u-tec-hackathon-gamma-2026",
-   "region": "Asia",
+   "region": "Other",
    "state": ""
   },
   {
@@ -416,7 +391,7 @@
     "Online",
     "Beginner Friendly",
     "Machine Learning/AI",
-    "$16,000 in prizes"
+    "$19,600 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by Checkpoint",
@@ -434,7 +409,7 @@
    "source": "devpost",
    "start": "2026-12-22",
    "end": "2026-12-28",
-   "location": "Ho Chi Minh, Vietnam",
+   "location": "Vietnam",
    "country": "Vietnam",
    "online": false,
    "deadline": null,
@@ -569,8 +544,8 @@
    "source": "devpost",
    "start": "2027-01-01",
    "end": "2027-01-07",
-   "location": "Gurugram, Haryana, India",
-   "country": "India",
+   "location": "Gurugram, Delhi NCR (Exact Venue TBA)",
+   "country": "Delhi NCR",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -587,7 +562,7 @@
    "dates_auto": false,
    "first_seen": "2026-12-04",
    "id": "interloop-ai-hackathon-2027",
-   "region": "Asia",
+   "region": "Other",
    "state": ""
   },
   {
@@ -882,34 +857,6 @@
    "state": ""
   },
   {
-   "name": "DeFy'27",
-   "url": "https://defy-27.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2027-01-08",
-   "end": "2027-01-10",
-   "location": "Kovilancheri, Tamil Nadu, India (VIT Chennai)",
-   "country": "India",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "In-person",
-    "Beginner Friendly",
-    "Blockchain",
-    "₹ 100,000 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by VIT Chennai",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-07",
-   "id": "defy-27-2027",
-   "region": "Asia",
-   "state": ""
-  },
-  {
    "name": "Hack Canada 2027",
    "url": "https://hackcanada.org",
    "category": "hackathon",
@@ -989,6 +936,32 @@
    "state": ""
   },
   {
+   "name": "DeFy'27",
+   "url": "https://defy.daocommunity.in",
+   "category": "hackathon",
+   "source": "mlh",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "location": "Chennai, Tamil Nadu",
+   "country": "India",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "MLH"
+   ],
+   "rank": "",
+   "notes": "",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-07",
+   "id": "defy-27-2027",
+   "region": "Asia",
+   "state": ""
+  },
+  {
    "name": "DeltaHacks",
    "url": "https://www.deltahacks.com/",
    "category": "hackathon",
@@ -1021,8 +994,8 @@
    "source": "devpost",
    "start": "2027-01-09",
    "end": "2027-01-10",
-   "location": "Redmond, WA",
-   "country": "United States",
+   "location": "DigiPen Redmond + Online (hybrid)",
+   "country": "Online",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -1038,8 +1011,8 @@
    "dates_auto": false,
    "first_seen": "2026-12-09",
    "id": "haxiom-winter-hackathon-2027",
-   "region": "North America",
-   "state": "Washington"
+   "region": "Online",
+   "state": ""
   },
   {
    "name": "SB Hacks XIII",
@@ -1202,8 +1175,8 @@
    "source": "devpost",
    "start": "2027-01-13",
    "end": "2027-01-19",
-   "location": "Bengaluru, Karnataka, India (OJone Building, Bengaluru.)",
-   "country": "India",
+   "location": "OJone Building, Bengaluru. ",
+   "country": "Bengaluru",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -1220,7 +1193,7 @@
    "dates_auto": false,
    "first_seen": "2026-12-11",
    "id": "moss-inference-hackathon-bengaluru-edition-2027",
-   "region": "Asia",
+   "region": "Other",
    "state": ""
   },
   {
@@ -1280,7 +1253,7 @@
    "source": "devpost",
    "start": "2027-01-15",
    "end": "2027-01-17",
-   "location": "San Francisco, CA",
+   "location": "San Francisco, California, USA",
    "country": "United States",
    "online": false,
    "deadline": null,
@@ -1415,8 +1388,8 @@
    "source": "devpost",
    "start": "2027-01-16",
    "end": "2027-01-17",
-   "location": "Santa Cruz, CA (UC Santa Cruz - Stevenson Event Center)",
-   "country": "United States",
+   "location": "UC Santa Cruz - Stevenson Event Center",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -1433,8 +1406,8 @@
    "dates_auto": false,
    "first_seen": "2026-12-13",
    "id": "cruzhacks-2027",
-   "region": "North America",
-   "state": "California"
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "DataHacks",
@@ -1469,8 +1442,8 @@
    "source": "devpost",
    "start": "2027-01-16",
    "end": "2027-01-17",
-   "location": "Philadelphia, PA (Bossone Research Ctr - Drexel University)",
-   "country": "United States",
+   "location": "Bossone Research Ctr - Drexel University",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -1486,8 +1459,8 @@
    "dates_auto": false,
    "first_seen": "2026-12-02",
    "id": "dragonhacks-fire-and-ice-2027",
-   "region": "North America",
-   "state": "Pennsylvania"
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "HackBI X",
@@ -1862,8 +1835,8 @@
    "source": "devpost",
    "start": "2027-01-25",
    "end": "2027-02-11",
-   "location": "Santa Clara, CA (Santa Clara Convention Center + Online)",
-   "country": "United States",
+   "location": "Santa Clara Convention Center + Online",
+   "country": "Online",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -1880,8 +1853,8 @@
    "dates_auto": false,
    "first_seen": "2026-11-07",
    "id": "developerweek-hackathon-2027",
-   "region": "North America",
-   "state": "California"
+   "region": "Online",
+   "state": ""
   },
   {
    "name": "FUN OCaml",
@@ -1998,8 +1971,8 @@
    "source": "devpost",
    "start": "2027-01-29",
    "end": "2027-01-31",
-   "location": "Champaign, IL (iSchool Hub, 4th Floor)",
-   "country": "United States",
+   "location": "iSchool Hub, 4th Floor",
+   "country": "4th Floor",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -2016,8 +1989,8 @@
    "dates_auto": false,
    "first_seen": "2026-12-15",
    "id": "build-for-illinois-2027",
-   "region": "North America",
-   "state": "Illinois"
+   "region": "Other",
+   "state": ""
   },
   {
    "name": "ElleHacks",
@@ -2134,8 +2107,8 @@
    "source": "devpost",
    "start": "2027-01-30",
    "end": "2027-01-31",
-   "location": "La Jolla, CA (University of California - Jacobs Hall)",
-   "country": "United States",
+   "location": "University of California - Jacobs Hall",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -2152,8 +2125,8 @@
    "dates_auto": false,
    "first_seen": "2026-11-07",
    "id": "h-a-r-d-hack-2027",
-   "region": "North America",
-   "state": "California"
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "HackBU",
@@ -2243,8 +2216,8 @@
    "source": "devpost",
    "start": "2027-01-30",
    "end": "2027-01-31",
-   "location": "Troy, NY (RPI DCC)",
-   "country": "United States",
+   "location": "RPI DCC ",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -2261,8 +2234,8 @@
    "dates_auto": false,
    "first_seen": "2026-11-07",
    "id": "nsh-rpi-2027",
-   "region": "North America",
-   "state": "New York"
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "TAMUhack 2027",
@@ -2484,8 +2457,8 @@
    "source": "devpost",
    "start": "2027-02-05",
    "end": "2027-02-07",
-   "location": "Annandale, VA (Northern Virginia Community College)",
-   "country": "United States",
+   "location": "Northern Virginia Community College",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -2500,8 +2473,8 @@
    "dates_auto": false,
    "first_seen": "2026-11-10",
    "id": "hackva-2027",
-   "region": "North America",
-   "state": "Virginia"
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "HalfStack Phoenix",
@@ -2615,8 +2588,8 @@
    "source": "devpost",
    "start": "2027-02-06",
    "end": "2027-02-07",
-   "location": "New York, NY (Columbia University)",
-   "country": "United States",
+   "location": "Columbia University",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -2632,8 +2605,8 @@
    "dates_auto": false,
    "first_seen": "2026-12-02",
    "id": "columbia-devfest-2027",
-   "region": "North America",
-   "state": "New York"
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "ConUHacksXI",
@@ -2668,8 +2641,8 @@
    "source": "devpost",
    "start": "2027-02-06",
    "end": "2027-02-06",
-   "location": "Philadelphia, PA (Pennovation Works)",
-   "country": "United States",
+   "location": "Pennovation Works",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -2686,8 +2659,8 @@
    "dates_auto": false,
    "first_seen": "2026-11-08",
    "id": "decisions-modeling-for-greater-philadelphia-2027",
-   "region": "North America",
-   "state": "Pennsylvania"
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "Hack@Brown",
@@ -2861,8 +2834,8 @@
    "source": "devpost",
    "start": "2027-02-06",
    "end": "2027-02-07",
-   "location": "East Lansing, MI (MSU - STEM Building)",
-   "country": "United States",
+   "location": "MSU - STEM Building",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -2878,8 +2851,8 @@
    "dates_auto": false,
    "first_seen": "2026-11-07",
    "id": "spartahack-12-2027",
-   "region": "North America",
-   "state": "Michigan"
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "Stevens QuackHacks 2027",
@@ -2888,8 +2861,8 @@
    "source": "devpost",
    "start": "2027-02-06",
    "end": "2027-02-07",
-   "location": "Hoboken, NJ (SIT - Babbio Building)",
-   "country": "United States",
+   "location": " SIT - Babbio Building",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -2905,8 +2878,8 @@
    "dates_auto": false,
    "first_seen": "2026-12-09",
    "id": "stevens-quackhacks-2027",
-   "region": "North America",
-   "state": "New Jersey"
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "FC 2027",
@@ -3225,8 +3198,8 @@
    "source": "devpost",
    "start": "2027-02-19",
    "end": "2027-02-21",
-   "location": "Winnipeg, MB R3T 2N2, Canada (EITC Building, University of Manitoba)",
-   "country": "Canada",
+   "location": "EITC Building, University of Manitoba",
+   "country": "University of Manitoba",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -3242,7 +3215,7 @@
    "dates_auto": false,
    "first_seen": "2026-11-07",
    "id": "devhacks-2027",
-   "region": "North America",
+   "region": "Other",
    "state": ""
   },
   {
@@ -3304,8 +3277,8 @@
    "source": "devpost",
    "start": "2027-02-20",
    "end": "2027-02-21",
-   "location": "Washington, DC (Howard University School of Business)",
-   "country": "United States",
+   "location": "Howard University School of Business",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -3321,8 +3294,8 @@
    "dates_auto": false,
    "first_seen": "2026-11-17",
    "id": "bisonhacks-2027",
-   "region": "North America",
-   "state": "District of Columbia"
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "Business Battlefield 2027",
@@ -3331,8 +3304,8 @@
    "source": "devpost",
    "start": "2027-02-20",
    "end": "2027-02-20",
-   "location": "Yorba Linda, CA (Virginia De Land Theatre)",
-   "country": "United States",
+   "location": " Virginia De Land Theatre",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -3348,8 +3321,8 @@
    "dates_auto": false,
    "first_seen": "2026-11-07",
    "id": "business-battlefield-2027",
-   "region": "North America",
-   "state": "California"
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "Civic Hacks 2027",
@@ -3358,8 +3331,8 @@
    "source": "devpost",
    "start": "2027-02-20",
    "end": "2027-02-21",
-   "location": "Boston, MA (Boston University- CDS)",
-   "country": "United States",
+   "location": "Boston University- CDS",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -3376,8 +3349,8 @@
    "dates_auto": false,
    "first_seen": "2026-11-07",
    "id": "civic-hacks-2027",
-   "region": "North America",
-   "state": "Massachusetts"
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "CUhackit",
@@ -3439,8 +3412,8 @@
    "source": "devpost",
    "start": "2027-02-20",
    "end": "2027-02-21",
-   "location": "Las Vegas, NV (University of Nevada Las Vegas, SEB 1311)",
-   "country": "United States",
+   "location": "University of Nevada Las Vegas, SEB 1311",
+   "country": "SEB 1311",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -3457,8 +3430,8 @@
    "dates_auto": false,
    "first_seen": "2026-11-07",
    "id": "rebelhacks-2027",
-   "region": "North America",
-   "state": "Nevada"
+   "region": "Other",
+   "state": ""
   },
   {
    "name": "Ticket to Hack",
@@ -3494,8 +3467,8 @@
    "source": "devpost",
    "start": "2027-02-20",
    "end": "2027-02-21",
-   "location": "Charlottesville, VA (Rice Hall)",
-   "country": "United States",
+   "location": "Rice Hall",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -3511,8 +3484,8 @@
    "dates_auto": false,
    "first_seen": "2026-11-07",
    "id": "ticket-to-hack-uva-2027",
-   "region": "North America",
-   "state": "Virginia"
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "ATM: Agents, Trust & Money | Agentic Payments Hackathon Toronto 2.0",
@@ -3521,8 +3494,8 @@
    "source": "devpost",
    "start": "2027-02-21",
    "end": "2027-02-28",
-   "location": "Toronto, ON M5H 2W9, Canada (Highline Beta Hub)",
-   "country": "Canada",
+   "location": "Highline Beta Hub",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -3539,7 +3512,7 @@
    "dates_auto": false,
    "first_seen": "2026-12-03",
    "id": "atm-agents-trust-money-agentic-payments-hackathon-toronto-2-0-2027",
-   "region": "North America",
+   "region": "Location TBA",
    "state": ""
   },
   {
@@ -3672,34 +3645,6 @@
    "state": ""
   },
   {
-   "name": "Forgehacks",
-   "url": "https://forgehacks-biztech.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2027-02-27",
-   "end": "2027-02-28",
-   "location": "University Endowment Lands, BC V6T 1Z3, Canada (Pharmacutical Sciences Building)",
-   "country": "Canada",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "In-person",
-    "IoT",
-    "Open Ended",
-    "$6,000 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by UBC BizTech",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "forgehacks-2027",
-   "region": "North America",
-   "state": ""
-  },
-  {
    "name": "HackHERS ",
    "url": "https://ruhackhers.org/",
    "category": "hackathon",
@@ -3732,8 +3677,8 @@
    "source": "devpost",
    "start": "2027-02-27",
    "end": "2027-02-28",
-   "location": "Ewing Township, NJ (The College of New Jersey)",
-   "country": "United States",
+   "location": "The College of New Jersey ",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -3749,8 +3694,8 @@
    "dates_auto": false,
    "first_seen": "2026-11-07",
    "id": "hacktcnj-2027",
-   "region": "North America",
-   "state": "New Jersey"
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "Hook Em Hacks 2027",
@@ -3759,7 +3704,7 @@
    "source": "devpost",
    "start": "2027-02-27",
    "end": "2027-02-28",
-   "location": "Austin, TX",
+   "location": "Austin, TX, USA",
    "country": "United States",
    "online": false,
    "deadline": null,
@@ -3811,7 +3756,7 @@
    "source": "devpost",
    "start": "2027-02-27",
    "end": "2027-02-28",
-   "location": "Mountain View, CA",
+   "location": "Mountain View, CA, USA",
    "country": "United States",
    "online": false,
    "deadline": null,
@@ -4055,8 +4000,8 @@
    "source": "devpost",
    "start": "2027-03-03",
    "end": "2027-03-10",
-   "location": "San Jose, CA (Tully Community Branch Library)",
-   "country": "United States",
+   "location": "Tully Community Branch Library",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -4073,8 +4018,8 @@
    "dates_auto": false,
    "first_seen": "2026-11-07",
    "id": "tech-to-treasure-hackathon-2027",
-   "region": "North America",
-   "state": "California"
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "Hack the Galaxy",
@@ -4083,8 +4028,8 @@
    "source": "devpost",
    "start": "2027-03-06",
    "end": "2027-03-07",
-   "location": "Burnaby, BC V5A 1S6, Canada (Applied Sciences Building - SFU Burnaby)",
-   "country": "Canada",
+   "location": "Applied Sciences Building - SFU Burnaby",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -4100,7 +4045,7 @@
    "dates_auto": false,
    "first_seen": "2026-11-16",
    "id": "hack-the-galaxy-2027",
-   "region": "North America",
+   "region": "Location TBA",
    "state": ""
   },
   {
@@ -4187,7 +4132,7 @@
    "source": "devpost",
    "start": "2027-03-07",
    "end": "2027-03-07",
-   "location": "Orlando, FL",
+   "location": "Orlando, FL, USA",
    "country": "United States",
    "online": false,
    "deadline": null,
@@ -4466,8 +4411,8 @@
    "source": "devpost",
    "start": "2027-03-12",
    "end": "2027-03-14",
-   "location": "Fort Myers, FL (Florida Gulf Coast University)",
-   "country": "United States",
+   "location": "Florida Gulf Coast University",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -4484,8 +4429,8 @@
    "dates_auto": false,
    "first_seen": "2026-11-07",
    "id": "eaglehacks-2027",
-   "region": "North America",
-   "state": "Florida"
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "JSWorld Conference",
@@ -4519,8 +4464,8 @@
    "source": "devpost",
    "start": "2027-03-13",
    "end": "2027-03-13",
-   "location": "Hackensack, NJ (Bergen County Academies)",
-   "country": "United States",
+   "location": "Bergen County Academies",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -4536,8 +4481,8 @@
    "dates_auto": false,
    "first_seen": "2026-12-12",
    "id": "daniel-h-plotnick-memorial-computing-competition-2027",
-   "region": "North America",
-   "state": "New Jersey"
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "FPGA 2027",
@@ -4748,8 +4693,8 @@
    "source": "devpost",
    "start": "2027-03-19",
    "end": "2027-03-21",
-   "location": "Edmonton, AB T6G 2J5, Canada (TBD)",
-   "country": "Canada",
+   "location": "TBD",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -4765,7 +4710,7 @@
    "dates_auto": false,
    "first_seen": "2026-11-13",
    "id": "adahacks-2027",
-   "region": "North America",
+   "region": "Location TBA",
    "state": ""
   },
   {
@@ -4775,8 +4720,8 @@
    "source": "devpost",
    "start": "2027-03-19",
    "end": "2027-03-20",
-   "location": "Hà Đông, Hà Nội, Vietnam (True North International School)",
-   "country": "Vietnam",
+   "location": "True North International School",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -4793,7 +4738,7 @@
    "dates_auto": false,
    "first_seen": "2026-11-10",
    "id": "checkpoint-journeys-hanoi-2027",
-   "region": "Asia",
+   "region": "Location TBA",
    "state": ""
   },
   {
@@ -4828,8 +4773,8 @@
    "source": "devpost",
    "start": "2027-03-20",
    "end": "2027-03-21",
-   "location": "Pembroke, NC (UNC Pembroke)",
-   "country": "United States",
+   "location": "UNC Pembroke",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -4845,8 +4790,8 @@
    "dates_auto": false,
    "first_seen": "2026-11-24",
    "id": "hackuncp-2027",
-   "region": "North America",
-   "state": "North Carolina"
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "HPCA 2027",
@@ -5009,8 +4954,8 @@
    "source": "devpost",
    "start": "2027-03-21",
    "end": "2027-03-21",
-   "location": "Baton Rouge, LA (LSU - Patrick F. Taylor Hall)",
-   "country": "United States",
+   "location": "LSU - Patrick F. Taylor Hall",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -5026,8 +4971,8 @@
    "dates_auto": false,
    "first_seen": "2026-11-09",
    "id": "wics-geaux-hack-2027",
-   "region": "North America",
-   "state": "Louisiana"
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "DATE 2027",
@@ -5239,8 +5184,8 @@
    "source": "devpost",
    "start": "2027-03-26",
    "end": "2027-03-28",
-   "location": "Worcester, MA (WPI - Campus Center)",
-   "country": "United States",
+   "location": "WPI - Campus Center",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -5256,8 +5201,8 @@
    "dates_auto": false,
    "first_seen": "2026-11-07",
    "id": "goathacks-2027",
-   "region": "North America",
-   "state": "Massachusetts"
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "BISV Hacks 2027",
@@ -5266,8 +5211,8 @@
    "source": "devpost",
    "start": "2027-03-27",
    "end": "2027-03-27",
-   "location": "San Jose, CA (BASIS Independent Silicon Valley)",
-   "country": "United States",
+   "location": "BASIS Independent Silicon Valley",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -5284,8 +5229,8 @@
    "dates_auto": false,
    "first_seen": "2026-11-07",
    "id": "bisv-hacks-2027",
-   "region": "North America",
-   "state": "California"
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "DFRWS 2027",
@@ -5550,8 +5495,8 @@
    "location": "Pasadena, CA, U.S.A.",
    "country": "United States",
    "online": false,
-   "deadline": "2026-12-15",
-   "deadline_label": "CFP",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "https://www.sunseccon.org/2027/cfp",
    "topics": [
     "security"
@@ -5652,8 +5597,8 @@
    "location": "Seoul, South Korea",
    "country": "South Korea",
    "online": false,
-   "deadline": "2026-12-15",
-   "deadline_label": "CFP",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "https://docs.google.com/forms/d/e/1FAIpQLSf3h27blnyEaWfL9VgLUKcJw9_I3aPYJ283QtoNQWg733NqWw/viewform",
    "topics": [
     "java"
@@ -6037,8 +5982,8 @@
    "source": "devpost",
    "start": "2027-04-09",
    "end": "2027-04-11",
-   "location": "Nashville, TN (Featheringill Hall)",
-   "country": "United States",
+   "location": "Featheringill Hall",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -6054,8 +5999,8 @@
    "dates_auto": false,
    "first_seen": "2026-12-02",
    "id": "vandyhacks-xiii-2027",
-   "region": "North America",
-   "state": "Tennessee"
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "Build305",
@@ -6064,7 +6009,7 @@
    "source": "devpost",
    "start": "2027-04-10",
    "end": "2027-04-11",
-   "location": "Miami, FL (Venue TBA - Miami, FL)",
+   "location": "Venue TBA - Miami, FL",
    "country": "United States",
    "online": false,
    "deadline": null,
@@ -6321,8 +6266,8 @@
    "location": "Amsterdam, Netherlands",
    "country": "Netherlands",
    "online": false,
-   "deadline": "2026-12-15",
-   "deadline_label": "Paper",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "",
    "topics": [
     "AI/ML"
@@ -6444,8 +6389,8 @@
    "source": "devpost",
    "start": "2027-04-17",
    "end": "2027-04-17",
-   "location": "Oak Hall, VA (Arcadia High School - Gym)",
-   "country": "United States",
+   "location": "Arcadia High School - Gym",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -6461,8 +6406,8 @@
    "dates_auto": false,
    "first_seen": "2026-11-12",
    "id": "firebird-hacks-2027",
-   "region": "North America",
-   "state": "Virginia"
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "Java Day Istanbul",
@@ -6700,8 +6645,8 @@
    "source": "devpost",
    "start": "2027-04-23",
    "end": "2027-04-25",
-   "location": "Mississauga, ON L5B 0G5, Canada (Sheridan College Hazel McCallion Campus)",
-   "country": "Canada",
+   "location": "Sheridan College Hazel McCallion Campus",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -6718,7 +6663,7 @@
    "dates_auto": false,
    "first_seen": "2026-11-07",
    "id": "bearhacks-2027",
-   "region": "North America",
+   "region": "Location TBA",
    "state": ""
   },
   {
@@ -6728,8 +6673,8 @@
    "source": "devpost",
    "start": "2027-04-24",
    "end": "2027-04-30",
-   "location": "Delhi, India (Global Online virtual online)",
-   "country": "India",
+   "location": "Global Online virtual online ",
+   "country": "Online",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -6745,7 +6690,7 @@
    "dates_auto": false,
    "first_seen": "2026-12-15",
    "id": "ss-hacker-team-cybersecurity-ai-global-challenge-2-0-2027",
-   "region": "Asia",
+   "region": "Online",
    "state": ""
   },
   {
@@ -8058,8 +8003,8 @@
    "source": "devpost",
    "start": "2027-05-31",
    "end": "2027-06-17",
-   "location": "Secaucus, NJ (Meadowlands Exposition Center + Online)",
-   "country": "United States",
+   "location": "Meadowlands Exposition Center + Online",
+   "country": "Online",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -8076,8 +8021,8 @@
    "dates_auto": false,
    "first_seen": "2026-11-07",
    "id": "developerweek-new-york-hackathon-2027",
-   "region": "North America",
-   "state": "New Jersey"
+   "region": "Online",
+   "state": ""
   },
   {
    "name": "EuroVis 2027",
@@ -8947,8 +8892,8 @@
    "location": "LinkÃ¶ping University, LinkÃ¶ping, Sweden",
    "country": "Sweden",
    "online": false,
-   "deadline": "2026-12-15",
-   "deadline_label": "Paper",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "",
    "topics": [
     "Security"
@@ -9474,8 +9419,8 @@
    "location": "New York, USA",
    "country": "United States",
    "online": false,
-   "deadline": "2026-12-15",
-   "deadline_label": "Paper",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "",
    "topics": [
     "Security"
@@ -9974,8 +9919,8 @@
    "location": "London, United Kingdom",
    "country": "United Kingdom",
    "online": false,
-   "deadline": "2026-12-15",
-   "deadline_label": "Paper",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "",
    "topics": [
     "Interdisciplinary"
@@ -10617,6 +10562,31 @@
    "state": "Colorado"
   },
   {
+   "name": "SSTD 2027",
+   "url": "https://sstdconf27.github.io/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-08-09",
+   "end": "2027-08-11",
+   "location": "Raleigh, North Carolina, USA",
+   "country": "United States",
+   "online": false,
+   "deadline": "2026-12-19",
+   "deadline_label": "Paper",
+   "deadline_url": "",
+   "topics": [
+    "Databases/Data Mining"
+   ],
+   "rank": "CCF C · CORE B",
+   "notes": "International Symposium on Spatial and Temporal Data",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-12",
+   "id": "sstd-2027",
+   "region": "North America",
+   "state": "North Carolina"
+  },
+  {
    "name": "USENIX Security 2027",
    "url": "https://www.usenix.org/conference/usenixsecurity27",
    "category": "academic",
@@ -11017,31 +10987,6 @@
    "state": ""
   },
   {
-   "name": "SSTD 2027",
-   "url": "https://sstdconf27.github.io/",
-   "category": "academic",
-   "source": "ccfddl",
-   "start": "2027-09-01",
-   "end": "2027-09-03",
-   "location": "Raleigh, North Carolina, USA",
-   "country": "United States",
-   "online": false,
-   "deadline": "2026-12-19",
-   "deadline_label": "Paper",
-   "deadline_url": "",
-   "topics": [
-    "Databases/Data Mining"
-   ],
-   "rank": "CCF C · CORE B",
-   "notes": "International Symposium on Spatial and Temporal Data",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-12",
-   "id": "sstd-2027",
-   "region": "North America",
-   "state": "North Carolina"
-  },
-  {
    "name": "IntelliSys 2027",
    "url": "https://saiconference.com/IntelliSys",
    "category": "academic",
@@ -11051,8 +10996,8 @@
    "location": "Amsterdam, Netherlands",
    "country": "Netherlands",
    "online": false,
-   "deadline": "2026-12-15",
-   "deadline_label": "Paper",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "",
    "topics": [
     "AI/ML"
@@ -11073,8 +11018,8 @@
    "source": "devpost",
    "start": "2027-09-03",
    "end": "2027-09-10",
-   "location": "Santa Clara, CA (Santa Clara Convention Center and Online)",
-   "country": "United States",
+   "location": "Santa Clara Convention Center and Online",
+   "country": "Online",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -11091,8 +11036,8 @@
    "dates_auto": false,
    "first_seen": "2026-11-10",
    "id": "devnetwork-api-cloud-ai-hackathon-2027",
-   "region": "North America",
-   "state": "California"
+   "region": "Online",
+   "state": ""
   },
   {
    "name": "CHES 2027",
@@ -11201,7 +11146,7 @@
    "source": "devpost",
    "start": "2027-09-09",
    "end": "2027-12-10",
-   "location": "Vancouver, BC, Canada",
+   "location": "Vancouver, Canada",
    "country": "Canada",
    "online": false,
    "deadline": null,
@@ -11759,7 +11704,7 @@
    "location": "Nice, France",
    "country": "France",
    "online": false,
-   "deadline": "2026-12-15",
+   "deadline": "2027-01-15",
    "deadline_label": "Paper",
    "deadline_url": "",
    "topics": [
@@ -11956,8 +11901,8 @@
    "source": "devpost",
    "start": "2027-10-23",
    "end": "2027-10-24",
-   "location": "Clemson, SC (Watt Family Innovation Center)",
-   "country": "United States",
+   "location": "Watt Family Innovation Center",
+   "country": "Location TBA",
    "online": false,
    "deadline": null,
    "deadline_label": "",
@@ -11974,8 +11919,8 @@
    "dates_auto": false,
    "first_seen": "2026-11-07",
    "id": "sc-quantathon-v4-2027",
-   "region": "North America",
-   "state": "South Carolina"
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "ISWC 2027",

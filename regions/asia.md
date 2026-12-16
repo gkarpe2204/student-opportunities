@@ -1,8 +1,8 @@
 # 🌍 Student opportunities — Asia
 
-77 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (210) · [Latin America & Caribbean](latin-america-caribbean.md) (10) · [Europe](europe.md) (147) · [Asia](asia.md) (77) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (39) · [Location TBA](location-tba.md) (19)
+71 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (174) · [Latin America & Caribbean](latin-america-caribbean.md) (10) · [Europe](europe.md) (147) · [Asia](asia.md) (71) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (44) · [Location TBA](location-tba.md) (48) · [Other](other.md) (6)
 
-_Last updated: December 15, 2026_
+_Last updated: December 16, 2026_
 
 ## 🖥️ CS & Tech Student Conferences
 
@@ -16,18 +16,13 @@ _Last updated: December 15, 2026_
 
 | Hackathon | Dates | Location | Deadline | Format & focus |
 |---|---|---|---|---|
-| **[U-Tec Hackathon Gamma](https://u-tec-hackathon-gamma.devpost.com/)** | Dec 17–18, 2026 | Bharatpur, Bagmati Province, Nepal (Bharatpur-11, Chitwan) | — | In-person, Education, Health, ₹ 100,000 in prizes |
-| **[Agora Edtech Sprint (HCM)](https://agora-edtech-sprint-hcm.devpost.com/)** 🆕 | Dec 22–28, 2026 | Ho Chi Minh, Vietnam | — | In-person, Communication, DevOps, $8,000 in prizes |
-| **[Interloop AI Hackathon](https://interloop-ai-hackathon.devpost.com/)** | Jan 1–7, 2027 | Gurugram, Haryana, India | — | In-person, Cybersecurity, E-commerce/Retail, ₹ 65,000 in prizes |
-| **[DeFy'27](https://defy-27.devpost.com/)** | Jan 8–10, 2027 | Kovilancheri, Tamil Nadu, India (VIT Chennai) | — | In-person, Beginner Friendly, Blockchain, ₹ 100,000 in prizes |
-| **[Moss Inference Hackathon (Bengaluru Edition)](https://moss-inference-hackathon-blb.devpost.com/)** 🆕 | Jan 13–19, 2027 | Bengaluru, Karnataka, India (OJone Building, Bengaluru.) | — | In-person, Databases, Machine Learning/AI, ₹ 50,000 in prizes |
+| **[Agora Edtech Sprint (HCM)](https://agora-edtech-sprint-hcm.devpost.com/)** 🆕 | Dec 22–28, 2026 | Vietnam | — | In-person, Communication, DevOps, $8,000 in prizes |
+| **[DeFy'27](https://defy.daocommunity.in)** | Jan 9–10, 2027 | Chennai, Tamil Nadu | — | In-person, MLH |
 | **[Techacks 5.0](https://techacks.tech)** | Jan 15–16, 2027 | Rajpura, Punjab | — | In-person, AI, Beginner, MLH |
 | **[Makeathon 9.0](https://makeathon9.mlsctiet.com/)** | Jan 30–31, 2027 | Patiala, Punjab | — | In-person, Hardware, AI, Beginner, MLH |
 | **[BeachHack Season 8](https://www.beachhack.in/)** | Feb 5–7, 2027 | Thrissur, Kerala | — | In-person, Software, MLH |
 | **[HackTU 8.0](https://hacktu.ccstiet.com/)** 🆕 | Feb 6–7, 2027 | Patiala, Punjab | — | In-person, Software, Hardware, MLH |
 | **[NTU Beyond Binary Techathon 2027](https://ntu-beyond-binary-2027.devpost.com/)** | Feb 9–13, 2027 | Singapore | — | In-person, Beginner Friendly, Machine Learning/AI, $10,000 in prizes |
-| **[checkpoint journeys — hanoi](https://checkpoint-journeys-hanoi.devpost.com/)** | Mar 19–20, 2027 | Hà Đông, Hà Nội, Vietnam (True North International School) | — | In-person, Beginner Friendly, Open Ended, $9,112 in prizes |
-| **[SS Hacker Team Cybersecurity & AI Global Challenge 2.0](https://ss-hacker-team-2-0.devpost.com/)** 🆕 | Apr 24–30, 2027 | Delhi, India (Global Online virtual online) | — | In-person, Cybersecurity, Machine Learning/AI |
 
 [⬆️ Back to top](#)
 
@@ -35,7 +30,6 @@ _Last updated: December 15, 2026_
 
 | Conference | Area | Rank | Dates | Location | Next deadline |
 |---|---|---|---|---|---|
-| **[MMAsia 2026](https://www.mmasia2026.org/)** | Graphics/Multimedia | CCF C · CORE C | Dec 15–18, 2026 | VinUniversity, Hanoi, Vietnam | — |
 | **[ACCV 2026](https://accv2026.org/)** | AI/ML | CCF C · CORE B | Dec 16–18, 2026 | Osaka, Japan | — |
 | **[MSN 2026](https://ieee-msn.org/2026)** | Networking | CCF C | Dec 18–20, 2026 | Ningbo, China | — |
 | **[CSCloud 2026](https://www.cloud-conf.net/cscloud/2026/cscloud/)** | Security | CCF C | Dec 19–21, 2026 | Shanghai, China | — |
@@ -58,7 +52,7 @@ _Last updated: December 15, 2026_
 | **[CASA 2027](https://www.cgs-network.org/casaxr27/)** | Graphics/Multimedia | CCF C | Jun 4–6, 2027 | Xi'an, China | Paper: Feb 4 |
 | **[ICMR 2027](https://www.icmr2027.org/)** | Graphics/Multimedia | CCF B · CORE B | Jun 7–10, 2027 | Singapore | Paper: Jan 31 |
 | **[EASE 2027](https://conf.researchr.org/home/ease-2027)** | Software Eng. | CCF C · CORE A | Jun 15–18, 2027 | Hanoi, Vietnam | Paper: Jan 22 |
-| **[GMP 2027](https://gmp-conference-2027.github.io/gmp2027/)** | Graphics/Multimedia | CCF C · CORE C | Jun 21–25, 2027 | Singapore | Paper: Dec 21 ⏰ 6d |
+| **[GMP 2027](https://gmp-conference-2027.github.io/gmp2027/)** | Graphics/Multimedia | CCF C · CORE C | Jun 21–25, 2027 | Singapore | Paper: Dec 21 ⏰ 5d |
 | **[MobiSys 2027](https://www.sigmobile.org/mobisys/2027/)** | Networking | CCF B · CORE A | Jun 21–25, 2027 | Ho Chi Minh City, Vietnam | — |
 | **[SGP 2027](https://sgp2027.github.io/)** | Graphics/Multimedia | CCF B · CORE B | Jun 21–25, 2027 | Singapore | — |
 | **[SMI 2027](https://smiconf.github.io/2027/)** | Graphics/Multimedia | CCF C | Jun 21–25, 2027 | Singapore | Paper: Mar 8 |
@@ -67,7 +61,7 @@ _Last updated: December 15, 2026_
 | **[COLT 2027](https://learningtheory.org/colt2027/)** | AI/ML | CCF B · CORE A* | Jun 28 – Jul 2, 2027 | Tokyo, Japan | Paper: Jan 29 |
 | **[AsiaCCS 2027](https://asiaccs2027.cityu.edu.mo/index.html)** | Security | CCF C · CORE A | Jul 12–16, 2027 | Macau, China | — |
 | **[COMPSAC 2027](https://ieeecompsac.computer.org/2027/)** | Software Eng. | CCF C · CORE B | Jul 13–16, 2027 | Tokyo, Japan | Paper: Jan 31 |
-| **[ICME 2027](https://2027.ieeeicme.org/)** | Graphics/Multimedia | CCF B · CORE A | Jul 13–17, 2027 | Xiamen, China | Paper: Dec 30 |
+| **[ICME 2027](https://2027.ieeeicme.org/)** | Graphics/Multimedia | CCF B · CORE A | Jul 13–17, 2027 | Xiamen, China | Paper: Dec 30 ⏰ 14d |
 | **[ICIC 2027](http://ic-icc.cn/2027/index.php)** | Interdisciplinary | CCF C | Jul 22–26, 2027 | Jinan, China | Paper: Mar 15 |
 | **[IEEE CoG 2027](https://cog2027.u-aizu.ac.jp/)** | Graphics/Multimedia | CORE C | Aug 2–5, 2027 | Aizuwakamatsu, Japan | Paper: Mar 1 |
 | **[IJCAI 2027](https://2027.ijcai.org/)** | AI/ML | CCF B · CORE A* | Aug 7–13, 2027 | Kyoto, Japan | Paper: Jan 11 |
@@ -99,7 +93,7 @@ _Last updated: December 15, 2026_
 | **[SciPy India](https://scipy.in/2026/)** | data, python, opensource | Dec 19–20, 2026 | Chennai, India | — |
 | **[AI Conf Asia](https://aiconf.asia)** | data | Jan 9–10, 2027 | Kathmandu, Nepal | — |
 | **[FUN OCaml](https://fun-ocaml.com)** | opensource | Jan 25–26, 2027 | Bangalore, India 🌐 | — |
-| **[ChurConf](https://kr.churconf.com)** | java | Apr 3, 2027 | Seoul, South Korea | [CFP: Dec 15](https://docs.google.com/forms/d/e/1FAIpQLSf3h27blnyEaWfL9VgLUKcJw9_I3aPYJ283QtoNQWg733NqWw/viewform) ⏰ 0d |
+| **[ChurConf](https://kr.churconf.com)** | java | Apr 3, 2027 | Seoul, South Korea | — |
 | **[AI Coding Summit Asia](https://aicodingsummit.com/asia)** | data | Apr 15–19, 2027 | Singapore, Singapore | [CFP: Jan 12](https://gitnation.com/events/ai-coding-summit-singapore-2027/cfp) |
 | **[GENAIX: Global Generative & Agentic AI Summit](https://genaixworld.com)** | general | Apr 15–16, 2027 | Singapore, Singapore | — |
 | **[React Summit Asia](https://reactsummit.asia)** | javascript | Apr 15–19, 2027 | Singapore, Singapore | [CFP: Jan 4](https://gitnation.com/events/react-summit-asia/cfp) |

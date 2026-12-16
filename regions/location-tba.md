@@ -1,8 +1,8 @@
 # 🌍 Student opportunities — Location TBA
 
-19 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (210) · [Latin America & Caribbean](latin-america-caribbean.md) (10) · [Europe](europe.md) (147) · [Asia](asia.md) (77) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (39) · [Location TBA](location-tba.md) (19)
+48 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (174) · [Latin America & Caribbean](latin-america-caribbean.md) (10) · [Europe](europe.md) (147) · [Asia](asia.md) (71) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (44) · [Location TBA](location-tba.md) (48) · [Other](other.md) (6)
 
-_Last updated: December 15, 2026_
+_Last updated: December 16, 2026_
 
 ## 🎓 Student & Diversity Conferences
 
@@ -46,6 +46,42 @@ _Last updated: December 15, 2026_
 | **[Net Impact Conference](https://netimpact.org)** | TBA | — | — | Sustainable business, Social impact |
 | **[Prospanica Conference & Career Expo](https://www.prospanica.org)** | TBA | — | — | Hispanic business professionals & students, Career fair |
 | **[Reaching Out MBA (ROMBA) Conference](https://www.romba.org)** | TBA | — | — | LGBTQ+ business students, Recruiting |
+
+[⬆️ Back to top](#)
+
+## 🏁 Hackathons
+
+| Hackathon | Dates | Location | Deadline | Format & focus |
+|---|---|---|---|---|
+| **[CruzHacks 2027](https://cruzhacks27.devpost.com/)** 🆕 | Jan 16–17, 2027 | UC Santa Cruz - Stevenson Event Center | — | In-person, Beginner Friendly, Machine Learning/AI, $80,000 in prizes |
+| **[DragonHacks 2027: Fire and Ice](https://dragonhacks-2027.devpost.com/)** | Jan 16–17, 2027 | Bossone Research Ctr - Drexel University | — | In-person, Beginner Friendly, IoT |
+| **[H.A.R.D. Hack 2027](https://h-a-r-d-hack-2027.devpost.com/)** | Jan 30–31, 2027 | University of California - Jacobs Hall | — | In-person, Beginner Friendly, Education, $300 in prizes |
+| **[NSH @RPI 2027](https://nsh-rpi-2027.devpost.com/)** | Jan 30–31, 2027 | RPI DCC  | — | In-person, Beginner Friendly, Productivity, $3,600 in prizes |
+| **[HackVA](https://hackva27.devpost.com/)** | Feb 5–7, 2027 | Northern Virginia Community College | — | In-person, Beginner Friendly |
+| **[Columbia DevFest 2027](https://columbia-devfest-2027.devpost.com/)** | Feb 6–7, 2027 | Columbia University | — | In-person, Beginner Friendly, Machine Learning/AI |
+| **[Decisions Modeling for Greater Philadelphia](https://tbd-hackathon.devpost.com/)** | Feb 6, 2027 | Pennovation Works | — | In-person, Machine Learning/AI, Web, $100 in prizes |
+| **[SpartaHack 12](https://spartahack-12.devpost.com/)** | Feb 6–7, 2027 | MSU - STEM Building | — | In-person, Beginner Friendly, Machine Learning/AI |
+| **[Stevens QuackHacks 2027](https://stevens-quackhacks-27.devpost.com/)** 🆕 | Feb 6–7, 2027 |  SIT - Babbio Building | — | In-person, Beginner Friendly, Social Good |
+| **[BisonHacks 2027](https://bisonhacks-2027.devpost.com/)** | Feb 20–21, 2027 | Howard University School of Business | — | In-person, Beginner Friendly, Social Good |
+| **[Business Battlefield 2027](https://business-battkefuekd.devpost.com/)** | Feb 20, 2027 |  Virginia De Land Theatre | — | In-person, Low/No Code, Voice skills |
+| **[Civic Hacks 2027](https://civic-hacks-2027-32027.devpost.com/)** | Feb 20–21, 2027 | Boston University- CDS | — | In-person, Databases, Machine Learning/AI, $300 in prizes |
+| **[Ticket to Hack 2027 @ UVA](https://ticket-to-hack.devpost.com/)** | Feb 20–21, 2027 | Rice Hall | — | In-person, Beginner Friendly, Music/Art |
+| **[ATM: Agents, Trust & Money \| Agentic Payments Hackathon Toronto 2.0](https://atmhackathon.devpost.com/)** | Feb 21–28, 2027 | Highline Beta Hub | — | In-person, Blockchain, Fintech, $CAD 2,223 in prizes |
+| **[HackTCNJ 2027](https://hacktcnj-2027.devpost.com/)** | Feb 27–28, 2027 | The College of New Jersey  | — | In-person, Beginner Friendly, Cybersecurity |
+| **[Tech to Treasure Hackathon](https://techtotreasure.devpost.com/)** | Mar 3–10, 2027 | Tully Community Branch Library | — | In-person, Beginner Friendly, Education, $450 in prizes |
+| **[Hack the Galaxy](https://hack-the-galaxy-2027.devpost.com/)** | Mar 6–7, 2027 | Applied Sciences Building - SFU Burnaby | — | In-person, Beginner Friendly, Databases |
+| **[EagleHacks 2027](https://eaglehacks2027.devpost.com/)** | Mar 12–14, 2027 | Florida Gulf Coast University | — | In-person, Beginner Friendly, Machine Learning/AI, $250 in prizes |
+| **[Daniel H. Plotnick Memorial Computing Competition](https://dhpmcc.devpost.com/)** 🆕 | Mar 13, 2027 | Bergen County Academies | — | In-person, Beginner Friendly, Education |
+| **[AdaHacks 2027](https://adahacks-2027.devpost.com/)** | Mar 19–21, 2027 | TBD | — | In-person, Beginner Friendly, Design |
+| **[checkpoint journeys — hanoi](https://checkpoint-journeys-hanoi.devpost.com/)** | Mar 19–20, 2027 | True North International School | — | In-person, Beginner Friendly, Open Ended, $9,112 in prizes |
+| **[HackUNCP 2027](https://hackuncp-2027.devpost.com/)** | Mar 20–21, 2027 | UNC Pembroke | — | In-person, Beginner Friendly, Open Ended |
+| **[WiCS Geaux Hack 2027](https://wics-geaux-hack-2027.devpost.com/)** | Mar 21, 2027 | LSU - Patrick F. Taylor Hall | — | In-person, Machine Learning/AI, Mobile |
+| **[GoatHacks 2027](https://goathacks-2027.devpost.com/)** | Mar 26–28, 2027 | WPI - Campus Center | — | In-person, Beginner Friendly, IoT |
+| **[BISV Hacks 2027](https://bisv-hacks-2027.devpost.com/)** | Mar 27, 2027 | BASIS Independent Silicon Valley | — | In-person, Beginner Friendly, Open Ended, $250 in prizes |
+| **[VandyHacks XIII](https://vandyhacks-xiii.devpost.com/)** | Apr 9–11, 2027 | Featheringill Hall | — | In-person, Beginner Friendly, Open Ended |
+| **[Firebird Hacks 2027](https://firebird-hacks-32077.devpost.com/)** | Apr 17, 2027 | Arcadia High School - Gym | — | In-person, Beginner Friendly, Cybersecurity |
+| **[BearHacks 2027](https://bearhacks2027.devpost.com/)** | Apr 23–25, 2027 | Sheridan College Hazel McCallion Campus | — | In-person, Machine Learning/AI, Mobile, $CAD 10,000 in prizes |
+| **[SC Quantathon v4](https://sc-quantathon-v4.devpost.com/)** | Oct 23–24, 2027 | Watt Family Innovation Center | — | In-person, Beginner Friendly, Machine Learning/AI, $250 in prizes |
 
 [⬆️ Back to top](#)
 
