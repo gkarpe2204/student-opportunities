@@ -1,6 +1,6 @@
 # 🌍 Student opportunities — Europe
 
-147 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (174) · [Latin America & Caribbean](latin-america-caribbean.md) (10) · [Europe](europe.md) (147) · [Asia](asia.md) (71) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (44) · [Location TBA](location-tba.md) (48) · [Other](other.md) (6)
+148 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (176) · [Latin America & Caribbean](latin-america-caribbean.md) (10) · [Europe](europe.md) (148) · [Asia](asia.md) (72) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (45) · [Location TBA](location-tba.md) (48) · [Other](other.md) (6)
 
 _Last updated: December 16, 2026_
 
@@ -9,6 +9,7 @@ _Last updated: December 16, 2026_
 | Hackathon | Dates | Location | Deadline | Format & focus |
 |---|---|---|---|---|
 | **[LeedsHack 2027](https://leedshack.com/)** | Jan 30–31, 2027 | Leeds, West Yorkshire | — | In-person, MLH |
+| **[ImpactHack Bristol](https://impact-hack.com)** 🆕 | Feb 13–14, 2027 | Bristol, Bristol | — | In-person, Software, AI, Datathon, MLH |
 | **[HackUDC](https://hackudc.com)** | Feb 26–28, 2027 | A Coruña, A Coruña | — | In-person, Software, MLH |
 
 [⬆️ Back to top](#)
@@ -39,7 +40,7 @@ _Last updated: December 16, 2026_
 | **[ASPLOS 2027](https://www.asplos-conference.org/asplos2027/cfp/)** | Systems/Architecture | CCF A · CORE A* | Apr 11–15, 2027 | Heraklion, Crete, Greece | — |
 | **[EUROCRYPT 2027](https://eurocrypt.iacr.org/2027/)** | Security | CCF A · CORE A* | Apr 11–15, 2027 | Eindhoven, Netherlands | — |
 | **[REFSQ 2027](https://2027.refsq.org/)** | Software Eng. | CCF C · CORE B | Apr 12–15, 2027 | Basel, Switzerland | — |
-| **[CVC 2027](https://saiconference.com/CVC)** | AI/ML | — | Apr 15–16, 2027 | Amsterdam, Netherlands | — |
+| **[CVC 2027](https://saiconference.com/CVC)** | AI/ML | — | Apr 15–16, 2027 | Amsterdam, Netherlands | Paper: Jan 15 |
 | **[ESANN 2027](https://www.esann.org/)** | AI/ML | CORE B | Apr 21–23, 2027 | Bruges, Belgium and Online | — |
 | **[ICPC 2027](https://conf.researchr.org/home/icpc-2027)** | Software Eng. | CCF B · CORE A | Apr 25–26, 2027 | Dublin, Ireland | — |
 | **[ICSE 2027](https://conf.researchr.org/home/icse-2027)** | Software Eng. | CCF A · CORE A* | Apr 25 – May 1, 2027 | Dublin, Ireland | — |

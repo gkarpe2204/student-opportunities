@@ -1,6 +1,6 @@
 # 🌍 Student opportunities — North America
 
-174 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (174) · [Latin America & Caribbean](latin-america-caribbean.md) (10) · [Europe](europe.md) (147) · [Asia](asia.md) (71) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (44) · [Location TBA](location-tba.md) (48) · [Other](other.md) (6)
+176 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (176) · [Latin America & Caribbean](latin-america-caribbean.md) (10) · [Europe](europe.md) (148) · [Asia](asia.md) (72) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (45) · [Location TBA](location-tba.md) (48) · [Other](other.md) (6)
 
 _Last updated: December 16, 2026_
 
@@ -73,6 +73,7 @@ _Last updated: December 16, 2026_
 | **[QHacks](https://qhacks.io)** | Jan 29–31, 2027 | Kingston, Ontario | — | In-person, Hardware, MLH |
 | **[Code for Change](https://code-4-change.com/)** | Jan 30–31, 2027 | Gainesville, Florida | — | In-person, Hardware, MLH |
 | **[HackBU](https://hackbu.org/)** | Jan 30–31, 2027 | Vestal, NY | — | In-person, MLH |
+| **[RoseHack](https://rosehackucr.com/)** 🆕 | Jan 30–31, 2027 | Riverside, California | — | In-person, Diversity, Beginner, MLH |
 | **[TAMUhack 2027](https://th27.tamuhack.org/)** 🆕 | Jan 30–31, 2027 | College Station, TX | — | In-person, MLH |
 | **[PennApps](https://pennapps.com)** | Feb 5–7, 2027 ⚠️ | Philadelphia, PA | Deadline ⚠️: Jan 6 | In-person, UPenn |
 | **[UGAHacks ](https://12.ugahacks.com/)** | Feb 5–7, 2027 | Athens , Georgia | — | In-person, MLH |
@@ -90,6 +91,7 @@ _Last updated: December 16, 2026_
 | **[Ticket to Hack](https://ticket-to-hack.vercel.app/)** | Feb 20–21, 2027 | Charlottesville, Virginia | — | In-person, Software, MLH |
 | **[HackIllinois](https://www.hackillinois.org/)** | Feb 26–28, 2027 | Urbana, Illinois | — | In-person, MLH |
 | **[Hacklytics 2027](https://hacklytics2027.web.app/)** | Feb 26–28, 2027 | Atlanta, GA | — | In-person, MLH |
+| **[Hacktech by Caltech](https://hack.caltech.edu/)** 🆕 | Feb 26–28, 2027 | Pasadena, California | — | In-person, Software, AI, Healthcare, Cybersecurity, MLH |
 | **[HackHERS ](https://ruhackhers.org/)** | Feb 27–28, 2027 | New Brunswick, New Jersey | — | In-person, MLH |
 | **[Hook Em Hacks 2027](https://hook-em-hacks-2027.devpost.com/)** | Feb 27–28, 2027 | Austin, TX, USA | — | In-person, Open Ended, $1,000 in prizes |
 | **[LancerHacks X](https://lancerhacks-x-32290.devpost.com/)** | Feb 27–28, 2027 | Mountain View, CA, USA | — | In-person, Beginner Friendly, Machine Learning/AI |

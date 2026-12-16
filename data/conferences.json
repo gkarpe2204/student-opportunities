@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-16",
- "count": 515,
+ "count": 520,
  "conferences": [
   {
    "name": "ACCV 2026",
@@ -78,33 +78,6 @@
    "first_seen": "2026-12-05",
    "id": "u-tec-hackathon-gamma-2026",
    "region": "Other",
-   "state": ""
-  },
-  {
-   "name": "hack55",
-   "url": "https://hack55.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-18",
-   "end": "2026-12-21",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Beginner Friendly",
-    "Social Good"
-   ],
-   "rank": "",
-   "notes": "Hosted by hack55",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-03",
-   "id": "hack55-2026",
-   "region": "Online",
    "state": ""
   },
   {
@@ -881,6 +854,33 @@
    "first_seen": "2026-11-18",
    "id": "hack-canada-2027",
    "region": "North America",
+   "state": ""
+  },
+  {
+   "name": "LyfeHacks 2027",
+   "url": "https://lyfehacks.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-08",
+   "end": "2027-01-10",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Beginner Friendly",
+    "Design"
+   ],
+   "rank": "",
+   "notes": "Hosted by Nerds Room Singapore",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-16",
+   "id": "lyfehacks-2027",
+   "region": "Online",
    "state": ""
   },
   {
@@ -2021,6 +2021,33 @@
    "state": ""
   },
   {
+   "name": "hack55",
+   "url": "https://hack55.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-29",
+   "end": "2027-02-01",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Beginner Friendly",
+    "Social Good"
+   ],
+   "rank": "",
+   "notes": "Hosted by hack55",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-16",
+   "id": "hack55-2027",
+   "region": "Online",
+   "state": ""
+  },
+  {
    "name": "HackHive",
    "url": "https://www.hackhive.ca/",
    "category": "hackathon",
@@ -2236,6 +2263,34 @@
    "id": "nsh-rpi-2027",
    "region": "Location TBA",
    "state": ""
+  },
+  {
+   "name": "RoseHack",
+   "url": "https://rosehackucr.com/",
+   "category": "hackathon",
+   "source": "mlh",
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "location": "Riverside, California",
+   "country": "United States",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Diversity",
+    "Beginner",
+    "MLH"
+   ],
+   "rank": "",
+   "notes": "",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-16",
+   "id": "rosehack-2027",
+   "region": "North America",
+   "state": "California"
   },
   {
    "name": "TAMUhack 2027",
@@ -3010,6 +3065,64 @@
    "state": "California"
   },
   {
+   "name": "ImpactHack Bristol",
+   "url": "https://impact-hack.com",
+   "category": "hackathon",
+   "source": "mlh",
+   "start": "2027-02-13",
+   "end": "2027-02-14",
+   "location": "Bristol, Bristol",
+   "country": "United Kingdom",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Software",
+    "AI",
+    "Datathon",
+    "MLH"
+   ],
+   "rank": "",
+   "notes": "",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-16",
+   "id": "impacthack-bristol-2027",
+   "region": "Europe",
+   "state": ""
+  },
+  {
+   "name": "ImpactHack Mumbai",
+   "url": "https://impact-hack.com",
+   "category": "hackathon",
+   "source": "mlh",
+   "start": "2027-02-13",
+   "end": "2027-02-14",
+   "location": "Mumbai, Maharashtra",
+   "country": "India",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Software",
+    "AI",
+    "Datathon",
+    "MLH"
+   ],
+   "rank": "",
+   "notes": "",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-16",
+   "id": "impacthack-mumbai-2027",
+   "region": "Asia",
+   "state": ""
+  },
+  {
    "name": "InnovateHer",
    "url": "https://innovateherhacks.org/",
    "category": "hackathon",
@@ -3616,6 +3729,36 @@
    "id": "hacklytics-2027",
    "region": "North America",
    "state": "Georgia"
+  },
+  {
+   "name": "Hacktech by Caltech",
+   "url": "https://hack.caltech.edu/",
+   "category": "hackathon",
+   "source": "mlh",
+   "start": "2027-02-26",
+   "end": "2027-02-28",
+   "location": "Pasadena, California",
+   "country": "United States",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Software",
+    "AI",
+    "Healthcare",
+    "Cybersecurity",
+    "MLH"
+   ],
+   "rank": "",
+   "notes": "",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-16",
+   "id": "hacktech-by-caltech-2027",
+   "region": "North America",
+   "state": "California"
   },
   {
    "name": "HackUDC",
@@ -6266,8 +6409,8 @@
    "location": "Amsterdam, Netherlands",
    "country": "Netherlands",
    "online": false,
-   "deadline": null,
-   "deadline_label": "",
+   "deadline": "2027-01-15",
+   "deadline_label": "Paper",
    "deadline_url": "",
    "topics": [
     "AI/ML"
