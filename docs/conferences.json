@@ -1,32 +1,7 @@
 {
- "updated": "2026-12-16",
- "count": 520,
+ "updated": "2026-12-17",
+ "count": 519,
  "conferences": [
-  {
-   "name": "ACCV 2026",
-   "url": "https://accv2026.org/",
-   "category": "academic",
-   "source": "ccfddl",
-   "start": "2026-12-16",
-   "end": "2026-12-18",
-   "location": "Osaka, Japan",
-   "country": "Japan",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "AI/ML"
-   ],
-   "rank": "CCF C · CORE B",
-   "notes": "Asian Conference on Computer Vision",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "accv-2026",
-   "region": "Asia",
-   "state": ""
-  },
   {
    "name": "AI for Developers",
    "url": "https://aiconference.dev",
@@ -50,34 +25,6 @@
    "first_seen": "2026-11-07",
    "id": "ai-for-developers-2026",
    "region": "Online",
-   "state": ""
-  },
-  {
-   "name": "U-Tec Hackathon Gamma",
-   "url": "https://u-tec-hackathon-gamma.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-17",
-   "end": "2026-12-18",
-   "location": "Bharatpur-11, Chitwan",
-   "country": "Chitwan",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "In-person",
-    "Education",
-    "Health",
-    "₹ 100,000 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by United Technical College",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-05",
-   "id": "u-tec-hackathon-gamma-2026",
-   "region": "Other",
    "state": ""
   },
   {
@@ -364,7 +311,7 @@
     "Online",
     "Beginner Friendly",
     "Machine Learning/AI",
-    "$19,600 in prizes"
+    "$20,540 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by Checkpoint",
@@ -675,6 +622,34 @@
    "state": ""
   },
   {
+   "name": "QTigerTraceX",
+   "url": "https://qtigertracex.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-02",
+   "end": "2027-01-04",
+   "location": "Chennai- tamilnadu",
+   "country": "Location TBA",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Low/No Code",
+    "Machine Learning/AI",
+    "₹ 30,000 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by School of Information Sciences",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-17",
+   "id": "qtigertracex-2027",
+   "region": "Location TBA",
+   "state": ""
+  },
+  {
    "name": "HICSS 2027",
    "url": "https://hicss.hawaii.edu/",
    "category": "academic",
@@ -791,7 +766,7 @@
     "Online",
     "Gaming",
     "Machine Learning/AI",
-    "$15,560 in prizes"
+    "$16,393 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by Checkpoint",
@@ -1247,6 +1222,34 @@
    "state": "California"
   },
   {
+   "name": "Cruzhacks",
+   "url": "https://cruzhacks.com",
+   "category": "hackathon",
+   "source": "mlh",
+   "start": "2027-01-15",
+   "end": "2027-01-17",
+   "location": "Santa Cruz, California",
+   "country": "United States",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "AI",
+    "Beginner",
+    "MLH"
+   ],
+   "rank": "",
+   "notes": "",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-13",
+   "id": "cruzhacks-2027",
+   "region": "North America",
+   "state": "California"
+  },
+  {
    "name": "HackStorm 3.0: Sense, Think and Act",
    "url": "https://hackstorm3.devpost.com/",
    "category": "hackathon",
@@ -1379,34 +1382,6 @@
    "first_seen": "2026-11-07",
    "id": "uottahack-9-2027",
    "region": "North America",
-   "state": ""
-  },
-  {
-   "name": "CruzHacks 2027",
-   "url": "https://cruzhacks27.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2027-01-16",
-   "end": "2027-01-17",
-   "location": "UC Santa Cruz - Stevenson Event Center",
-   "country": "Location TBA",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "In-person",
-    "Beginner Friendly",
-    "Machine Learning/AI",
-    "$80,000 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by CruzHacks",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-13",
-   "id": "cruzhacks-2027",
-   "region": "Location TBA",
    "state": ""
   },
   {
@@ -1751,6 +1726,34 @@
    "first_seen": "2026-12-02",
    "id": "technova-2027",
    "region": "North America",
+   "state": ""
+  },
+  {
+   "name": "H.A.R.D. Hack 2027",
+   "url": "https://h-a-r-d-hack-2027.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "location": "University of California - Jacobs Hall",
+   "country": "Location TBA",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Beginner Friendly",
+    "Education",
+    "$300 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by HKN (Eta Kappa Nu)",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-11-07",
+   "id": "h-a-r-d-hack-2027",
+   "region": "Location TBA",
    "state": ""
   },
   {
@@ -2126,34 +2129,6 @@
    "id": "code-for-change-2027",
    "region": "North America",
    "state": "Florida"
-  },
-  {
-   "name": "H.A.R.D. Hack 2027",
-   "url": "https://h-a-r-d-hack-2027.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2027-01-30",
-   "end": "2027-01-31",
-   "location": "University of California - Jacobs Hall",
-   "country": "Location TBA",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "In-person",
-    "Beginner Friendly",
-    "Education",
-    "$300 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by HKN (Eta Kappa Nu)",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "h-a-r-d-hack-2027",
-   "region": "Location TBA",
-   "state": ""
   },
   {
    "name": "HackBU",
@@ -2817,6 +2792,9 @@
     "In-person",
     "Software",
     "Hardware",
+    "AI",
+    "Game Jam",
+    "Cybersecurity",
     "MLH"
    ],
    "rank": "",
@@ -4873,7 +4851,7 @@
     "In-person",
     "Beginner Friendly",
     "Open Ended",
-    "$9,112 in prizes"
+    "$9,934 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by Checkpoint",
