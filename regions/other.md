@@ -1,8 +1,8 @@
 # 🌍 Student opportunities — Other
 
-5 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (177) · [Latin America & Caribbean](latin-america-caribbean.md) (10) · [Europe](europe.md) (148) · [Asia](asia.md) (71) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (45) · [Location TBA](location-tba.md) (48) · [Other](other.md) (5)
+5 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (177) · [Latin America & Caribbean](latin-america-caribbean.md) (10) · [Europe](europe.md) (148) · [Asia](asia.md) (71) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (44) · [Location TBA](location-tba.md) (49) · [Other](other.md) (5)
 
-_Last updated: December 17, 2026_
+_Last updated: December 18, 2026_
 
 ## 🏁 Hackathons
 

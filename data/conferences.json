@@ -1,32 +1,7 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "count": 519,
  "conferences": [
-  {
-   "name": "AI for Developers",
-   "url": "https://aiconference.dev",
-   "category": "industry",
-   "source": "confs.tech",
-   "start": "2026-12-17",
-   "end": "2026-12-18",
-   "location": "Online",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "https://aiconference.dev/cfp",
-   "topics": [
-    "data"
-   ],
-   "rank": "",
-   "notes": "",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "ai-for-developers-2026",
-   "region": "Online",
-   "state": ""
-  },
   {
    "name": "ICVRV 2026",
    "url": "https://icvrv2026.aconf.org/",
@@ -311,7 +286,7 @@
     "Online",
     "Beginner Friendly",
     "Machine Learning/AI",
-    "$20,540 in prizes"
+    "$25,563 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by Checkpoint",
@@ -619,6 +594,33 @@
    "first_seen": "2026-12-03",
    "id": "frostbyte-2027",
    "region": "Online",
+   "state": ""
+  },
+  {
+   "name": "Interlake Programming Club 2026 Winter Hackathon",
+   "url": "https://ipc-26-winter-hackathon.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-02",
+   "end": "2027-01-04",
+   "location": "Interlake High School",
+   "country": "Location TBA",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Beginner Friendly",
+    "Cybersecurity"
+   ],
+   "rank": "",
+   "notes": "Hosted by Interlake Programming Club",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-18",
+   "id": "interlake-programming-club-winter-hackathon-2027",
+   "region": "Location TBA",
    "state": ""
   },
   {
@@ -3723,10 +3725,7 @@
    "deadline_url": "",
    "topics": [
     "In-person",
-    "Software",
     "AI",
-    "Healthcare",
-    "Cybersecurity",
     "MLH"
    ],
    "rank": "",
@@ -4143,7 +4142,7 @@
    "state": ""
   },
   {
-   "name": "Hack the Galaxy",
+   "name": "Hack the Galaxy 2027",
    "url": "https://hack-the-galaxy-2027.devpost.com/",
    "category": "hackathon",
    "source": "devpost",
@@ -7777,8 +7776,8 @@
    "location": "Limassol, Cyprus",
    "country": "Cyprus",
    "online": false,
-   "deadline": "2026-12-17",
-   "deadline_label": "Paper",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "",
    "topics": [
     "Databases/Data Mining"

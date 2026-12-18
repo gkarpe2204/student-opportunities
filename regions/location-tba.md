@@ -1,8 +1,8 @@
 # 🌍 Student opportunities — Location TBA
 
-48 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (177) · [Latin America & Caribbean](latin-america-caribbean.md) (10) · [Europe](europe.md) (148) · [Asia](asia.md) (71) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (45) · [Location TBA](location-tba.md) (48) · [Other](other.md) (5)
+49 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (177) · [Latin America & Caribbean](latin-america-caribbean.md) (10) · [Europe](europe.md) (148) · [Asia](asia.md) (71) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (44) · [Location TBA](location-tba.md) (49) · [Other](other.md) (5)
 
-_Last updated: December 17, 2026_
+_Last updated: December 18, 2026_
 
 ## 🎓 Student & Diversity Conferences
 
@@ -53,6 +53,7 @@ _Last updated: December 17, 2026_
 
 | Hackathon | Dates | Location | Deadline | Format & focus |
 |---|---|---|---|---|
+| **[Interlake Programming Club 2026 Winter Hackathon](https://ipc-26-winter-hackathon.devpost.com/)** 🆕 | Jan 2–4, 2027 | Interlake High School | — | In-person, Beginner Friendly, Cybersecurity |
 | **[QTigerTraceX](https://qtigertracex.devpost.com/)** 🆕 | Jan 2–4, 2027 | Chennai- tamilnadu | — | In-person, Low/No Code, Machine Learning/AI, ₹ 30,000 in prizes |
 | **[DragonHacks 2027: Fire and Ice](https://dragonhacks-2027.devpost.com/)** | Jan 16–17, 2027 | Bossone Research Ctr - Drexel University | — | In-person, Beginner Friendly, IoT |
 | **[H.A.R.D. Hack 2027](https://h-a-r-d-hack-2027.devpost.com/)** | Jan 23–24, 2027 | University of California - Jacobs Hall | — | In-person, Beginner Friendly, Education, $300 in prizes |
@@ -69,7 +70,7 @@ _Last updated: December 17, 2026_
 | **[ATM: Agents, Trust & Money \| Agentic Payments Hackathon Toronto 2.0](https://atmhackathon.devpost.com/)** | Feb 21–28, 2027 | Highline Beta Hub | — | In-person, Blockchain, Fintech, $CAD 2,223 in prizes |
 | **[HackTCNJ 2027](https://hacktcnj-2027.devpost.com/)** | Feb 27–28, 2027 | The College of New Jersey  | — | In-person, Beginner Friendly, Cybersecurity |
 | **[Tech to Treasure Hackathon](https://techtotreasure.devpost.com/)** | Mar 3–10, 2027 | Tully Community Branch Library | — | In-person, Beginner Friendly, Education, $450 in prizes |
-| **[Hack the Galaxy](https://hack-the-galaxy-2027.devpost.com/)** | Mar 6–7, 2027 | Applied Sciences Building - SFU Burnaby | — | In-person, Beginner Friendly, Databases |
+| **[Hack the Galaxy 2027](https://hack-the-galaxy-2027.devpost.com/)** | Mar 6–7, 2027 | Applied Sciences Building - SFU Burnaby | — | In-person, Beginner Friendly, Databases |
 | **[EagleHacks 2027](https://eaglehacks2027.devpost.com/)** | Mar 12–14, 2027 | Florida Gulf Coast University | — | In-person, Beginner Friendly, Machine Learning/AI, $250 in prizes |
 | **[Daniel H. Plotnick Memorial Computing Competition](https://dhpmcc.devpost.com/)** 🆕 | Mar 13, 2027 | Bergen County Academies | — | In-person, Beginner Friendly, Education |
 | **[AdaHacks 2027](https://adahacks-2027.devpost.com/)** | Mar 19–21, 2027 | TBD | — | In-person, Beginner Friendly, Design |
