@@ -1,111 +1,7 @@
 {
- "updated": "2026-12-18",
- "count": 519,
+ "updated": "2026-12-19",
+ "count": 516,
  "conferences": [
-  {
-   "name": "ICVRV 2026",
-   "url": "https://icvrv2026.aconf.org/",
-   "category": "academic",
-   "source": "ccfddl",
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "location": "ValparaÃ­so, Chile",
-   "country": "Chile",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Graphics/Multimedia"
-   ],
-   "rank": "",
-   "notes": "International Conference on Virtual Reality and Visualization",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "icvrv-2026",
-   "region": "Latin America & Caribbean",
-   "state": ""
-  },
-  {
-   "name": "MSN 2026",
-   "url": "https://ieee-msn.org/2026",
-   "category": "academic",
-   "source": "ccfddl",
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "location": "Ningbo, China",
-   "country": "China",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Networking"
-   ],
-   "rank": "CCF C",
-   "notes": "International Conference on Mobility, Sensing and Networking",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "msn-2026",
-   "region": "Asia",
-   "state": ""
-  },
-  {
-   "name": "OVO Hack 48",
-   "url": "https://ovo-hack-48.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Beginner Friendly",
-    "Machine Learning/AI"
-   ],
-   "rank": "",
-   "notes": "Hosted by Ovo Talent",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-16",
-   "id": "ovo-hack-48-2026",
-   "region": "Online",
-   "state": ""
-  },
-  {
-   "name": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
-   "url": "https://codethecure-winter-hackathon.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-19",
-   "end": "2027-01-06",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Education",
-    "Health"
-   ],
-   "rank": "",
-   "notes": "Hosted by CodeTheCure",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-06",
-   "id": "codethecure-winter-hackathon-advancing-the-future-of-oncology-2026",
-   "region": "Online",
-   "state": ""
-  },
   {
    "name": "Cosmo Hacks 2026",
    "url": "https://cosmohacks.devpost.com/",
@@ -341,7 +237,8 @@
    "topics": [
     "Online",
     "Machine Learning/AI",
-    "Open Ended"
+    "Open Ended",
+    "$500 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by Ronak Sarda",
@@ -768,7 +665,7 @@
     "Online",
     "Gaming",
     "Machine Learning/AI",
-    "$16,393 in prizes"
+    "$18,221 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by Checkpoint",
@@ -2239,6 +2136,33 @@
    "first_seen": "2026-11-07",
    "id": "nsh-rpi-2027",
    "region": "Location TBA",
+   "state": ""
+  },
+  {
+   "name": "PolyHacks 2027",
+   "url": "https://polyhacks.io",
+   "category": "hackathon",
+   "source": "mlh",
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "location": "Montreal, Quebec",
+   "country": "Canada",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Beginner",
+    "MLH"
+   ],
+   "rank": "",
+   "notes": "",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-19",
+   "id": "polyhacks-2027",
+   "region": "North America",
    "state": ""
   },
   {
@@ -4664,8 +4588,8 @@
    "location": "Amsterdam, Netherlands",
    "country": "Netherlands",
    "online": false,
-   "deadline": "2026-12-18",
-   "deadline_label": "CFP",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "https://sessionize.com/dawn-conferences-2027",
    "topics": [
     "ux",
@@ -4691,8 +4615,8 @@
    "location": "Amsterdam, Netherlands",
    "country": "Netherlands",
    "online": false,
-   "deadline": "2026-12-18",
-   "deadline_label": "CFP",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "https://sessionize.com/dawn-conferences-2027",
    "topics": [
     "data"
@@ -4741,8 +4665,8 @@
    "location": "Amsterdam, Netherlands",
    "country": "Netherlands",
    "online": false,
-   "deadline": "2026-12-18",
-   "deadline_label": "CFP",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "https://sessionize.com/dawn-conferences-2027",
    "topics": [
     "general"
@@ -7200,8 +7124,8 @@
    "location": "New York City, USA",
    "country": "United States",
    "online": false,
-   "deadline": "2026-12-18",
-   "deadline_label": "Paper",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "",
    "topics": [
     "Software Eng."

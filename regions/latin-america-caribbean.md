@@ -1,14 +1,13 @@
 # 🌍 Student opportunities — Latin America & Caribbean
 
-10 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (177) · [Latin America & Caribbean](latin-america-caribbean.md) (10) · [Europe](europe.md) (148) · [Asia](asia.md) (71) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (44) · [Location TBA](location-tba.md) (49) · [Other](other.md) (5)
+9 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (178) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (148) · [Asia](asia.md) (70) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (42) · [Location TBA](location-tba.md) (49) · [Other](other.md) (5)
 
-_Last updated: December 18, 2026_
+_Last updated: December 19, 2026_
 
 ## 📚 Academic CS Conferences (paper deadlines)
 
 | Conference | Area | Rank | Dates | Location | Next deadline |
 |---|---|---|---|---|---|
-| **[ICVRV 2026](https://icvrv2026.aconf.org/)** | Graphics/Multimedia | — | Dec 18–20, 2026 | ValparaÃ­so, Chile | — |
 | **[FC 2027](https://fc27.ifca.ai/)** | Security | CCF C · CORE A | Feb 8–12, 2027 | Barbados | — |
 | **[WCNC 2027](https://wcnc2027.ieee-wcnc.org/)** | Networking | CCF C · CORE B | Apr 5–8, 2027 | Panama City, Panama | — |
 | **[ICML 2027](https://icml.cc/Conferences/2027)** | AI/ML | CCF A · CORE A* | Aug 2–4, 2027 | Riocentro, Rio de Janeiro, Brazil | Paper: Jan 22 |
