@@ -1,8 +1,8 @@
 # 🌍 Student opportunities — Asia
 
-70 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (178) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (148) · [Asia](asia.md) (70) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (42) · [Location TBA](location-tba.md) (49) · [Other](other.md) (5)
+68 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (179) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (148) · [Asia](asia.md) (68) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (44) · [Location TBA](location-tba.md) (50) · [Other](other.md) (5)
 
-_Last updated: December 19, 2026_
+_Last updated: December 20, 2026_
 
 ## 🖥️ CS & Tech Student Conferences
 
@@ -31,7 +31,6 @@ _Last updated: December 19, 2026_
 
 | Conference | Area | Rank | Dates | Location | Next deadline |
 |---|---|---|---|---|---|
-| **[CSCloud 2026](https://www.cloud-conf.net/cscloud/2026/cscloud/)** | Security | CCF C | Dec 19–21, 2026 | Shanghai, China | — |
 | **[ISPA 2026](https://ieee-ai-for-science.org/2026/ispa/)** | Systems/Architecture | CCF C · CORE C | Dec 27–30, 2026 | Kuala Lumpur, Malaysia | — |
 | **[MMM 2027](https://www.mmm2027.net/)** | Graphics/Multimedia | CCF C · CORE B | Jan 5–8, 2027 | Siem Reap, Cambodia | — |
 | **[IFIP WG 11.9 2027](https://www.ifip119.org/Conferences/)** | Security | CCF C | Jan 7–8, 2027 | New Delhi, India | — |
@@ -51,7 +50,7 @@ _Last updated: December 19, 2026_
 | **[CASA 2027](https://www.cgs-network.org/casaxr27/)** | Graphics/Multimedia | CCF C | Jun 4–6, 2027 | Xi'an, China | Paper: Feb 4 |
 | **[ICMR 2027](https://www.icmr2027.org/)** | Graphics/Multimedia | CCF B · CORE B | Jun 7–10, 2027 | Singapore | Paper: Jan 31 |
 | **[EASE 2027](https://conf.researchr.org/home/ease-2027)** | Software Eng. | CCF C · CORE A | Jun 15–18, 2027 | Hanoi, Vietnam | Paper: Jan 22 |
-| **[GMP 2027](https://gmp-conference-2027.github.io/gmp2027/)** | Graphics/Multimedia | CCF C · CORE C | Jun 21–25, 2027 | Singapore | Paper: Dec 21 ⏰ 2d |
+| **[GMP 2027](https://gmp-conference-2027.github.io/gmp2027/)** | Graphics/Multimedia | CCF C · CORE C | Jun 21–25, 2027 | Singapore | Paper: Dec 21 ⏰ 1d |
 | **[MobiSys 2027](https://www.sigmobile.org/mobisys/2027/)** | Networking | CCF B · CORE A | Jun 21–25, 2027 | Ho Chi Minh City, Vietnam | — |
 | **[SGP 2027](https://sgp2027.github.io/)** | Graphics/Multimedia | CCF B · CORE B | Jun 21–25, 2027 | Singapore | — |
 | **[SMI 2027](https://smiconf.github.io/2027/)** | Graphics/Multimedia | CCF C | Jun 21–25, 2027 | Singapore | Paper: Mar 8 |
@@ -60,7 +59,7 @@ _Last updated: December 19, 2026_
 | **[COLT 2027](https://learningtheory.org/colt2027/)** | AI/ML | CCF B · CORE A* | Jun 28 – Jul 2, 2027 | Tokyo, Japan | Paper: Jan 29 |
 | **[AsiaCCS 2027](https://asiaccs2027.cityu.edu.mo/index.html)** | Security | CCF C · CORE A | Jul 12–16, 2027 | Macau, China | — |
 | **[COMPSAC 2027](https://ieeecompsac.computer.org/2027/)** | Software Eng. | CCF C · CORE B | Jul 13–16, 2027 | Tokyo, Japan | Paper: Jan 31 |
-| **[ICME 2027](https://2027.ieeeicme.org/)** | Graphics/Multimedia | CCF B · CORE A | Jul 13–17, 2027 | Xiamen, China | Paper: Dec 30 ⏰ 11d |
+| **[ICME 2027](https://2027.ieeeicme.org/)** | Graphics/Multimedia | CCF B · CORE A | Jul 13–17, 2027 | Xiamen, China | Paper: Dec 30 ⏰ 10d |
 | **[ICIC 2027](http://ic-icc.cn/2027/index.php)** | Interdisciplinary | CCF C | Jul 22–26, 2027 | Jinan, China | Paper: Mar 15 |
 | **[IEEE CoG 2027](https://cog2027.u-aizu.ac.jp/)** | Graphics/Multimedia | CORE C | Aug 2–5, 2027 | Aizuwakamatsu, Japan | Paper: Mar 1 |
 | **[IJCAI 2027](https://2027.ijcai.org/)** | AI/ML | CCF B · CORE A* | Aug 7–13, 2027 | Kyoto, Japan | Paper: Jan 11 |
@@ -74,7 +73,7 @@ _Last updated: December 19, 2026_
 | **[ICCV 2027](https://iccv.thecvf.com/Conferences/2027)** | AI/ML | CCF A · CORE A* | Oct 5–7, 2027 | Hong Kong, China | — |
 | **[PG 2027](https://pacificgraphics2027.github.io/)** | Graphics/Multimedia | CCF B | Oct 10–13, 2027 | Hong Kong, China | — |
 | **[ISMAR 2027](https://www.ieeeismar.net/2027/)** | Graphics/Multimedia | CCF B · CORE A* | Oct 11–15, 2027 | Kobe, Japan | — |
-| **[PRCV 2027](https://www.prcv.cn/)** 🆕 | Graphics/Multimedia | CCF C | Oct 15–17, 2027 | Dunhuang, China | Paper: Jun 10 |
+| **[PRCV 2027](https://www.prcv.cn/)** | Graphics/Multimedia | CCF C | Oct 15–17, 2027 | Dunhuang, China | Paper: Jun 10 |
 | **[SecureComm 2027](https://securecomm.eai-conferences.org/2027/)** | Security | CCF C · CORE C | Oct 15–18, 2027 | Hefei, China | Paper: Feb 1 |
 | **[ISSRE 2027](https://conf.researchr.org/home/issre-2027)** | Software Eng. | CCF B · CORE A | Oct 19–22, 2027 | Taipa, Macao SAR, China | — |
 | **[ACM MM 2027](https://2027.acmmm.org/)** | Graphics/Multimedia | CCF A · CORE A* | Nov 8–12, 2027 | Hong Kong SAR, China | — |
@@ -89,7 +88,6 @@ _Last updated: December 19, 2026_
 
 | Conference | Topics | Dates | Location | CFP closes |
 |---|---|---|---|---|
-| **[SciPy India](https://scipy.in/2026/)** | data, python, opensource | Dec 19–20, 2026 | Chennai, India | — |
 | **[AI Conf Asia](https://aiconf.asia)** | data | Jan 9–10, 2027 | Kathmandu, Nepal | — |
 | **[FUN OCaml](https://fun-ocaml.com)** | opensource | Jan 25–26, 2027 | Bangalore, India 🌐 | — |
 | **[ChurConf](https://kr.churconf.com)** | java | Apr 3, 2027 | Seoul, South Korea | — |
