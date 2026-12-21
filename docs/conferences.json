@@ -1,145 +1,7 @@
 {
- "updated": "2026-12-20",
- "count": 518,
+ "updated": "2026-12-21",
+ "count": 523,
  "conferences": [
-  {
-   "name": "CrackleHacks",
-   "url": "https://cracklehacks.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-20",
-   "end": "2026-12-30",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Education",
-    "Gaming",
-    "$335 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by Hyperlattice",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-25",
-   "id": "cracklehacks-2026",
-   "region": "Online",
-   "state": ""
-  },
-  {
-   "name": "ForgeHacks December 2026",
-   "url": "https://forgehacks-december-2026.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-20",
-   "end": "2026-12-27",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Beginner Friendly",
-    "Machine Learning/AI",
-    "$30,901 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by ForgeHacks",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-04",
-   "id": "forgehacks-december-2026",
-   "region": "Online",
-   "state": ""
-  },
-  {
-   "name": "Global FinTech Innovation Challenge 2026",
-   "url": "https://global-fintech-2026.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-20",
-   "end": "2026-12-27",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Beginner Friendly",
-    "Fintech"
-   ],
-   "rank": "",
-   "notes": "Hosted by GlobalInnovationLeague",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-06",
-   "id": "global-fintech-innovation-challenge-2026",
-   "region": "Online",
-   "state": ""
-  },
-  {
-   "name": "Global Mathematical Modeling & Innovation Challenge",
-   "url": "https://gil-math-modeling.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-20",
-   "end": "2026-12-27",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Beginner Friendly",
-    "Education"
-   ],
-   "rank": "",
-   "notes": "Hosted by GlobalInnovationLeague",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-20",
-   "id": "global-mathematical-modeling-innovation-challenge-2026",
-   "region": "Online",
-   "state": ""
-  },
-  {
-   "name": "checkpoint x lineage — unfinished business",
-   "url": "https://checkpoint-x-lineage.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-21",
-   "end": "2026-12-27",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Beginner Friendly",
-    "Machine Learning/AI",
-    "$25,563 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by Checkpoint",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-15",
-   "id": "checkpoint-x-lineage-unfinished-business-2026",
-   "region": "Online",
-   "state": ""
-  },
   {
    "name": "Agora Edtech Sprint (HCM)",
    "url": "https://agora-edtech-sprint-hcm.devpost.com/",
@@ -193,6 +55,34 @@
    "dates_auto": false,
    "first_seen": "2026-12-13",
    "id": "larpathon-2026",
+   "region": "Online",
+   "state": ""
+  },
+  {
+   "name": "Learn AR with SPECS",
+   "url": "https://learn-specs.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2026-12-22",
+   "end": "2027-01-25",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "AR/VR",
+    "Machine Learning/AI",
+    "$2,500 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by Devpost",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-21",
+   "id": "learn-ar-with-specs-2026",
    "region": "Online",
    "state": ""
   },
@@ -430,7 +320,7 @@
     "Online",
     "Health",
     "Machine Learning/AI",
-    "$73,343 in prizes"
+    "$97,922 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by FrostByte",
@@ -594,6 +484,33 @@
    "first_seen": "2026-11-07",
    "id": "ifip-wg-11-9-2027",
    "region": "Asia",
+   "state": ""
+  },
+  {
+   "name": "BrébeufHx 10.0",
+   "url": "https://brebeufhackathon.com/",
+   "category": "hackathon",
+   "source": "mlh",
+   "start": "2027-01-08",
+   "end": "2027-01-09",
+   "location": "Montreal, Quebec",
+   "country": "Canada",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Beginner",
+    "MLH"
+   ],
+   "rank": "",
+   "notes": "",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-21",
+   "id": "br-beufhx-10-0-2027",
+   "region": "North America",
    "state": ""
   },
   {
@@ -1573,6 +1490,32 @@
    "state": "District of Columbia"
   },
   {
+   "name": "LNMHacks 9.0",
+   "url": "https://lnmhacks.live",
+   "category": "hackathon",
+   "source": "mlh",
+   "start": "2027-01-22",
+   "end": "2027-01-24",
+   "location": "Jaipur, Rajasthan",
+   "country": "India",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "MLH"
+   ],
+   "rank": "",
+   "notes": "",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-21",
+   "id": "lnmhacks-9-0-2027",
+   "region": "Asia",
+   "state": ""
+  },
+  {
    "name": "TechNova",
    "url": "https://itstechnova.org/",
    "category": "hackathon",
@@ -1750,7 +1693,7 @@
     "In-person",
     "Enterprise",
     "IoT",
-    "$11,000 in prizes"
+    "$13,000 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by DevNetwork",
@@ -1784,6 +1727,34 @@
    "first_seen": "2026-11-07",
    "id": "fun-ocaml-2027",
    "region": "Asia",
+   "state": ""
+  },
+  {
+   "name": "Larpable Pitch Competition",
+   "url": "https://larpable-pitch-competition.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-25",
+   "end": "2027-02-01",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Beginner Friendly",
+    "Low/No Code",
+    "$150 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by Larpable",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-21",
+   "id": "larpable-pitch-competition-2027",
+   "region": "Online",
    "state": ""
   },
   {
@@ -1976,6 +1947,35 @@
    "first_seen": "2026-12-04",
    "id": "hackhive-2027",
    "region": "North America",
+   "state": ""
+  },
+  {
+   "name": "Innerve 11.0",
+   "url": "https://www.innerve.tech/",
+   "category": "hackathon",
+   "source": "mlh",
+   "start": "2027-01-29",
+   "end": "2027-01-30",
+   "location": "Pune, maharashtra",
+   "country": "India",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Hardware",
+    "AI",
+    "Healthcare",
+    "MLH"
+   ],
+   "rank": "",
+   "notes": "",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-21",
+   "id": "innerve-11-0-2027",
+   "region": "Asia",
    "state": ""
   },
   {
@@ -2248,6 +2248,33 @@
    "id": "tamuhack-2027",
    "region": "North America",
    "state": "Texas"
+  },
+  {
+   "name": "Africa Digital ID Hackathon 2027",
+   "url": "https://africadigitalidhackathon2027.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-31",
+   "end": "2027-02-01",
+   "location": "Kigali Rwanda",
+   "country": "Location TBA",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Beginner Friendly",
+    "Social Good"
+   ],
+   "rank": "",
+   "notes": "Hosted by Carnegie Mellon University Africa",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-21",
+   "id": "africa-digital-id-hackathon-2027",
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "3rd International Conference on Artificial Intelligence and Data Science",
@@ -2718,8 +2745,6 @@
    "deadline_url": "",
    "topics": [
     "In-person",
-    "Software",
-    "Hardware",
     "MLH"
    ],
    "rank": "",
@@ -3013,9 +3038,7 @@
    "deadline_url": "",
    "topics": [
     "In-person",
-    "Software",
     "AI",
-    "Datathon",
     "MLH"
    ],
    "rank": "",
@@ -4584,6 +4607,33 @@
    "state": "California"
   },
   {
+   "name": "Against the Clock",
+   "url": "https://againsttheclock.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-03-15",
+   "end": "2027-03-16",
+   "location": "Nokia Office",
+   "country": "Location TBA",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Beginner Friendly",
+    "Education"
+   ],
+   "rank": "",
+   "notes": "Hosted by Ctrl+C",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-21",
+   "id": "against-the-clock-2027",
+   "region": "Location TBA",
+   "state": ""
+  },
+  {
    "name": "CTO Craft Con: London",
    "url": "https://conference.ctocraft.com/london",
    "category": "industry",
@@ -5277,6 +5327,35 @@
    "id": "goathacks-2027",
    "region": "Location TBA",
    "state": ""
+  },
+  {
+   "name": "YHack",
+   "url": "https://yhack.org",
+   "category": "hackathon",
+   "source": "mlh",
+   "start": "2027-03-26",
+   "end": "2027-03-28",
+   "location": "New Haven, Connecticut",
+   "country": "United States",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Software",
+    "Hardware",
+    "AI",
+    "MLH"
+   ],
+   "rank": "",
+   "notes": "",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-21",
+   "id": "yhack-2027",
+   "region": "North America",
+   "state": "Connecticut"
   },
   {
    "name": "BISV Hacks 2027",
@@ -8174,6 +8253,33 @@
    "state": "California"
   },
   {
+   "name": "Health Hacks",
+   "url": "https://medx-hacks.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-06-02",
+   "end": "2027-06-17",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Health",
+    "Machine Learning/AI"
+   ],
+   "rank": "",
+   "notes": "Hosted by Independent Student Organizer",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-21",
+   "id": "health-hacks-2027",
+   "region": "Online",
+   "state": ""
+  },
+  {
    "name": "Devworld Conference",
    "url": "https://www.devworldconference.com",
    "category": "industry",
@@ -10620,8 +10726,8 @@
    "location": "Denver, Colorado, USA",
    "country": "United States",
    "online": false,
-   "deadline": null,
-   "deadline_label": "",
+   "deadline": "2027-02-25",
+   "deadline_label": "Paper",
    "deadline_url": "",
    "topics": [
     "Security"
@@ -12499,6 +12605,34 @@
    "id": "icmla-2027",
    "region": "North America",
    "state": "Florida"
+  },
+  {
+   "name": "United Hacks V10",
+   "url": "https://unitedhacksv10.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2028-01-07",
+   "end": "2028-01-09",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Beginner Friendly",
+    "Education",
+    "$1 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by Hack United",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-21",
+   "id": "united-hacks-v10-2028",
+   "region": "Online",
+   "state": ""
   },
   {
    "name": "FAST 2028",

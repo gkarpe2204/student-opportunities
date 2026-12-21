@@ -1,8 +1,8 @@
 # 🌍 Student opportunities — Location TBA
 
-50 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (179) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (148) · [Asia](asia.md) (68) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (44) · [Location TBA](location-tba.md) (50) · [Other](other.md) (5)
+52 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (181) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (148) · [Asia](asia.md) (70) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (43) · [Location TBA](location-tba.md) (52) · [Other](other.md) (5)
 
-_Last updated: December 20, 2026_
+_Last updated: December 21, 2026_
 
 ## 🎓 Student & Diversity Conferences
 
@@ -59,6 +59,7 @@ _Last updated: December 20, 2026_
 | **[HackCWRU2027](https://hackcwru2027.devpost.com/)** 🆕 | Jan 22–24, 2027 | Sears Think[box] | — | In-person, Enterprise, Machine Learning/AI, $10,000 in prizes |
 | **[H.A.R.D. Hack 2027](https://h-a-r-d-hack-2027.devpost.com/)** | Jan 23–24, 2027 | University of California - Jacobs Hall | — | In-person, Beginner Friendly, Education, $300 in prizes |
 | **[NSH @RPI 2027](https://nsh-rpi-2027.devpost.com/)** | Jan 30–31, 2027 | RPI DCC  | — | In-person, Beginner Friendly, Productivity, $3,600 in prizes |
+| **[Africa Digital ID Hackathon 2027](https://africadigitalidhackathon2027.devpost.com/)** 🆕 | Jan 31 – Feb 1, 2027 | Kigali Rwanda | — | In-person, Beginner Friendly, Social Good |
 | **[HackVA](https://hackva27.devpost.com/)** | Feb 5–7, 2027 | Northern Virginia Community College | — | In-person, Beginner Friendly |
 | **[Columbia DevFest 2027](https://columbia-devfest-2027.devpost.com/)** | Feb 6–7, 2027 | Columbia University | — | In-person, Beginner Friendly, Machine Learning/AI |
 | **[Decisions Modeling for Greater Philadelphia](https://tbd-hackathon.devpost.com/)** | Feb 6, 2027 | Pennovation Works | — | In-person, Machine Learning/AI, Web, $100 in prizes |
@@ -74,6 +75,7 @@ _Last updated: December 20, 2026_
 | **[Hack the Galaxy 2027](https://hack-the-galaxy-2027.devpost.com/)** | Mar 6–7, 2027 | Applied Sciences Building - SFU Burnaby | — | In-person, Beginner Friendly, Databases |
 | **[EagleHacks 2027](https://eaglehacks2027.devpost.com/)** | Mar 12–14, 2027 | Florida Gulf Coast University | — | In-person, Beginner Friendly, Machine Learning/AI, $250 in prizes |
 | **[Daniel H. Plotnick Memorial Computing Competition](https://dhpmcc.devpost.com/)** | Mar 13, 2027 | Bergen County Academies | — | In-person, Beginner Friendly, Education |
+| **[Against the Clock](https://againsttheclock.devpost.com/)** 🆕 | Mar 15–16, 2027 | Nokia Office | — | In-person, Beginner Friendly, Education |
 | **[AdaHacks 2027](https://adahacks-2027.devpost.com/)** | Mar 19–21, 2027 | TBD | — | In-person, Beginner Friendly, Design |
 | **[checkpoint journeys — hanoi](https://checkpoint-journeys-hanoi.devpost.com/)** | Mar 19–20, 2027 | True North International School | — | In-person, Beginner Friendly, Open Ended, $9,934 in prizes |
 | **[HackUNCP 2027](https://hackuncp-2027.devpost.com/)** | Mar 20–21, 2027 | UNC Pembroke | — | In-person, Beginner Friendly, Open Ended |

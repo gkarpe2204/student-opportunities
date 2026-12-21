@@ -1,8 +1,8 @@
 # 🌍 Student opportunities — North America
 
-179 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (179) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (148) · [Asia](asia.md) (68) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (44) · [Location TBA](location-tba.md) (50) · [Other](other.md) (5)
+181 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (181) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (148) · [Asia](asia.md) (70) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (43) · [Location TBA](location-tba.md) (52) · [Other](other.md) (5)
 
-_Last updated: December 20, 2026_
+_Last updated: December 21, 2026_
 
 ## 🎓 Student & Diversity Conferences
 
@@ -22,7 +22,7 @@ _Last updated: December 20, 2026_
 
 | Conference | Dates | Location | Deadline | Focus |
 |---|---|---|---|---|
-| **[SIGCSE Technical Symposium](https://sigcse-ts.acm.org/2027/)** 💰 | Feb 17–20, 2027 | Sacramento, CA | [Early-bird registration: Jan 4](https://2027.sigcse-ts.acm.org/attending/registration) | CS education<br>💰 SIGCSE travel grants up to $1,000 for first-time attendees (SIGCSE members) |
+| **[SIGCSE Technical Symposium](https://sigcse-ts.acm.org/2027/)** 💰 | Feb 17–20, 2027 | Sacramento, CA | [Early-bird registration: Jan 4](https://2027.sigcse-ts.acm.org/attending/registration) ⏰ 14d | CS education<br>💰 SIGCSE travel grants up to $1,000 for first-time attendees (SIGCSE members) |
 | **[Harvard WECode](https://www.wecodeharvard.org)** | Feb 19–20, 2027 | Boston, MA | — | Women in CS, Student-run |
 | **[PyCon US](https://us.pycon.org)** | May 12–18, 2027 ⚠️ | Long Beach, CA | Deadline ⚠️: Feb 15 | Python, Student travel grants |
 
@@ -35,7 +35,7 @@ _Last updated: December 20, 2026_
 | **[UCSF Fresno ROAD Conference (Pre-Medical Student Day)](https://sjvpremed.ucsf.edu)** | Mar 7, 2027 | Fresno, CA | — | Free, Pre-med advising |
 | **[SNMA Annual Medical Education Conference (AMEC)](https://snma.org)** | Mar 24–28, 2027 | Las Vegas, NV | — | Med & pre-med students of color, Workshops |
 | **[ABRCMS (Annual Biomedical Research Conference for Minoritized Scientists)](https://abrcms.org)** 💰 | TBA | Seattle, WA | — | Undergrad research, Biomedical<br>💰 Travel awards (registration, housing, travel) for first-time student presenters |
-| **[AMSA Future Physicians for Change (Annual Convention)](https://fp4change.org)** 🆕 | TBA | Bethesda, MD | — | Med & pre-med students, Career prep |
+| **[AMSA Future Physicians for Change (Annual Convention)](https://fp4change.org)** | TBA | Bethesda, MD | — | Med & pre-med students, Career prep |
 | **[Pre-Health Conference at UC Davis](https://prehealthconference.ucdavis.edu)** | TBA · Held each fall (2026: Oct 17) | Davis, CA | — | Largest student-run pre-health conference, Admissions workshops |
 
 [⬆️ Back to top](#)
@@ -53,11 +53,12 @@ _Last updated: December 20, 2026_
 
 | Hackathon | Dates | Location | Deadline | Format & focus |
 |---|---|---|---|---|
+| **[BrébeufHx 10.0](https://brebeufhackathon.com/)** 🆕 | Jan 8–9, 2027 | Montreal, Quebec | — | In-person, Beginner, MLH |
 | **[Hack Canada 2027](https://hackcanada.org)** | Jan 8–10, 2027 | Toronto, Ontario | — | In-person, Hardware, MLH |
 | **[SheHacks+ 11](https://www.shehacks.ca/)** | Jan 8–10, 2027 | London, Ontario | — | In-person, Diversity, MLH |
 | **[DeltaHacks](https://www.deltahacks.com/)** | Jan 9–10, 2027 | Hamilton, Ontario | — | In-person, MLH |
 | **[SB Hacks XIII](https://sbhacks.com/)** | Jan 9–10, 2027 | Isla Vista, CA | — | In-person, Hardware, MLH |
-| **[Cruzhacks](https://cruzhacks.com)** 🆕 | Jan 15–17, 2027 | Santa Cruz, California | — | In-person, AI, Beginner, MLH |
+| **[Cruzhacks](https://cruzhacks.com)** | Jan 15–17, 2027 | Santa Cruz, California | — | In-person, AI, Beginner, MLH |
 | **[HackStorm 3.0: Sense, Think and Act](https://hackstorm3.devpost.com/)** | Jan 15–17, 2027 | San Francisco, California, USA | — | In-person, DevOps, IoT, $5,200 in prizes |
 | **[UofTHacks](https://uofthacks.com/)** | Jan 15–17, 2027 | Toronto, Ontario | — | In-person, MLH |
 | **[uOttaHack 9](https://2027.uottahack.ca/)** | Jan 15–17, 2027 | Ottawa, Ontario  | — | In-person, MLH |
@@ -82,7 +83,7 @@ _Last updated: December 20, 2026_
 | **[ConUHacksXI](https://www.conuhacks.io/)** | Feb 6–7, 2027 | Montreal, QC | — | In-person, MLH |
 | **[Hack@Brown](https://hackatbrown.org)** | Feb 6–7, 2027 ⚠️ | Providence, RI | — | In-person, Beginner friendly, Lottery admission |
 | **[Hack_NCState 2027](https://hackncstate.org/)** | Feb 6–7, 2027 | Raleigh, North Carolina | — | In-person, Software, Hardware, MLH |
-| **[HackDuke](https://hackduke.org/)** | Feb 6–7, 2027 | Durham, North Carolina | — | In-person, Software, Hardware, MLH |
+| **[HackDuke](https://hackduke.org/)** | Feb 6–7, 2027 | Durham, North Carolina | — | In-person, MLH |
 | **[Mac-a-Thon](https://macathon.com/)** | Feb 6–7, 2027 | Hamilton, ON | — | In-person, Software, AI, MLH |
 | **[SpartaHack](https://www.spartahack.com/)** | Feb 6–7, 2027 | East Lansing, Michigan | — | In-person, MLH |
 | **[InnovateHer](https://innovateherhacks.org/)** | Feb 13–14, 2027 | West Lafayette, Indiana | — | In-person, Software, Diversity, Beginner, MLH |
@@ -104,6 +105,7 @@ _Last updated: December 20, 2026_
 | **[LumaHacks](https://lumahacks.devpost.com/)** | Mar 7, 2027 | Orlando, FL, USA | — | In-person, Beginner Friendly, Social Good, $500 in prizes |
 | **[RocketHacks](https://www.rockethacks.org/)** | Mar 20–21, 2027 | Toledo, Ohio | — | In-person, Software, AI, Beginner, MLH |
 | **[Bitcamp](https://bit.camp/)** | Mar 26–28, 2027 | College Park, Maryland | — | In-person, Software, MLH |
+| **[YHack](https://yhack.org)** 🆕 | Mar 26–28, 2027 | New Haven, Connecticut | — | In-person, Software, Hardware, AI, MLH |
 | **[Diamondhacks](https://diamondhacks.acmucsd.com/)** | Apr 4–5, 2027 | La Jolla, California  | — | In-person, MLH |
 | **[HackKU27](https://www.hackku.org/)** | Apr 9–11, 2027 | Lawrence, Kansas | — | In-person, Software, Hardware, Beginner, High School, MLH |
 | **[MariHacks](https://www.marihacks.com/)** | Apr 9–10, 2027 | Montreal, Quebec | — | In-person, MLH |
@@ -161,7 +163,7 @@ _Last updated: December 20, 2026_
 | **[INFOCOM 2027](https://infocom2027.ieee-infocom.org/)** | Networking | CCF A · CORE A* | May 24–27, 2027 | Honolulu, HI, USA | — |
 | **[ICC 2027](https://icc2027.ieee-icc.org)** | Networking | CCF C | May 30 – Jun 3, 2027 | Washington, DC, USA | — |
 | **[IPDPS 2027](https://www.ipdps.org/)** | Systems/Architecture | CCF B · CORE A | Jun 1–5, 2027 | Seattle, USA | — |
-| **[NAACL 2027](https://2027.naacl.org/)** | AI/ML | CCF B · CORE A | Jun 1–5, 2027 | San Francisco, California, USA | Paper: Dec 23 ⏰ 3d |
+| **[NAACL 2027](https://2027.naacl.org/)** | AI/ML | CCF B · CORE A | Jun 1–5, 2027 | San Francisco, California, USA | Paper: Dec 23 ⏰ 2d |
 | **[ICS 2027](https://klab-ai3.github.io/ics2027/)** | Systems/Architecture | CCF B · CORE A | Jun 5–8, 2027 | Atlanta, Georgia, USA | — |
 | **[ISCA 2027](https://iscaconf.org/isca2027/)** | Systems/Architecture | CCF A · CORE A* | Jun 5–9, 2027 | Atlanta, Georgia, USA | — |
 | **[PLDI 2027](https://pldi27.sigplan.org/)** | Software Eng. | CCF A · CORE A* | Jun 5–11, 2027 | Atlanta, Georgia, USA | — |
@@ -190,10 +192,10 @@ _Last updated: December 20, 2026_
 | **[SIGKDD 2027](https://kdd2027.kdd.org/)** | Databases/Data Mining | CCF A · CORE A* | Aug 1–5, 2027 | San Jose, California, USA | — |
 | **[CHASE 2027](https://conferences.computer.org/chase2027/)** | Interdisciplinary | — | Aug 2–5, 2027 | Chapel Hill, NC, USA | Paper: Jan 31 |
 | **[ACM SIGGRAPH 2027](https://s2027.siggraph.org/)** | Graphics/Multimedia | CCF A · CORE A* | Aug 8–12, 2027 | Anaheim, California | Paper: Jan 28 |
-| **[SOUPS 2027](https://www.usenix.org/conference/soups2027)** | Security | CCF C · CORE B | Aug 8–10, 2027 | Denver, Colorado, USA | — |
+| **[SOUPS 2027](https://www.usenix.org/conference/soups2027)** | Security | CCF C · CORE B | Aug 8–10, 2027 | Denver, Colorado, USA | Paper: Feb 25 |
 | **[SSTD 2027](https://sstdconf27.github.io/)** | Databases/Data Mining | CCF C · CORE B | Aug 9–11, 2027 | Raleigh, North Carolina, USA | Paper: Apr 11 |
 | **[USENIX Security 2027](https://www.usenix.org/conference/usenixsecurity27)** | Security | CCF A · CORE A* | Aug 11–13, 2027 | Denver, CO, USA | Paper: Jan 26 |
-| **[UAI 2027](https://www.auai.org/uai2027/)** 🆕 | AI/ML | CCF B · CORE A | Aug 17–19, 2027 | Toronto, Canada | Paper: Feb 26 |
+| **[UAI 2027](https://www.auai.org/uai2027/)** | AI/ML | CCF B · CORE A | Aug 17–19, 2027 | Toronto, Canada | Paper: Feb 26 |
 | **[RecSys 2027](https://recsys.acm.org/recsys27/)** | Databases/Data Mining | CCF B · CORE A | Aug 23–27, 2027 | Honolulu, Oâahu, Hawaii, USA | Paper: Apr 8 |
 | **[CHES 2027](https://ches.iacr.org/2027/)** | Security | CCF B · CORE A | Sep 6–9, 2027 | CancÃºn, Mexico | Paper: Jan 15 |
 | **[ICSME 2027](https://conf.researchr.org/home/icsme-2027)** | Software Eng. | CCF B · CORE A | Sep 7–11, 2027 | Toronto, Canada | Paper: Feb 26 |
