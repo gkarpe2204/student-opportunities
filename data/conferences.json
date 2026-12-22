@@ -1,91 +1,7 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "count": 523,
  "conferences": [
-  {
-   "name": "Agora Edtech Sprint (HCM)",
-   "url": "https://agora-edtech-sprint-hcm.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-22",
-   "end": "2026-12-28",
-   "location": "Vietnam",
-   "country": "Vietnam",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "In-person",
-    "Communication",
-    "DevOps",
-    "$8,000 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by VisionTech",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-13",
-   "id": "agora-edtech-sprint-hcm-2026",
-   "region": "Asia",
-   "state": ""
-  },
-  {
-   "name": "Larpathon",
-   "url": "https://larpathon1.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-22",
-   "end": "2026-12-22",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Machine Learning/AI",
-    "Open Ended",
-    "$500 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by Ronak Sarda",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-13",
-   "id": "larpathon-2026",
-   "region": "Online",
-   "state": ""
-  },
-  {
-   "name": "Learn AR with SPECS",
-   "url": "https://learn-specs.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-22",
-   "end": "2027-01-25",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "AR/VR",
-    "Machine Learning/AI",
-    "$2,500 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by Devpost",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-21",
-   "id": "learn-ar-with-specs-2026",
-   "region": "Online",
-   "state": ""
-  },
   {
    "name": "12 days of AI",
    "url": "https://12-days-of-ai.devpost.com/",
@@ -111,6 +27,34 @@
    "dates_auto": false,
    "first_seen": "2026-12-13",
    "id": "12-days-of-ai-2026",
+   "region": "Online",
+   "state": ""
+  },
+  {
+   "name": "HackTheCure",
+   "url": "https://hackthecure.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2026-12-27",
+   "end": "2027-01-02",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Beginner Friendly",
+    "Health",
+    "$CAD 1,540 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by HackTheCure",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-22",
+   "id": "hackthecure-2026",
    "region": "Online",
    "state": ""
   },
@@ -1172,6 +1116,37 @@
    "id": "datahacks-2027",
    "region": "North America",
    "state": "California"
+  },
+  {
+   "name": "DragonHacks",
+   "url": "https://dragonhacks.xyz",
+   "category": "hackathon",
+   "source": "mlh",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "location": "Philadelphia, Pennsylvania",
+   "country": "United States",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Hardware",
+    "AI",
+    "Healthcare",
+    "Beginner",
+    "Cybersecurity",
+    "MLH"
+   ],
+   "rank": "",
+   "notes": "",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-22",
+   "id": "dragonhacks-2027",
+   "region": "North America",
+   "state": "Pennsylvania"
   },
   {
    "name": "DragonHacks 2027: Fire and Ice",
@@ -3756,6 +3731,7 @@
    "deadline_url": "",
    "topics": [
     "In-person",
+    "Diversity",
     "MLH"
    ],
    "rank": "",
@@ -6126,6 +6102,34 @@
    "first_seen": "2026-11-07",
    "id": "marihacks-2027",
    "region": "North America",
+   "state": ""
+  },
+  {
+   "name": "SourceHacks V2",
+   "url": "https://sourcehacksv2.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-04-09",
+   "end": "2027-04-10",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Beginner Friendly",
+    "Education",
+    "$100 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by SourceHacks",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-22",
+   "id": "sourcehacks-v2-2027",
+   "region": "Online",
    "state": ""
   },
   {
@@ -9249,8 +9253,8 @@
    "location": "Singapore",
    "country": "Singapore",
    "online": false,
-   "deadline": "2026-12-21",
-   "deadline_label": "Paper",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "",
    "topics": [
     "Graphics/Multimedia"
@@ -10099,8 +10103,8 @@
    "location": "London, United Kingdom",
    "country": "United Kingdom",
    "online": false,
-   "deadline": null,
-   "deadline_label": "",
+   "deadline": "2027-01-15",
+   "deadline_label": "Paper",
    "deadline_url": "",
    "topics": [
     "Interdisciplinary"
@@ -11176,8 +11180,8 @@
    "location": "Amsterdam, Netherlands",
    "country": "Netherlands",
    "online": false,
-   "deadline": null,
-   "deadline_label": "",
+   "deadline": "2027-01-15",
+   "deadline_label": "Paper",
    "deadline_url": "",
    "topics": [
     "AI/ML"
