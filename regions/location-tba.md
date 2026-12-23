@@ -1,8 +1,8 @@
 # 🌍 Student opportunities — Location TBA
 
-52 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (182) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (148) · [Asia](asia.md) (69) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (43) · [Location TBA](location-tba.md) (52) · [Other](other.md) (5)
+53 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (182) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (148) · [Asia](asia.md) (70) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (43) · [Location TBA](location-tba.md) (53) · [Other](other.md) (5)
 
-_Last updated: December 22, 2026_
+_Last updated: December 23, 2026_
 
 ## 🎓 Student & Diversity Conferences
 
@@ -78,6 +78,7 @@ _Last updated: December 22, 2026_
 | **[Against the Clock](https://againsttheclock.devpost.com/)** 🆕 | Mar 15–16, 2027 | Nokia Office | — | In-person, Beginner Friendly, Education |
 | **[AdaHacks 2027](https://adahacks-2027.devpost.com/)** | Mar 19–21, 2027 | TBD | — | In-person, Beginner Friendly, Design |
 | **[checkpoint journeys — hanoi](https://checkpoint-journeys-hanoi.devpost.com/)** | Mar 19–20, 2027 | True North International School | — | In-person, Beginner Friendly, Open Ended, $9,934 in prizes |
+| **[AiXelerate Build Sprint 2027](https://aixelerate-build-sprint-2027.devpost.com/)** 🆕 | Mar 20, 2027 | University of Portland | — | In-person, Beginner Friendly, Low/No Code, $25 in prizes |
 | **[HackUNCP 2027](https://hackuncp-2027.devpost.com/)** | Mar 20–21, 2027 | UNC Pembroke | — | In-person, Beginner Friendly, Open Ended |
 | **[WiCS Geaux Hack 2027](https://wics-geaux-hack-2027.devpost.com/)** | Mar 21, 2027 | LSU - Patrick F. Taylor Hall | — | In-person, Machine Learning/AI, Mobile |
 | **[GoatHacks 2027](https://goathacks-2027.devpost.com/)** | Mar 26–28, 2027 | WPI - Campus Center | — | In-person, Beginner Friendly, IoT |

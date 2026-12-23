@@ -1,8 +1,8 @@
 # 🌍 Student opportunities — Online
 
-43 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (182) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (148) · [Asia](asia.md) (69) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (43) · [Location TBA](location-tba.md) (52) · [Other](other.md) (5)
+43 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (182) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (148) · [Asia](asia.md) (70) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (43) · [Location TBA](location-tba.md) (53) · [Other](other.md) (5)
 
-_Last updated: December 22, 2026_
+_Last updated: December 23, 2026_
 
 ## 🏁 Hackathons
 
@@ -19,9 +19,9 @@ _Last updated: December 22, 2026_
 | **[checkpoint 1 — games for good](https://checkpoint-1.devpost.com/)** | Jan 8–10, 2027 | 🌐 Online | — | Online, Gaming, Machine Learning/AI, $18,221 in prizes |
 | **[CSAIC Hack-AI-Thon](https://csaic-hackaithon.devpost.com/)** | Jan 8–11, 2027 | 🌐 Online | — | Online, Education, Machine Learning/AI |
 | **[LyfeHacks 2027](https://lyfehacks.devpost.com/)** 🆕 | Jan 8–10, 2027 | 🌐 Online | — | Online, Beginner Friendly, Design |
-| **[NUS FinTech Summit 2027](https://nus-fintech-summit-2027.devpost.com/)** 🆕 | Jan 8–12, 2027 | 🌐 Online | — | Online, Fintech |
 | **[Students in AI Build Challenge](https://students-in-ai-build-challenge.devpost.com/)** | Jan 9 – Feb 1, 2027 | 🌐 Online | — | Online, Beginner Friendly, Machine Learning/AI |
 | **[Innovation AI](https://innovation-ai.devpost.com/)** | Jan 15–22, 2027 | 🌐 Online | — | Online, Beginner Friendly, Web |
+| **[Neighborhood Hacks: Accessibility Challenge 2027](https://neighborhood-hacks-access-27.devpost.com/)** 🆕 | Jan 15–19, 2027 | 🌐 Online | — | Online, Beginner Friendly, Machine Learning/AI |
 | **[Women in Data 2026](https://women-in-data-2026.devpost.com/)** | Jan 20–23, 2027 | 🌐 Online | — | Online, Education, Fintech, €500 in prizes |
 | **[JerseyJam](https://jerseyjam.devpost.com/)** 🆕 | Jan 23–30, 2027 | 🌐 Online | — | Online, Beginner Friendly, Design, $1,000 in prizes |
 | **[DeveloperWeek 2027 Hackathon](https://developerweek-2027-hackathon.devpost.com/)** | Jan 25 – Feb 11, 2027 | Santa Clara Convention Center + Online | — | In-person, Enterprise, IoT, $13,000 in prizes |
@@ -40,10 +40,10 @@ _Last updated: December 22, 2026_
 | **[KeanUHackThis 2027](https://keauhackthis-2027.devpost.com/)** | Apr 2–3, 2027 | 🌐 Online | — | Online, Machine Learning/AI, Web |
 | **[Knightlytics](https://knightlytics.devpost.com/)** | Apr 9–11, 2027 | 🌐 Online | — | Online, Beginner Friendly, Databases, $100 in prizes |
 | **[SourceHacks V2](https://sourcehacksv2.devpost.com/)** 🆕 | Apr 9–10, 2027 | 🌐 Online | — | Online, Beginner Friendly, Education, $100 in prizes |
-| **[SS Hacker Team Cybersecurity & AI Global Challenge 2.0](https://ss-hacker-team-2-0.devpost.com/)** 🆕 | Apr 24–30, 2027 | Global Online virtual online  | — | In-person, Cybersecurity, Machine Learning/AI |
+| **[SS Hacker Team Cybersecurity & AI Global Challenge 2.0](https://ss-hacker-team-2-0.devpost.com/)** | Apr 24–30, 2027 | Global Online virtual online  | — | In-person, Cybersecurity, Machine Learning/AI |
 | **[DeveloperWeek New York 2027 Hackathon](https://developerweek-new-york-2027.devpost.com/)** | May 31 – Jun 17, 2027 | Meadowlands Exposition Center + Online | — | In-person, DevOps, Enterprise, $12,500 in prizes |
 | **[Health Hacks](https://medx-hacks.devpost.com/)** 🆕 | Jun 2–17, 2027 | 🌐 Online | — | Online, Health, Machine Learning/AI |
-| **[checkpoint 2 — build it better](https://checkpoint-2.devpost.com/)** 🆕 | Jul 9–11, 2027 | 🌐 Online | — | Online, Beginner Friendly, Machine Learning/AI |
+| **[checkpoint 2 — build it better](https://checkpoint-2.devpost.com/)** | Jul 9–11, 2027 | 🌐 Online | — | Online, Beginner Friendly, Machine Learning/AI |
 | **[DevNetwork [API + Cloud + AI] Hackathon 2027](https://devnetwork-api-hackathon-2027.devpost.com/)** | Sep 3–10, 2027 | Santa Clara Convention Center and Online | — | In-person, IoT, Low/No Code, $12,500 in prizes |
 | **[United Hacks V10](https://unitedhacksv10.devpost.com/)** 🆕 | Jan 7–9, 2028 | 🌐 Online | — | Online, Beginner Friendly, Education, $1 in prizes |
 | **[Brewing Codes 4.0](https://brewing-codes-4-0.devpost.com/)** | Mar 12–27, 2028 | 🌐 Online | — | Online, Low/No Code, Machine Learning/AI, ₹ 100,000 in prizes |
@@ -54,7 +54,7 @@ _Last updated: December 22, 2026_
 
 | Conference | Topics | Dates | Location | CFP closes |
 |---|---|---|---|---|
-| **[M365 Con](https://m365con.net)** | general | Jan 11–21, 2027 | 🌐 Online | [CFP: Dec 31](https://m365con.net/talks/submit-suggestion) ⏰ 9d |
+| **[M365 Con](https://m365con.net)** | general | Jan 11–21, 2027 | 🌐 Online | [CFP: Dec 31](https://m365con.net/talks/submit-suggestion) ⏰ 8d |
 | **[JChampions Conference](https://jchampionsconf.com)** | java | Jan 21–26, 2027 | 🌐 Online | — |
 | **[betterCode() ArchDoc](https://archdoc.bettercode.eu)** | tech-comm | Mar 17, 2027 | 🌐 Online | — |
 | **[betterCode() ABAP](https://abap.bettercode.eu)** | general | Apr 14, 2027 | 🌐 Online | — |
