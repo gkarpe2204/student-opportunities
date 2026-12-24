@@ -1,8 +1,8 @@
 # 🌍 Student opportunities — Asia
 
-70 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (182) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (148) · [Asia](asia.md) (70) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (43) · [Location TBA](location-tba.md) (53) · [Other](other.md) (5)
+71 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (182) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (149) · [Asia](asia.md) (71) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (43) · [Location TBA](location-tba.md) (54) · [Other](other.md) (5)
 
-_Last updated: December 23, 2026_
+_Last updated: December 24, 2026_
 
 ## 🖥️ CS & Tech Student Conferences
 
@@ -17,6 +17,7 @@ _Last updated: December 23, 2026_
 | Hackathon | Dates | Location | Deadline | Format & focus |
 |---|---|---|---|---|
 | **[DeFy'27](https://defy.daocommunity.in)** | Jan 9–10, 2027 | Chennai, Tamil Nadu | — | In-person, MLH |
+| **[CODE RED 5.0](https://code-red-5-0-32464.devpost.com/)** 🆕 | Jan 13–17, 2027 | Jaipur, India | — | In-person, IoT, Machine Learning/AI, ₹ 1,800,000 in prizes |
 | **[Techacks 5.0](https://techacks.tech)** | Jan 15–16, 2027 | Rajpura, Punjab | — | In-person, AI, Beginner, MLH |
 | **[LNMHacks 9.0](https://lnmhacks.live)** 🆕 | Jan 22–24, 2027 | Jaipur, Rajasthan | — | In-person, MLH |
 | **[Innerve 11.0](https://www.innerve.tech/)** 🆕 | Jan 29–30, 2027 | Pune, maharashtra | — | In-person, Hardware, AI, Healthcare, MLH |
@@ -24,7 +25,7 @@ _Last updated: December 23, 2026_
 | **[BeachHack Season 8](https://www.beachhack.in/)** | Feb 5–7, 2027 | Thrissur, Kerala | — | In-person, Software, MLH |
 | **[HackTU 8.0](https://hacktu.ccstiet.com/)** | Feb 6–7, 2027 | Patiala, Punjab | — | In-person, Software, Hardware, AI, Game Jam, Cybersecurity, MLH |
 | **[NTU Beyond Binary Techathon 2027](https://ntu-beyond-binary-2027.devpost.com/)** | Feb 9–13, 2027 | Singapore | — | In-person, Beginner Friendly, Machine Learning/AI, $10,000 in prizes |
-| **[ImpactHack Mumbai](https://impact-hack.com)** 🆕 | Feb 13–14, 2027 | Mumbai, Maharashtra | — | In-person, AI, MLH |
+| **[ImpactHack Mumbai](https://impact-hack.com)** | Feb 13–14, 2027 | Mumbai, Maharashtra | — | In-person, AI, MLH |
 | **[DotSlash 10.0](https://hackatdotslash.co.in/)** 🆕 | Feb 20–21, 2027 | Surat, Gujarat, India - 395007, Gujarat | — | In-person, MLH |
 
 [⬆️ Back to top](#)
@@ -67,7 +68,7 @@ _Last updated: December 23, 2026_
 | **[IJCAI 2027](https://2027.ijcai.org/)** | AI/ML | CCF B · CORE A* | Aug 7–13, 2027 | Kyoto, Japan | Paper: Jan 11 |
 | **[SIGCOMM 2027](https://conferences.sigcomm.org/sigcomm/2027/)** | Networking | CCF A · CORE A* | Aug 8–12, 2027 | Bangkok, Thailand | Paper: Feb 2 |
 | **[ICDAR 2027](https://icdar2027.org/)** | AI/ML | CCF C · CORE A | Aug 18–22, 2027 | Kuala Lumpur, Malaysia | Paper: Mar 5 |
-| **[ACL 2027](https://2027.aclweb.org/)** | AI/ML | CCF A · CORE A* | Aug 20–22, 2027 | Kyoto, Japan | Paper: Jan 4 ⏰ 12d |
+| **[ACL 2027](https://2027.aclweb.org/)** | AI/ML | CCF A · CORE A* | Aug 20–22, 2027 | Kyoto, Japan | Paper: Jan 4 ⏰ 11d |
 | **[APWeb-WAIM 2027](https://conferences.sigappfr.org/apweb2027/)** | Databases/Data Mining | CCF C · CORE C | Aug 29–31, 2027 | Guiyang, China / Online | Paper: Mar 9 |
 | **[ISSTA 2027](https://conf.researchr.org/home/issta-2027)** | Software Eng. | CCF A · CORE A | Sep 7–10, 2027 | Singapore | Paper: Jan 11 |
 | **[CSFW 2027](https://www.ieee-security.org/TC/CSF2027/)** | Security | CCF B · CORE A | Sep 13–17, 2027 | Tokyo, Japan | Paper: Jan 28 |
@@ -95,7 +96,7 @@ _Last updated: December 23, 2026_
 | **[ChurConf](https://kr.churconf.com)** | java | Apr 3, 2027 | Seoul, South Korea | — |
 | **[AI Coding Summit Asia](https://aicodingsummit.com/asia)** | data | Apr 15–19, 2027 | Singapore, Singapore | [CFP: Jan 12](https://gitnation.com/events/ai-coding-summit-singapore-2027/cfp) |
 | **[GENAIX: Global Generative & Agentic AI Summit](https://genaixworld.com)** | general | Apr 15–16, 2027 | Singapore, Singapore | — |
-| **[React Summit Asia](https://reactsummit.asia)** | javascript | Apr 15–19, 2027 | Singapore, Singapore | [CFP: Jan 4](https://gitnation.com/events/react-summit-asia/cfp) ⏰ 12d |
+| **[React Summit Asia](https://reactsummit.asia)** | javascript | Apr 15–19, 2027 | Singapore, Singapore | [CFP: Jan 4](https://gitnation.com/events/react-summit-asia/cfp) ⏰ 11d |
 | **[Great International Developer Summit (GIDS)](https://developersummit.com)** | general | Apr 27–30, 2027 | Bangalore, India | — |
 | **[International Conference on Cybersecurity, AI & Future Digital Infrastructure](https://cyberfuture2027.com)** | security | Jun 9–11, 2027 | Singapore, Singapore | — |
 | **[International Conference on Robotics, Artificial Intelligence and Autonomous Systems](https://icraias2027.com)** | general | Jun 9–11, 2027 | Singapore, Singapore | — |

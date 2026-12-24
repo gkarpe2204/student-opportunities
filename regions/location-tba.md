@@ -1,8 +1,8 @@
 # 🌍 Student opportunities — Location TBA
 
-53 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (182) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (148) · [Asia](asia.md) (70) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (43) · [Location TBA](location-tba.md) (53) · [Other](other.md) (5)
+54 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (182) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (149) · [Asia](asia.md) (71) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (43) · [Location TBA](location-tba.md) (54) · [Other](other.md) (5)
 
-_Last updated: December 23, 2026_
+_Last updated: December 24, 2026_
 
 ## 🎓 Student & Diversity Conferences
 
@@ -57,12 +57,13 @@ _Last updated: December 23, 2026_
 | **[QTigerTraceX](https://qtigertracex.devpost.com/)** 🆕 | Jan 2–4, 2027 | Chennai- tamilnadu | — | In-person, Low/No Code, Machine Learning/AI, ₹ 30,000 in prizes |
 | **[DragonHacks 2027: Fire and Ice](https://dragonhacks-2027.devpost.com/)** | Jan 16–17, 2027 | Bossone Research Ctr - Drexel University | — | In-person, Beginner Friendly, IoT |
 | **[HackCWRU2027](https://hackcwru2027.devpost.com/)** 🆕 | Jan 22–24, 2027 | Sears Think[box] | — | In-person, Enterprise, Machine Learning/AI, $10,000 in prizes |
+| **[CODE RED 5.0 Designathon ](https://code-red-5-0-designathon-32467.devpost.com/)** 🆕 | Jan 23–24, 2027 | Jaipur | — | In-person, Beginner Friendly, Design, ₹ 19,200,000 in prizes |
 | **[H.A.R.D. Hack 2027](https://h-a-r-d-hack-2027.devpost.com/)** | Jan 23–24, 2027 | University of California - Jacobs Hall | — | In-person, Beginner Friendly, Education, $300 in prizes |
 | **[NSH @RPI 2027](https://nsh-rpi-2027.devpost.com/)** | Jan 30–31, 2027 | RPI DCC  | — | In-person, Beginner Friendly, Productivity, $3,600 in prizes |
 | **[Africa Digital ID Hackathon 2027](https://africadigitalidhackathon2027.devpost.com/)** 🆕 | Jan 31 – Feb 1, 2027 | Kigali Rwanda | — | In-person, Beginner Friendly, Social Good |
 | **[HackVA](https://hackva27.devpost.com/)** | Feb 5–7, 2027 | Northern Virginia Community College | — | In-person, Beginner Friendly |
 | **[Columbia DevFest 2027](https://columbia-devfest-2027.devpost.com/)** | Feb 6–7, 2027 | Columbia University | — | In-person, Beginner Friendly, Machine Learning/AI |
-| **[Decisions Modeling for Greater Philadelphia](https://tbd-hackathon.devpost.com/)** | Feb 6, 2027 | Pennovation Works | — | In-person, Machine Learning/AI, Web, $100 in prizes |
+| **[Decisions Modeling for Greater Philadelphia](https://tbd-hackathon.devpost.com/)** | Feb 6, 2027 | Pennovation Works | — | In-person, Machine Learning/AI, Web, $2,500 in prizes |
 | **[SpartaHack 12](https://spartahack-12.devpost.com/)** | Feb 6–7, 2027 | MSU - STEM Building | — | In-person, Beginner Friendly, Machine Learning/AI |
 | **[Stevens QuackHacks 2027](https://stevens-quackhacks-27.devpost.com/)** | Feb 6–7, 2027 |  SIT - Babbio Building | — | In-person, Beginner Friendly, Social Good |
 | **[BisonHacks 2027](https://bisonhacks-2027.devpost.com/)** | Feb 20–21, 2027 | Howard University School of Business | — | In-person, Beginner Friendly, Social Good |

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23",
- "count": 525,
+ "updated": "2026-12-24",
+ "count": 528,
  "conferences": [
   {
    "name": "12 days of AI",
@@ -18,8 +18,7 @@
    "topics": [
     "Online",
     "Beginner Friendly",
-    "Machine Learning/AI",
-    "$86,680 in prizes"
+    "Machine Learning/AI"
    ],
    "rank": "",
    "notes": "Hosted by Westwood AI Club",
@@ -264,7 +263,7 @@
     "Online",
     "Health",
     "Machine Learning/AI",
-    "$97,922 in prizes"
+    "$98,082 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by FrostByte",
@@ -825,6 +824,34 @@
    "state": ""
   },
   {
+   "name": "CODE RED 5.0",
+   "url": "https://code-red-5-0-32464.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-13",
+   "end": "2027-01-17",
+   "location": "Jaipur, India",
+   "country": "India",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "IoT",
+    "Machine Learning/AI",
+    "₹ 1,800,000 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by ACIC-VGU Foundation",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-24",
+   "id": "code-red-5-0-2027",
+   "region": "Asia",
+   "state": ""
+  },
+  {
    "name": "Moss Inference Hackathon (Bengaluru Edition)",
    "url": "https://moss-inference-hackathon-blb.devpost.com/",
    "category": "hackathon",
@@ -1001,7 +1028,8 @@
    "topics": [
     "Online",
     "Beginner Friendly",
-    "Machine Learning/AI"
+    "Machine Learning/AI",
+    "$5,660 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by Neighborhood Hacks",
@@ -1519,6 +1547,34 @@
    "first_seen": "2026-12-02",
    "id": "technova-2027",
    "region": "North America",
+   "state": ""
+  },
+  {
+   "name": "CODE RED 5.0 Designathon ",
+   "url": "https://code-red-5-0-designathon-32467.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "location": "Jaipur",
+   "country": "Location TBA",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Beginner Friendly",
+    "Design",
+    "₹ 19,200,000 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by Encode",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-24",
+   "id": "code-red-5-0-designathon-2027",
+   "region": "Location TBA",
    "state": ""
   },
   {
@@ -2640,7 +2696,7 @@
     "In-person",
     "Machine Learning/AI",
     "Web",
-    "$100 in prizes"
+    "$2,500 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by Pennovation Works",
@@ -6652,7 +6708,7 @@
    "category": "academic",
    "source": "ccfddl",
    "start": "2027-04-19",
-   "end": "2027-04-23",
+   "end": "2027-04-22",
    "location": "Rabat, Morocco",
    "country": "Morocco",
    "online": false,
@@ -8294,8 +8350,8 @@
    "location": "San Francisco, California, USA",
    "country": "United States",
    "online": false,
-   "deadline": "2026-12-23",
-   "deadline_label": "Paper",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "",
    "topics": [
     "AI/ML"
@@ -11327,6 +11383,31 @@
    "state": ""
   },
   {
+   "name": "CLEF 2027",
+   "url": "https://clef2027.clef-initiative.eu/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-09-07",
+   "end": "2027-09-10",
+   "location": "Bucharest, Romania",
+   "country": "Romania",
+   "online": false,
+   "deadline": "2027-05-18",
+   "deadline_label": "Paper",
+   "deadline_url": "",
+   "topics": [
+    "Databases/Data Mining"
+   ],
+   "rank": "",
+   "notes": "Conference and Labs of the Evaluation Forum",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-11-07",
+   "id": "clef-2027",
+   "region": "Europe",
+   "state": ""
+  },
+  {
    "name": "ICSME 2027",
    "url": "https://conf.researchr.org/home/icsme-2027",
    "category": "academic",
@@ -11477,31 +11558,6 @@
    "first_seen": "2026-11-07",
    "id": "ijcb-2027",
    "region": "Latin America & Caribbean",
-   "state": ""
-  },
-  {
-   "name": "CLEF 2027",
-   "url": "https://clef2027.clef-initiative.eu/",
-   "category": "academic",
-   "source": "ccfddl",
-   "start": "2027-09-14",
-   "end": "2027-09-17",
-   "location": "Bucharest, Romania",
-   "country": "Romania",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Databases/Data Mining"
-   ],
-   "rank": "",
-   "notes": "Conference and Labs of the Evaluation Forum",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "clef-2027",
-   "region": "Europe",
    "state": ""
   },
   {
@@ -12104,6 +12160,31 @@
    "first_seen": "2026-11-07",
    "id": "mobicom-2027",
    "region": "Location TBA",
+   "state": ""
+  },
+  {
+   "name": "ER 2027",
+   "url": "https://er2027.dsi.uminho.pt/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-10-19",
+   "end": "2027-10-22",
+   "location": "GuimarÃ£es, Portugal",
+   "country": "Portugal",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Databases/Data Mining"
+   ],
+   "rank": "CCF C",
+   "notes": "International Conference on Conceptual Modeling",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-24",
+   "id": "er-2027",
+   "region": "Europe",
    "state": ""
   },
   {
