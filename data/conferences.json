@@ -1,34 +1,7 @@
 {
- "updated": "2026-12-24",
- "count": 528,
+ "updated": "2026-12-25",
+ "count": 534,
  "conferences": [
-  {
-   "name": "12 days of AI",
-   "url": "https://12-days-of-ai.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-25",
-   "end": "2027-01-14",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Beginner Friendly",
-    "Machine Learning/AI"
-   ],
-   "rank": "",
-   "notes": "Hosted by Westwood AI Club",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-13",
-   "id": "12-days-of-ai-2026",
-   "region": "Online",
-   "state": ""
-  },
   {
    "name": "HackTheCure",
    "url": "https://hackthecure.devpost.com/",
@@ -80,6 +53,33 @@
    "first_seen": "2026-11-07",
    "id": "ispa-2026",
    "region": "Asia",
+   "state": ""
+  },
+  {
+   "name": "VentureForge: Winter Break Startup Challenge",
+   "url": "https://ventureforge.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2026-12-27",
+   "end": "2027-01-03",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Beginner Friendly",
+    "Low/No Code"
+   ],
+   "rank": "",
+   "notes": "Hosted by GlobalInnovationLeague",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-25",
+   "id": "ventureforge-winter-break-startup-challenge-2026",
+   "region": "Online",
    "state": ""
   },
   {
@@ -263,7 +263,7 @@
     "Online",
     "Health",
     "Machine Learning/AI",
-    "$98,082 in prizes"
+    "$98,382 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by FrostByte",
@@ -1029,7 +1029,7 @@
     "Online",
     "Beginner Friendly",
     "Machine Learning/AI",
-    "$5,660 in prizes"
+    "$10,940 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by Neighborhood Hacks",
@@ -1361,7 +1361,7 @@
    "state": ""
   },
   {
-   "name": "Women in Data 2026",
+   "name": "Women in Data",
    "url": "https://women-in-data-2026.devpost.com/",
    "category": "hackathon",
    "source": "devpost",
@@ -2008,6 +2008,33 @@
    "first_seen": "2026-12-21",
    "id": "innerve-11-0-2027",
    "region": "Asia",
+   "state": ""
+  },
+  {
+   "name": "Playzy Games Hackathon",
+   "url": "https://playzy-games-hackathon.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-29",
+   "end": "2027-02-04",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Beginner Friendly",
+    "Gaming"
+   ],
+   "rank": "",
+   "notes": "Hosted by Playzy",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-25",
+   "id": "playzy-games-hackathon-2027",
+   "region": "Online",
    "state": ""
   },
   {
@@ -4639,6 +4666,32 @@
    "state": ""
   },
   {
+   "name": "VaultHacks",
+   "url": "https://vaulthacks.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-03-13",
+   "end": "2027-03-15",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Machine Learning/AI"
+   ],
+   "rank": "",
+   "notes": "Hosted by Mahith Meruva",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-25",
+   "id": "vaulthacks-2027",
+   "region": "Online",
+   "state": ""
+  },
+  {
    "name": "FPGA 2027",
    "url": "https://www.isfpga.org/",
    "category": "academic",
@@ -7201,7 +7254,7 @@
    "topics": [
     "AI/ML"
    ],
-   "rank": "CCF B · CORE A*",
+   "rank": "CCF B · CORE A",
    "notes": "International Conference on Autonomous Agents and Multiagent Systems",
    "funding": "",
    "dates_auto": false,
@@ -8381,7 +8434,7 @@
    "topics": [
     "Online",
     "Health",
-    "Machine Learning/AI"
+    "Beginner Friendly"
    ],
    "rank": "",
    "notes": "Hosted by Independent Student Organizer",
@@ -10664,8 +10717,8 @@
    "location": "San Jose, California, USA",
    "country": "United States",
    "online": false,
-   "deadline": null,
-   "deadline_label": "",
+   "deadline": "2027-01-25",
+   "deadline_label": "Paper",
    "deadline_url": "",
    "topics": [
     "Databases/Data Mining"
@@ -11358,31 +11411,6 @@
    "state": ""
   },
   {
-   "name": "CONCUR 2027",
-   "url": "https://www.cs.vu.nl/~wanf/profactivities.html",
-   "category": "academic",
-   "source": "ccfddl",
-   "start": "2027-09-06",
-   "end": "2027-09-10",
-   "location": "Lucca, Italy",
-   "country": "Italy",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Theory"
-   ],
-   "rank": "CCF B · CORE B",
-   "notes": "International Conference on Concurrency Theory",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "concur-2027",
-   "region": "Europe",
-   "state": ""
-  },
-  {
    "name": "CLEF 2027",
    "url": "https://clef2027.clef-initiative.eu/",
    "category": "academic",
@@ -11404,6 +11432,31 @@
    "dates_auto": false,
    "first_seen": "2026-11-07",
    "id": "clef-2027",
+   "region": "Europe",
+   "state": ""
+  },
+  {
+   "name": "CONCUR 2027",
+   "url": "https://www.cs.vu.nl/~wanf/profactivities.html",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-09-07",
+   "end": "2027-09-10",
+   "location": "Lucca, Italy",
+   "country": "Italy",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Theory"
+   ],
+   "rank": "CCF B · CORE B",
+   "notes": "International Conference on Concurrency Theory",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-11-07",
+   "id": "concur-2027",
    "region": "Europe",
    "state": ""
   },
@@ -12393,6 +12446,56 @@
    "state": "Missouri"
   },
   {
+   "name": "CIKM 2027",
+   "url": "https://cikm2027.org/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-11-01",
+   "end": "2027-11-05",
+   "location": "International Convention Centre Sydney, Sydney, Australia",
+   "country": "Australia",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Databases/Data Mining"
+   ],
+   "rank": "CCF B · CORE A",
+   "notes": "ACM International Conference on Information and Knowledge Management",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-25",
+   "id": "cikm-2027",
+   "region": "Oceania",
+   "state": ""
+  },
+  {
+   "name": "WISE 2027",
+   "url": "https://www.wise-conferences.org/2027/index.html",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-11-01",
+   "end": "2027-11-05",
+   "location": "Hangzhou, China",
+   "country": "China",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Databases/Data Mining"
+   ],
+   "rank": "CCF B · CORE B",
+   "notes": "International Conference on Web Information Systems Engineering",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-25",
+   "id": "wise-2027",
+   "region": "Asia",
+   "state": ""
+  },
+  {
    "name": "SWE WE27 Annual Conference",
    "url": "https://swe.org",
    "category": "student",
@@ -12872,6 +12975,56 @@
    "dates_auto": false,
    "first_seen": "2026-12-05",
    "id": "icassp-2028",
+   "region": "Asia",
+   "state": ""
+  },
+  {
+   "name": "PODS 2028",
+   "url": "https://2028.sigmod.org/calls/pods-research/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2028-06-17",
+   "end": "2028-06-23",
+   "location": "Seoul, South Korea",
+   "country": "South Korea",
+   "online": false,
+   "deadline": "2027-06-02",
+   "deadline_label": "Paper",
+   "deadline_url": "",
+   "topics": [
+    "Databases/Data Mining"
+   ],
+   "rank": "CCF B · CORE A*",
+   "notes": "ACM Symposium on Principles of Database Systems",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-25",
+   "id": "pods-2028",
+   "region": "Asia",
+   "state": ""
+  },
+  {
+   "name": "SIGMOD 2028",
+   "url": "https://2028.sigmod.org/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2028-06-17",
+   "end": "2028-06-23",
+   "location": "Seoul, South Korea",
+   "country": "South Korea",
+   "online": false,
+   "deadline": "2027-01-17",
+   "deadline_label": "Paper",
+   "deadline_url": "",
+   "topics": [
+    "Databases/Data Mining"
+   ],
+   "rank": "CCF A · CORE A*",
+   "notes": "ACM Conference on Management of Data",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-25",
+   "id": "sigmod-2028",
    "region": "Asia",
    "state": ""
   },

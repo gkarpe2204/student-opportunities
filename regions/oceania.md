@@ -1,8 +1,8 @@
 # 🌍 Student opportunities — Oceania
 
-10 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (182) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (149) · [Asia](asia.md) (71) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (43) · [Location TBA](location-tba.md) (54) · [Other](other.md) (5)
+11 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (182) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (149) · [Asia](asia.md) (74) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (11) · [Online](online.md) (45) · [Location TBA](location-tba.md) (54) · [Other](other.md) (5)
 
-_Last updated: December 24, 2026_
+_Last updated: December 25, 2026_
 
 ## 🖥️ CS & Tech Student Conferences
 
@@ -24,6 +24,7 @@ _Last updated: December 24, 2026_
 | **[ICDCS 2027](https://icdcs2027.icdcs.org/)** | Systems/Architecture | CCF B · CORE A | Jul 5–8, 2027 | Melbourne, Australia | Paper: Jan 13 |
 | **[ACISP 2027](https://acisp.org/)** | Security | CCF C | Jul 7–10, 2027 | Melbourne, Australia | Paper: Mar 1 |
 | **[MICCAI 2027](https://conferences.miccai.org/2027/en/)** | Interdisciplinary | CCF B · CORE A | Sep 28–30, 2027 | Auckland, New Zealand | Paper: Feb 25 |
+| **[CIKM 2027](https://cikm2027.org/)** 🆕 | Databases/Data Mining | CCF B · CORE A | Nov 1–5, 2027 | International Convention Centre Sydney, Sydney, Australia | — |
 | **[ICDM 2027](https://icdm2027-website.onrender.com/)** | Databases/Data Mining | CCF B · CORE A* | Nov 15–18, 2027 | Brisbane, Australia | Paper: Jun 6 |
 
 [⬆️ Back to top](#)

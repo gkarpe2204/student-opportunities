@@ -1,8 +1,8 @@
 # 🌍 Student opportunities — Location TBA
 
-54 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (182) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (149) · [Asia](asia.md) (71) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (10) · [Online](online.md) (43) · [Location TBA](location-tba.md) (54) · [Other](other.md) (5)
+54 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (182) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (149) · [Asia](asia.md) (74) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (11) · [Online](online.md) (45) · [Location TBA](location-tba.md) (54) · [Other](other.md) (5)
 
-_Last updated: December 24, 2026_
+_Last updated: December 25, 2026_
 
 ## 🎓 Student & Diversity Conferences
 
@@ -54,7 +54,7 @@ _Last updated: December 24, 2026_
 | Hackathon | Dates | Location | Deadline | Format & focus |
 |---|---|---|---|---|
 | **[Interlake Programming Club 2026 Winter Hackathon](https://ipc-26-winter-hackathon.devpost.com/)** 🆕 | Jan 2–4, 2027 | Interlake High School | — | In-person, Beginner Friendly, Cybersecurity |
-| **[QTigerTraceX](https://qtigertracex.devpost.com/)** 🆕 | Jan 2–4, 2027 | Chennai- tamilnadu | — | In-person, Low/No Code, Machine Learning/AI, ₹ 30,000 in prizes |
+| **[QTigerTraceX](https://qtigertracex.devpost.com/)** | Jan 2–4, 2027 | Chennai- tamilnadu | — | In-person, Low/No Code, Machine Learning/AI, ₹ 30,000 in prizes |
 | **[DragonHacks 2027: Fire and Ice](https://dragonhacks-2027.devpost.com/)** | Jan 16–17, 2027 | Bossone Research Ctr - Drexel University | — | In-person, Beginner Friendly, IoT |
 | **[HackCWRU2027](https://hackcwru2027.devpost.com/)** 🆕 | Jan 22–24, 2027 | Sears Think[box] | — | In-person, Enterprise, Machine Learning/AI, $10,000 in prizes |
 | **[CODE RED 5.0 Designathon ](https://code-red-5-0-designathon-32467.devpost.com/)** 🆕 | Jan 23–24, 2027 | Jaipur | — | In-person, Beginner Friendly, Design, ₹ 19,200,000 in prizes |
