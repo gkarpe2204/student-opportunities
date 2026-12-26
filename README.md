@@ -15,19 +15,19 @@ Every Monday this repo publishes a short digest: deadlines in the next two weeks
 ---
 
 <!-- TABLES:START -->
-### Browse 534 upcoming opportunities
+### Browse 539 upcoming opportunities
 
 - **[🎓 Student & Diversity Conferences](#-student--diversity-conferences)** — 8
 - **[🖥️ CS & Tech Student Conferences](#-cs--tech-student-conferences)** — 11
 - **[🩺 Pre-Med & Health Conferences](#-pre-med--health-conferences)** — 8
 - **[💼 Business & Entrepreneurship Conferences](#-business--entrepreneurship-conferences)** — 9
-- **[🏁 Hackathons](#-hackathons)** — 164
-- **[📚 Academic CS Conferences (paper deadlines)](#-academic-cs-conferences-paper-deadlines)** — 244
+- **[🏁 Hackathons](#-hackathons)** — 166
+- **[📚 Academic CS Conferences (paper deadlines)](#-academic-cs-conferences-paper-deadlines)** — 247
 - **[💻 Industry & Developer Conferences](#-industry--developer-conferences)** — 90
 
-🌍 **Only want one part of the world?** [North America](regions/north-america.md) (182) · [Latin America & Caribbean](regions/latin-america-caribbean.md) (9) · [Europe](regions/europe.md) (149) · [Asia](regions/asia.md) (74) · [Middle East & Africa](regions/middle-east-africa.md) (5) · [Oceania](regions/oceania.md) (11) · [Online](regions/online.md) (45) · [Location TBA](regions/location-tba.md) (54) · [Other](regions/other.md) (5)
+🌍 **Only want one part of the world?** [North America](regions/north-america.md) (184) · [Latin America & Caribbean](regions/latin-america-caribbean.md) (9) · [Europe](regions/europe.md) (150) · [Asia](regions/asia.md) (75) · [Middle East & Africa](regions/middle-east-africa.md) (5) · [Oceania](regions/oceania.md) (11) · [Online](regions/online.md) (45) · [Location TBA](regions/location-tba.md) (55) · [Other](regions/other.md) (5)
 
-_Last updated: December 25, 2026_
+_Last updated: December 26, 2026_
 
 ## 🎓 Student & Diversity Conferences
 
@@ -49,7 +49,7 @@ _Last updated: December 25, 2026_
 | Conference | Dates | Location | Deadline | Focus |
 |---|---|---|---|---|
 | **[Grace Hopper Celebration India (GHCI)](https://ghcindia.anitab.org)** | Jan 20–22, 2027 | Bengaluru, India | — | Women in computing, Career fair |
-| **[SIGCSE Technical Symposium](https://sigcse-ts.acm.org/2027/)** 💰 | Feb 17–20, 2027 | Sacramento, CA | [Early-bird registration: Jan 4](https://2027.sigcse-ts.acm.org/attending/registration) ⏰ 10d | CS education<br>💰 SIGCSE travel grants up to $1,000 for first-time attendees (SIGCSE members) |
+| **[SIGCSE Technical Symposium](https://sigcse-ts.acm.org/2027/)** 💰 | Feb 17–20, 2027 | Sacramento, CA | [Early-bird registration: Jan 4](https://2027.sigcse-ts.acm.org/attending/registration) ⏰ 9d | CS education<br>💰 SIGCSE travel grants up to $1,000 for first-time attendees (SIGCSE members) |
 | **[Harvard WECode](https://www.wecodeharvard.org)** | Feb 19–20, 2027 | Boston, MA | — | Women in CS, Student-run |
 | **[PyCon US](https://us.pycon.org)** | May 12–18, 2027 ⚠️ | Long Beach, CA | Deadline ⚠️: Feb 15 | Python, Student travel grants |
 | **[AfroTech Conference](https://afrotech.com)** | TBA · Usually early November in Houston (2026: Nov 2–6) | — | — | Black tech professionals, Careers |
@@ -106,7 +106,7 @@ _Last updated: December 25, 2026_
 | **[MOROCCO DEV CHALLENGE 2027](https://morocco-dev-challenge-2027.devpost.com/)** | Jan 1–8, 2027 | 🌐 Online | — | Online, Beginner Friendly, Web |
 | **[Steel City Codes Healthcare Hackathon](https://scc-healthcare-hackathon.devpost.com/)** | Jan 1–15, 2027 | 🌐 Online | — | Online, Beginner Friendly, Health |
 | **[FrostByte](https://frost-byte.devpost.com/)** | Jan 2–17, 2027 | 🌐 Online | — | Online, Health, Machine Learning/AI, $98,382 in prizes |
-| **[Interlake Programming Club 2026 Winter Hackathon](https://ipc-26-winter-hackathon.devpost.com/)** 🆕 | Jan 2–4, 2027 | Interlake High School | — | In-person, Beginner Friendly, Cybersecurity |
+| **[Interlake Programming Club 2026 Winter Hackathon](https://ipc-26-winter-hackathon.devpost.com/)** | Jan 2–4, 2027 | Interlake High School | — | In-person, Beginner Friendly, Cybersecurity |
 | **[QTigerTraceX](https://qtigertracex.devpost.com/)** | Jan 2–4, 2027 | Chennai- tamilnadu | — | In-person, Low/No Code, Machine Learning/AI, ₹ 30,000 in prizes |
 | **[BrébeufHx 10.0](https://brebeufhackathon.com/)** 🆕 | Jan 8–9, 2027 | Montreal, Quebec | — | In-person, Beginner, MLH |
 | **[checkpoint 1 — games for good](https://checkpoint-1.devpost.com/)** | Jan 8–10, 2027 | 🌐 Online | — | Online, Gaming, Machine Learning/AI, $18,221 in prizes |
@@ -123,17 +123,18 @@ _Last updated: December 25, 2026_
 | **[Cruzhacks](https://cruzhacks.com)** | Jan 15–17, 2027 | Santa Cruz, California | — | In-person, AI, Beginner, MLH |
 | **[HackStorm 3.0: Sense, Think and Act](https://hackstorm3.devpost.com/)** | Jan 15–17, 2027 | San Francisco, California, USA | — | In-person, DevOps, IoT, $5,200 in prizes |
 | **[Innovation AI](https://innovation-ai.devpost.com/)** | Jan 15–22, 2027 | 🌐 Online | — | Online, Beginner Friendly, Web |
-| **[Neighborhood Hacks: Accessibility Challenge 2027](https://neighborhood-hacks-access-27.devpost.com/)** 🆕 | Jan 15–19, 2027 | 🌐 Online | — | Online, Beginner Friendly, Machine Learning/AI, $10,940 in prizes |
+| **[Neighborhood Hacks: Accessibility Challenge 2027](https://neighborhood-hacks-access-27.devpost.com/)** 🆕 | Jan 15–19, 2027 | 🌐 Online | — | Online, Beginner Friendly, Machine Learning/AI, $67,391 in prizes |
 | **[Techacks 5.0](https://techacks.tech)** | Jan 15–16, 2027 | Rajpura, Punjab | — | In-person, AI, Beginner, MLH |
 | **[UofTHacks](https://uofthacks.com/)** | Jan 15–17, 2027 | Toronto, Ontario | — | In-person, MLH |
 | **[uOttaHack 9](https://2027.uottahack.ca/)** | Jan 15–17, 2027 | Ottawa, Ontario  | — | In-person, MLH |
 | **[DataHacks](https://datahacks.ds3ucsd.com)** | Jan 16–17, 2027 | La Jolla, California | — | In-person, MLH |
 | **[DragonHacks](https://dragonhacks.xyz)** 🆕 | Jan 16–17, 2027 | Philadelphia, Pennsylvania | — | In-person, Hardware, AI, Healthcare, Beginner, Cybersecurity, MLH |
 | **[DragonHacks 2027: Fire and Ice](https://dragonhacks-2027.devpost.com/)** | Jan 16–17, 2027 | Bossone Research Ctr - Drexel University | — | In-person, Beginner Friendly, IoT |
-| **[HackBI X](https://hackbi.org/)** | Jan 16–17, 2027 | Alexandria, Virginia | — | In-person, MLH |
+| **[HackBI X](https://hackbi.org/)** | Jan 16–17, 2027 | Alexandria, Virginia | — | In-person, High School, MLH |
 | **[McHacks 14](https://mchacks.ca/)** | Jan 16–17, 2027 | Montreal, Quebec | — | In-person, MLH |
 | **[nwHacks](https://nwhacks.io/)** | Jan 16–17, 2027 | Vancouver, British Columbia | — | In-person, MLH |
 | **[QWER Hacks](https://www.qwerhacks.com/)** | Jan 16–17, 2027 | Los Angeles, CA | — | In-person, Diversity, MLH |
+| **[Stupid Ideas Hackathon (NYC W27)](https://stupideas-nyc-w27.devpost.com/)** 🆕 | Jan 17, 2027 | New York, NY, USA | — | In-person, Beginner Friendly, Open Ended, $375 in prizes |
 | **[Women in Data](https://women-in-data-2026.devpost.com/)** | Jan 20–23, 2027 | 🌐 Online | — | Online, Education, Fintech, €500 in prizes |
 | **[Boilermake XIV](https://boilermake.org/)** | Jan 22–24, 2027 | West Lafayette, Indiana | — | In-person, MLH |
 | **[HackCWRU2027](https://hackcwru2027.devpost.com/)** 🆕 | Jan 22–24, 2027 | Sears Think[box] | — | In-person, Enterprise, Machine Learning/AI, $10,000 in prizes |
@@ -169,7 +170,7 @@ _Last updated: December 25, 2026_
 | **[BeachHack Season 8](https://www.beachhack.in/)** | Feb 5–7, 2027 | Thrissur, Kerala | — | In-person, Software, MLH |
 | **[BurHacks - AI For The Little Things](https://burhacks.devpost.com/)** | Feb 5–12, 2027 | 🌐 Online | — | Online, AR/VR, Machine Learning/AI, $4,590 in prizes |
 | **[HackVA](https://hackva27.devpost.com/)** | Feb 5–7, 2027 | Northern Virginia Community College | — | In-person, Beginner Friendly |
-| **[PennApps](https://pennapps.com)** | Feb 5–7, 2027 ⚠️ | Philadelphia, PA | Deadline ⚠️: Jan 6 ⏰ 12d | In-person, UPenn |
+| **[PennApps](https://pennapps.com)** | Feb 5–7, 2027 ⚠️ | Philadelphia, PA | Deadline ⚠️: Jan 6 ⏰ 11d | In-person, UPenn |
 | **[UGAHacks ](https://12.ugahacks.com/)** | Feb 5–7, 2027 | Athens , Georgia | — | In-person, MLH |
 | **[AI for Human Impact](https://aiforhumanimpact.devpost.com/)** | Feb 6–13, 2027 | 🌐 Online | — | Online, Beginner Friendly, Machine Learning/AI, $10,200 in prizes |
 | **[Columbia DevFest 2027](https://columbia-devfest-2027.devpost.com/)** | Feb 6–7, 2027 | Columbia University | — | In-person, Beginner Friendly, Machine Learning/AI |
@@ -214,6 +215,7 @@ _Last updated: December 25, 2026_
 | **[WiCS Hackathon](https://wics-hackathon.devpost.com/)** | Feb 28 – Mar 2, 2027 | 🌐 Online | — | Online, Beginner Friendly, Design |
 | **[Build Beyond Hackathon](https://build-beyond.devpost.com/)** | Mar 1–15, 2027 | 🌐 Online | — | Online, Beginner Friendly, Open Ended, $5,000 in prizes |
 | **[Tech to Treasure Hackathon](https://techtotreasure.devpost.com/)** | Mar 3–10, 2027 | Tully Community Branch Library | — | In-person, Beginner Friendly, Education, $450 in prizes |
+| **[RUMAD Appathon - SideQuest 2027](https://rumad-appathon-sidequest-2027.devpost.com/)** 🆕 | Mar 5–6, 2027 | Rutgers University- Busch Student Center | — | In-person, Beginner Friendly, Design |
 | **[Hack the Galaxy 2027](https://hack-the-galaxy-2027.devpost.com/)** | Mar 6–7, 2027 | Applied Sciences Building - SFU Burnaby | — | In-person, Beginner Friendly, Databases |
 | **[HenHacks](https://www.henhackshackathon.com/)** | Mar 6–7, 2027 | Newark, Delaware | — | In-person, MLH |
 | **[Kent Hack Enough](https://khe.io/)** | Mar 6–7, 2027 | Kent, Ohio | — | In-person, MLH |
@@ -449,14 +451,15 @@ _Last updated: December 25, 2026_
 | **[SSTD 2027](https://sstdconf27.github.io/)** | Databases/Data Mining | CCF C · CORE B | Aug 9–11, 2027 | Raleigh, North Carolina, USA | Paper: Apr 11 |
 | **[USENIX Security 2027](https://www.usenix.org/conference/usenixsecurity27)** | Security | CCF A · CORE A* | Aug 11–13, 2027 | Denver, CO, USA | Paper: Jan 26 |
 | **[UAI 2027](https://www.auai.org/uai2027/)** | AI/ML | CCF B · CORE A | Aug 17–19, 2027 | Toronto, Canada | Paper: Feb 26 |
+| **[CoNLL 2027](https://conll.org/)** 🆕 | AI/ML | CCF C · CORE B | Aug 18–19, 2027 | Kyoto, Japan | Paper: Mar 18 |
 | **[ICDAR 2027](https://icdar2027.org/)** | AI/ML | CCF C · CORE A | Aug 18–22, 2027 | Kuala Lumpur, Malaysia | Paper: Mar 5 |
-| **[ACL 2027](https://2027.aclweb.org/)** | AI/ML | CCF A · CORE A* | Aug 20–22, 2027 | Kyoto, Japan | Paper: Jan 4 ⏰ 10d |
+| **[ACL 2027](https://2027.aclweb.org/)** | AI/ML | CCF A · CORE A* | Aug 20–22, 2027 | Kyoto, Japan | Paper: Jan 4 ⏰ 9d |
 | **[CADE 2027](https://fscd-cade.science.ru.nl/)** | Theory | CCF B · CORE A | Aug 22–25, 2027 | Nijmegen, Netherlands | Paper: Feb 22 |
 | **[FSCD 2027](https://fscd-cade.science.ru.nl/)** | Theory | CCF C | Aug 23–26, 2027 | Nijmegen, Netherlands | Paper: Apr 26 |
 | **[INTERACT 2027](https://interact2027.org/)** | HCI | CCF C | Aug 23–27, 2027 | Tallinn, Estonia | Paper: Feb 1 |
 | **[RE 2027](https://conf.researchr.org/home/RE-2027)** | Software Eng. | CCF B · CORE A | Aug 23–27, 2027 | Milan, Italy | Paper: Mar 1 |
 | **[RecSys 2027](https://recsys.acm.org/recsys27/)** | Databases/Data Mining | CCF B · CORE A | Aug 23–27, 2027 | Honolulu, Oâahu, Hawaii, USA | Paper: Apr 8 |
-| **[VLDB 2027](https://www.vldb.org/2027/)** | Databases/Data Mining | CCF A · CORE A* | Aug 23–27, 2027 | Athens, Greece | Paper: Jan 1 ⏰ 7d |
+| **[VLDB 2027](https://www.vldb.org/2027/)** | Databases/Data Mining | CCF A · CORE A* | Aug 23–27, 2027 | Athens, Greece | Paper: Jan 1 ⏰ 6d |
 | **[ICANN 2027](https://e-nns.org/icann2027/)** | AI/ML | CCF C · CORE C | Aug 24–27, 2027 | LinkÃ¶ping, Sweden | Paper: Mar 16 |
 | **[ECAF 2027](https://2027.ecafconference.org/)** | AI/ML | — | Aug 25–27, 2027 | Vilnius, Lithuania | Paper: Mar 25 |
 | **[APWeb-WAIM 2027](https://conferences.sigappfr.org/apweb2027/)** | Databases/Data Mining | CCF C · CORE C | Aug 29–31, 2027 | Guiyang, China / Online | Paper: Mar 9 |
@@ -469,8 +472,9 @@ _Last updated: December 25, 2026_
 | **[CONCUR 2027](https://www.cs.vu.nl/~wanf/profactivities.html)** | Theory | CCF B · CORE B | Sep 7–10, 2027 | Lucca, Italy | — |
 | **[ICSME 2027](https://conf.researchr.org/home/icsme-2027)** | Software Eng. | CCF B · CORE A | Sep 7–11, 2027 | Toronto, Canada | Paper: Feb 26 |
 | **[ISSTA 2027](https://conf.researchr.org/home/issta-2027)** | Software Eng. | CCF A · CORE A | Sep 7–10, 2027 | Singapore | Paper: Jan 11 |
+| **[BMVC 2027](https://bmvc2027.bmva.org/)** 🆕 | AI/ML | CCF C · CORE A | Sep 13–16, 2027 | Bath, UK | — |
 | **[CSFW 2027](https://www.ieee-security.org/TC/CSF2027/)** | Security | CCF B · CORE A | Sep 13–17, 2027 | Tokyo, Japan | Paper: Jan 28 |
-| **[ESORICS 2027](https://www.esorics2027.org/)** | Security | CCF B · CORE A | Sep 13–15, 2027 | Vienna, Austria | Paper: Jan 8 ⏰ 14d |
+| **[ESORICS 2027](https://www.esorics2027.org/)** | Security | CCF B · CORE A | Sep 13–15, 2027 | Vienna, Austria | Paper: Jan 8 ⏰ 13d |
 | **[IJCB 2027](https://ijcb2027.ieee-biometrics.org/)** | AI/ML | CCF C · CORE B | Sep 13–17, 2027 | Foz do IguaÃ§u, Brazil | Paper: Apr 9 |
 | **[MobileHCI 2027](https://mobilehci.acm.org/2027/)** | HCI | CCF B | Sep 20–23, 2027 | Limassol, Cyprus | Paper: Feb 17 |
 | **[KR 2027](https://kr.org/KR2027/)** | AI/ML | CCF B · CORE A* | Sep 21–24, 2027 | Buenos Aires, Argentina | Paper: Apr 28 |
@@ -482,7 +486,7 @@ _Last updated: December 25, 2026_
 | **[ICCV 2027](https://iccv.thecvf.com/Conferences/2027)** | AI/ML | CCF A · CORE A* | Oct 5–7, 2027 | Hong Kong, China | Paper: Mar 11 |
 | **[PG 2027](https://pacificgraphics2027.github.io/)** | Graphics/Multimedia | CCF B | Oct 10–13, 2027 | Hong Kong, China | — |
 | **[CCS 2027](https://www.sigsac.org/ccs/CCS2027/)** | Security | CCF A · CORE A* | Oct 11–15, 2027 | Atlanta, USA | Paper: Jan 15 |
-| **[ISMAR 2027](https://www.ieeeismar.net/2027/)** | Graphics/Multimedia | CCF B · CORE A* | Oct 11–15, 2027 | Kobe, Japan | — |
+| **[ISMAR 2027](https://www.ieeeismar.net/2027/)** | Graphics/Multimedia | CCF B · CORE A* | Oct 11–15, 2027 | Kobe, Japan | Paper: Mar 15 |
 | **[OOPSLA 2027](https://2027.splashcon.org/track/splashoopsla2027)** | Software Eng. | CCF A · CORE A | Oct 13–15, 2027 | Prague, Czechia | Paper: Apr 7 |
 | **[FTC 2027](https://saiconference.com/FTC)** | Interdisciplinary | — | Oct 14–15, 2027 | Nice, France | Paper: Jan 15 |
 | **[PRCV 2027](https://www.prcv.cn/)** | Graphics/Multimedia | CCF C | Oct 15–17, 2027 | Dunhuang, China | Paper: Jun 10 |
@@ -498,6 +502,7 @@ _Last updated: December 25, 2026_
 | **[UIST 2027](https://uist.acm.org/2027/)** | HCI | CCF A · CORE A* | Oct 27–29, 2027 | VIECON - Vienna Congress & Convention Center, Vienna, Austria | Paper: Apr 7 |
 | **[CIKM 2027](https://cikm2027.org/)** 🆕 | Databases/Data Mining | CCF B · CORE A | Nov 1–5, 2027 | International Convention Centre Sydney, Sydney, Australia | — |
 | **[WISE 2027](https://www.wise-conferences.org/2027/index.html)** 🆕 | Databases/Data Mining | CCF B · CORE B | Nov 1–5, 2027 | Hangzhou, China | — |
+| **[EMNLP 2027](https://2027.emnlp.org/)** 🆕 | AI/ML | CCF B · CORE A* | Nov 2–7, 2027 | BarcelÃ³ Maya Riviera, Mexico | Paper: Apr 5 |
 | **[IEEE VIS 2027](https://ieeevis.org/year/2027/welcome/)** | Graphics/Multimedia | CCF A · CORE A | Nov 7–12, 2027 | Chicago, Illinois, USA | Paper: Mar 31 |
 | **[ACM MM 2027](https://2027.acmmm.org/)** | Graphics/Multimedia | CCF A · CORE A* | Nov 8–12, 2027 | Hong Kong SAR, China | — |
 | **[SC 2027](https://sc27.supercomputing.org/)** | Systems/Architecture | CCF A · CORE A | Nov 14–19, 2027 | Denver, Colorado, USA | Paper: Apr 1 |
@@ -520,7 +525,7 @@ _Last updated: December 25, 2026_
 | Conference | Topics | Dates | Location | CFP closes |
 |---|---|---|---|---|
 | **[AI Conf Asia](https://aiconf.asia)** | data | Jan 9–10, 2027 | Kathmandu, Nepal | — |
-| **[M365 Con](https://m365con.net)** | general | Jan 11–21, 2027 | 🌐 Online | [CFP: Dec 31](https://m365con.net/talks/submit-suggestion) ⏰ 6d |
+| **[M365 Con](https://m365con.net)** | general | Jan 11–21, 2027 | 🌐 Online | [CFP: Dec 31](https://m365con.net/talks/submit-suggestion) ⏰ 5d |
 | **[Upstream](https://upstream.snowxa.com)** | opensource | Jan 14–16, 2027 | San Francisco, CA, U.S.A. | — |
 | **[JChampions Conference](https://jchampionsconf.com)** | java | Jan 21–26, 2027 | 🌐 Online | — |
 | **[FUN OCaml](https://fun-ocaml.com)** | opensource | Jan 25–26, 2027 | Bangalore, India 🌐 | — |
@@ -556,16 +561,16 @@ _Last updated: December 25, 2026_
 | **[SunSecCon](https://www.sunseccon.org/2027)** | security | Apr 1–2, 2027 | Pasadena, CA, U.S.A. | — |
 | **[DevOpsDay LA](https://devopsdays.org/events/2027-los-angeles)** | devops | Apr 2, 2027 | Pasadena, CA, U.S.A. | — |
 | **[ChurConf](https://kr.churconf.com)** | java | Apr 3, 2027 | Seoul, South Korea | — |
-| **[BSides Prague](https://bsidesprg.cz)** | security | Apr 7–8, 2027 | Prague, Czech Republic | [CFP: Dec 31](https://cfp.bsidesprg.cz/2027/cfp) ⏰ 6d |
+| **[BSides Prague](https://bsidesprg.cz)** | security | Apr 7–8, 2027 | Prague, Czech Republic | [CFP: Dec 31](https://cfp.bsidesprg.cz/2027/cfp) ⏰ 5d |
 | **[Open Community Experience](https://ocxconf.org)** | opensource | Apr 13–15, 2027 | Brussels, Belgium | — |
 | **[betterCode() ABAP](https://abap.bettercode.eu)** | general | Apr 14, 2027 | 🌐 Online | — |
 | **[AI Coding Summit Asia](https://aicodingsummit.com/asia)** | data | Apr 15–19, 2027 | Singapore, Singapore | [CFP: Jan 12](https://gitnation.com/events/ai-coding-summit-singapore-2027/cfp) |
 | **[GENAIX: Global Generative & Agentic AI Summit](https://genaixworld.com)** | general | Apr 15–16, 2027 | Singapore, Singapore | — |
-| **[React Summit Asia](https://reactsummit.asia)** | javascript | Apr 15–19, 2027 | Singapore, Singapore | [CFP: Jan 4](https://gitnation.com/events/react-summit-asia/cfp) ⏰ 10d |
+| **[React Summit Asia](https://reactsummit.asia)** | javascript | Apr 15–19, 2027 | Singapore, Singapore | [CFP: Jan 4](https://gitnation.com/events/react-summit-asia/cfp) ⏰ 9d |
 | **[Digital Crafts Day](https://dc-nordoberpfalz.de/DigitalCraftsDay/2027)** | general | Apr 16, 2027 | Weiden, Germany | — |
 | **[Java Day Istanbul](https://www.javaday.istanbul)** | data, java, opensource | Apr 17, 2027 | Istanbul, Turkey | — |
 | **[AiX Conference](https://aixconf.co.uk)** | data, ux | Apr 21, 2027 | Newcastle-Upon-Tyne, U.K. | — |
-| **[CityAI by CityJS Conference](https://london.cityaiconf.org)** | data, python | Apr 21–23, 2027 | London, U.K. | [CFP: Dec 31](https://sessionize.com/cityai2027/) ⏰ 6d |
+| **[CityAI by CityJS Conference](https://london.cityaiconf.org)** | data, python | Apr 21–23, 2027 | London, U.K. | [CFP: Dec 31](https://sessionize.com/cityai2027/) ⏰ 5d |
 | **[GITEX AI MEDITERRANEAN](https://www.gitexitaly.com)** | data | Apr 21–22, 2027 | Rome, Italy | — |
 | **[Strategy Ateliers](https://ateliers.design/strategy)** | ux | Apr 21–22, 2027 | Lisbon, Portugal | — |
 | **[ELC Conference](https://www.elc-conference.io)** | leadership | Apr 22, 2027 | Prague, Czech Republic | [CFP: Mar 17](https://www.elc-conference.io/cfp) |

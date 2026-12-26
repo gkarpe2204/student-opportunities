@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25",
- "count": 534,
+ "updated": "2026-12-26",
+ "count": 539,
  "conferences": [
   {
    "name": "HackTheCure",
@@ -1029,7 +1029,7 @@
     "Online",
     "Beginner Friendly",
     "Machine Learning/AI",
-    "$10,940 in prizes"
+    "$67,391 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by Neighborhood Hacks",
@@ -1219,6 +1219,7 @@
    "deadline_url": "",
    "topics": [
     "In-person",
+    "High School",
     "MLH"
    ],
    "rank": "",
@@ -1308,6 +1309,34 @@
    "id": "qwer-hacks-2027",
    "region": "North America",
    "state": "California"
+  },
+  {
+   "name": "Stupid Ideas Hackathon (NYC W27)",
+   "url": "https://stupideas-nyc-w27.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "location": "New York, NY, USA",
+   "country": "United States",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Beginner Friendly",
+    "Open Ended",
+    "$375 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by stupid ideas hackathon",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-26",
+   "id": "stupid-ideas-hackathon-nyc-w27-2027",
+   "region": "North America",
+   "state": "New York"
   },
   {
    "name": "HiPEAC 2027",
@@ -4199,6 +4228,33 @@
    "dates_auto": false,
    "first_seen": "2026-11-07",
    "id": "tech-to-treasure-hackathon-2027",
+   "region": "Location TBA",
+   "state": ""
+  },
+  {
+   "name": "RUMAD Appathon - SideQuest 2027",
+   "url": "https://rumad-appathon-sidequest-2027.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-03-05",
+   "end": "2027-03-06",
+   "location": "Rutgers University- Busch Student Center",
+   "country": "Location TBA",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Beginner Friendly",
+    "Design"
+   ],
+   "rank": "",
+   "notes": "Hosted by Rutgers Rumad",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-26",
+   "id": "rumad-appathon-sidequest-2027",
    "region": "Location TBA",
    "state": ""
   },
@@ -10983,6 +11039,31 @@
    "state": ""
   },
   {
+   "name": "CoNLL 2027",
+   "url": "https://conll.org/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-08-18",
+   "end": "2027-08-19",
+   "location": "Kyoto, Japan",
+   "country": "Japan",
+   "online": false,
+   "deadline": "2027-03-18",
+   "deadline_label": "Paper",
+   "deadline_url": "",
+   "topics": [
+    "AI/ML"
+   ],
+   "rank": "CCF C · CORE B",
+   "notes": "Conference on Computational Natural Language Learning",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-26",
+   "id": "conll-2027",
+   "region": "Asia",
+   "state": ""
+  },
+  {
    "name": "ICDAR 2027",
    "url": "https://icdar2027.org/",
    "category": "academic",
@@ -11539,6 +11620,31 @@
    "state": ""
   },
   {
+   "name": "BMVC 2027",
+   "url": "https://bmvc2027.bmva.org/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-09-13",
+   "end": "2027-09-16",
+   "location": "Bath, UK",
+   "country": "United Kingdom",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "AI/ML"
+   ],
+   "rank": "CCF C · CORE A",
+   "notes": "British Machine Vision Conference",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-26",
+   "id": "bmvc-2027",
+   "region": "Europe",
+   "state": ""
+  },
+  {
    "name": "CSFW 2027",
    "url": "https://www.ieee-security.org/TC/CSF2027/",
    "category": "academic",
@@ -11975,8 +12081,8 @@
    "location": "Kobe, Japan",
    "country": "Japan",
    "online": false,
-   "deadline": null,
-   "deadline_label": "",
+   "deadline": "2027-03-15",
+   "deadline_label": "Paper",
    "deadline_url": "",
    "topics": [
     "Graphics/Multimedia"
@@ -12493,6 +12599,31 @@
    "first_seen": "2026-12-25",
    "id": "wise-2027",
    "region": "Asia",
+   "state": ""
+  },
+  {
+   "name": "EMNLP 2027",
+   "url": "https://2027.emnlp.org/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-11-02",
+   "end": "2027-11-07",
+   "location": "BarcelÃ³ Maya Riviera, Mexico",
+   "country": "Mexico",
+   "online": false,
+   "deadline": "2027-04-05",
+   "deadline_label": "Paper",
+   "deadline_url": "",
+   "topics": [
+    "AI/ML"
+   ],
+   "rank": "CCF B · CORE A*",
+   "notes": "The annual Conference on Empirical Methods in Natural Language Processing",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-26",
+   "id": "emnlp-2027",
+   "region": "North America",
    "state": ""
   },
   {
