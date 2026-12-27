@@ -1,8 +1,8 @@
 # 🌍 Student opportunities — Europe
 
-150 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (184) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (150) · [Asia](asia.md) (75) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (11) · [Online](online.md) (45) · [Location TBA](location-tba.md) (55) · [Other](other.md) (5)
+150 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (184) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (150) · [Asia](asia.md) (76) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (11) · [Online](online.md) (44) · [Location TBA](location-tba.md) (55) · [Other](other.md) (5)
 
-_Last updated: December 26, 2026_
+_Last updated: December 27, 2026_
 
 ## 🏁 Hackathons
 
@@ -63,8 +63,8 @@ _Last updated: December 26, 2026_
 | **[Networking 2027](https://networking.ifip.org/2027/)** | Networking | CCF C · CORE B | Jun 13–16, 2027 | Dublin, Ireland | Paper: Jan 22 |
 | **[SEC 2027](https://ifipsec.org/)** | Security | CCF C | Jun 14–16, 2027 | LinkÃ¶ping University, LinkÃ¶ping, Sweden | — |
 | **[DSN 2027](https://dsn2027-berlin.github.io/)** | Security | CCF B · CORE A | Jun 22–25, 2027 | Berlin, Germany | — |
-| **[BIS 2027](https://bisconf.org/2027/)** | Interdisciplinary | — | Jun 23–25, 2027 | PoznaÅ, Poland | Paper: Jan 10 |
-| **[ISIT 2027](https://2027.ieee-isit.org/)** | Theory | CORE B | Jun 27 – Jul 2, 2027 | Sorrento, Italy | Paper: Jan 10 |
+| **[BIS 2027](https://bisconf.org/2027/)** | Interdisciplinary | — | Jun 23–25, 2027 | PoznaÅ, Poland | Paper: Jan 10 ⏰ 14d |
+| **[ISIT 2027](https://2027.ieee-isit.org/)** | Theory | CORE B | Jun 27 – Jul 2, 2027 | Sorrento, Italy | Paper: Jan 15 |
 | **[ACNS 2027](https://acns2027.isg.rhul.ac.uk/)** | Security | CCF C · CORE B | Jun 28 – Jul 1, 2027 | Royal Holloway, Egham, UK | Paper: Jan 21 |
 | **[DIS 2027](https://dis.acm.org/2027/)** | HCI | CCF C · CORE A | Jun 28 – Jul 2, 2027 | Stockholm, Sweden | Paper: Jan 18 |
 | **[ECOOP 2027](https://2027.ecoop.org/)** | Software Eng. | CCF B · CORE A | Jun 28 – Jul 2, 2027 | Turin, Italy | Paper: Feb 11 |
@@ -88,7 +88,7 @@ _Last updated: December 26, 2026_
 | **[FSCD 2027](https://fscd-cade.science.ru.nl/)** | Theory | CCF C | Aug 23–26, 2027 | Nijmegen, Netherlands | Paper: Apr 26 |
 | **[INTERACT 2027](https://interact2027.org/)** | HCI | CCF C | Aug 23–27, 2027 | Tallinn, Estonia | Paper: Feb 1 |
 | **[RE 2027](https://conf.researchr.org/home/RE-2027)** | Software Eng. | CCF B · CORE A | Aug 23–27, 2027 | Milan, Italy | Paper: Mar 1 |
-| **[VLDB 2027](https://www.vldb.org/2027/)** | Databases/Data Mining | CCF A · CORE A* | Aug 23–27, 2027 | Athens, Greece | Paper: Jan 1 ⏰ 6d |
+| **[VLDB 2027](https://www.vldb.org/2027/)** | Databases/Data Mining | CCF A · CORE A* | Aug 23–27, 2027 | Athens, Greece | Paper: Jan 1 ⏰ 5d |
 | **[ICANN 2027](https://e-nns.org/icann2027/)** | AI/ML | CCF C · CORE C | Aug 24–27, 2027 | LinkÃ¶ping, Sweden | Paper: Mar 16 |
 | **[ECAF 2027](https://2027.ecafconference.org/)** | AI/ML | — | Aug 25–27, 2027 | Vilnius, Lithuania | Paper: Mar 25 |
 | **[ECML-PKDD 2027](https://ecmlpkdd.org/2027/)** | Databases/Data Mining | CCF B · CORE A | Aug 30 – Sep 3, 2027 | Eindhoven, The Netherlands | Paper: Mar 12 |
@@ -97,7 +97,7 @@ _Last updated: December 26, 2026_
 | **[CLEF 2027](https://clef2027.clef-initiative.eu/)** | Databases/Data Mining | — | Sep 7–10, 2027 | Bucharest, Romania | Paper: May 18 |
 | **[CONCUR 2027](https://www.cs.vu.nl/~wanf/profactivities.html)** | Theory | CCF B · CORE B | Sep 7–10, 2027 | Lucca, Italy | — |
 | **[BMVC 2027](https://bmvc2027.bmva.org/)** 🆕 | AI/ML | CCF C · CORE A | Sep 13–16, 2027 | Bath, UK | — |
-| **[ESORICS 2027](https://www.esorics2027.org/)** | Security | CCF B · CORE A | Sep 13–15, 2027 | Vienna, Austria | Paper: Jan 8 ⏰ 13d |
+| **[ESORICS 2027](https://www.esorics2027.org/)** | Security | CCF B · CORE A | Sep 13–15, 2027 | Vienna, Austria | Paper: Jan 8 ⏰ 12d |
 | **[MobileHCI 2027](https://mobilehci.acm.org/2027/)** | HCI | CCF B | Sep 20–23, 2027 | Limassol, Cyprus | Paper: Feb 17 |
 | **[ICFP 2027](https://icfp27.sigplan.org/)** | Software Eng. | CCF B · CORE A | Sep 26 – Oct 1, 2027 | Nijmegen, Netherlands | Paper: Feb 25 |
 | **[IROS 2027](https://2027.ieee-iros.org/)** | AI/ML | CCF C · CORE A | Sep 27 – Oct 1, 2027 | Florence, Italy | Paper: Mar 1 |
@@ -132,12 +132,12 @@ _Last updated: December 26, 2026_
 | **[International Conference on Artificial Intelligence and Machine Learning](https://aiml.scientificmeditech.com)** | data | Mar 20–21, 2027 | Barcelona, Spain | — |
 | **[FOSS-LÄND x OpenChain](https://openchainproject.org/foss-land-x-openchain-2027)** | general | Mar 22–24, 2027 | Stuttgart, Germany | — |
 | **[Voxxed Days Amsterdam](https://amsterdam.voxxeddays.com)** | data, java | Mar 31 – Apr 1, 2027 | Amsterdam, Netherlands | — |
-| **[BSides Prague](https://bsidesprg.cz)** | security | Apr 7–8, 2027 | Prague, Czech Republic | [CFP: Dec 31](https://cfp.bsidesprg.cz/2027/cfp) ⏰ 5d |
+| **[BSides Prague](https://bsidesprg.cz)** | security | Apr 7–8, 2027 | Prague, Czech Republic | [CFP: Dec 31](https://cfp.bsidesprg.cz/2027/cfp) ⏰ 4d |
 | **[Open Community Experience](https://ocxconf.org)** | opensource | Apr 13–15, 2027 | Brussels, Belgium | — |
 | **[Digital Crafts Day](https://dc-nordoberpfalz.de/DigitalCraftsDay/2027)** | general | Apr 16, 2027 | Weiden, Germany | — |
 | **[Java Day Istanbul](https://www.javaday.istanbul)** | data, java, opensource | Apr 17, 2027 | Istanbul, Turkey | — |
 | **[AiX Conference](https://aixconf.co.uk)** | data, ux | Apr 21, 2027 | Newcastle-Upon-Tyne, U.K. | — |
-| **[CityAI by CityJS Conference](https://london.cityaiconf.org)** | data, python | Apr 21–23, 2027 | London, U.K. | [CFP: Dec 31](https://sessionize.com/cityai2027/) ⏰ 5d |
+| **[CityAI by CityJS Conference](https://london.cityaiconf.org)** | data, python | Apr 21–23, 2027 | London, U.K. | [CFP: Dec 31](https://sessionize.com/cityai2027/) ⏰ 4d |
 | **[GITEX AI MEDITERRANEAN](https://www.gitexitaly.com)** | data | Apr 21–22, 2027 | Rome, Italy | — |
 | **[Strategy Ateliers](https://ateliers.design/strategy)** | ux | Apr 21–22, 2027 | Lisbon, Portugal | — |
 | **[ELC Conference](https://www.elc-conference.io)** | leadership | Apr 22, 2027 | Prague, Czech Republic | [CFP: Mar 17](https://www.elc-conference.io/cfp) |

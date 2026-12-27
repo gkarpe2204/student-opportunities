@@ -1,8 +1,8 @@
 # 🌍 Student opportunities — Latin America & Caribbean
 
-9 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (184) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (150) · [Asia](asia.md) (75) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (11) · [Online](online.md) (45) · [Location TBA](location-tba.md) (55) · [Other](other.md) (5)
+9 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (184) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (150) · [Asia](asia.md) (76) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (11) · [Online](online.md) (44) · [Location TBA](location-tba.md) (55) · [Other](other.md) (5)
 
-_Last updated: December 26, 2026_
+_Last updated: December 27, 2026_
 
 ## 📚 Academic CS Conferences (paper deadlines)
 

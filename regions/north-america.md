@@ -1,8 +1,8 @@
 # 🌍 Student opportunities — North America
 
-184 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (184) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (150) · [Asia](asia.md) (75) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (11) · [Online](online.md) (45) · [Location TBA](location-tba.md) (55) · [Other](other.md) (5)
+184 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (184) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (150) · [Asia](asia.md) (76) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (11) · [Online](online.md) (44) · [Location TBA](location-tba.md) (55) · [Other](other.md) (5)
 
-_Last updated: December 26, 2026_
+_Last updated: December 27, 2026_
 
 ## 🎓 Student & Diversity Conferences
 
@@ -22,7 +22,7 @@ _Last updated: December 26, 2026_
 
 | Conference | Dates | Location | Deadline | Focus |
 |---|---|---|---|---|
-| **[SIGCSE Technical Symposium](https://sigcse-ts.acm.org/2027/)** 💰 | Feb 17–20, 2027 | Sacramento, CA | [Early-bird registration: Jan 4](https://2027.sigcse-ts.acm.org/attending/registration) ⏰ 9d | CS education<br>💰 SIGCSE travel grants up to $1,000 for first-time attendees (SIGCSE members) |
+| **[SIGCSE Technical Symposium](https://sigcse-ts.acm.org/2027/)** 💰 | Feb 17–20, 2027 | Sacramento, CA | [Early-bird registration: Jan 4](https://2027.sigcse-ts.acm.org/attending/registration) ⏰ 8d | CS education<br>💰 SIGCSE travel grants up to $1,000 for first-time attendees (SIGCSE members) |
 | **[Harvard WECode](https://www.wecodeharvard.org)** | Feb 19–20, 2027 | Boston, MA | — | Women in CS, Student-run |
 | **[PyCon US](https://us.pycon.org)** | May 12–18, 2027 ⚠️ | Long Beach, CA | Deadline ⚠️: Feb 15 | Python, Student travel grants |
 
@@ -77,10 +77,10 @@ _Last updated: December 26, 2026_
 | **[QHacks](https://qhacks.io)** | Jan 29–31, 2027 | Kingston, Ontario | — | In-person, Hardware, MLH |
 | **[Code for Change](https://code-4-change.com/)** | Jan 30–31, 2027 | Gainesville, Florida | — | In-person, Hardware, MLH |
 | **[HackBU](https://hackbu.org/)** | Jan 30–31, 2027 | Vestal, NY | — | In-person, MLH |
-| **[PolyHacks 2027](https://polyhacks.io)** 🆕 | Jan 30–31, 2027 | Montreal, Quebec | — | In-person, Beginner, MLH |
+| **[PolyHacks 2027](https://polyhacks.io)** | Jan 30–31, 2027 | Montreal, Quebec | — | In-person, Beginner, MLH |
 | **[RoseHack](https://rosehackucr.com/)** | Jan 30–31, 2027 | Riverside, California | — | In-person, Diversity, Beginner, MLH |
 | **[TAMUhack 2027](https://th27.tamuhack.org/)** | Jan 30–31, 2027 | College Station, TX | — | In-person, MLH |
-| **[PennApps](https://pennapps.com)** | Feb 5–7, 2027 ⚠️ | Philadelphia, PA | Deadline ⚠️: Jan 6 ⏰ 11d | In-person, UPenn |
+| **[PennApps](https://pennapps.com)** | Feb 5–7, 2027 ⚠️ | Philadelphia, PA | Deadline ⚠️: Jan 6 ⏰ 10d | In-person, UPenn |
 | **[UGAHacks ](https://12.ugahacks.com/)** | Feb 5–7, 2027 | Athens , Georgia | — | In-person, MLH |
 | **[ConUHacksXI](https://www.conuhacks.io/)** | Feb 6–7, 2027 | Montreal, QC | — | In-person, MLH |
 | **[Hack@Brown](https://hackatbrown.org)** | Feb 6–7, 2027 ⚠️ | Providence, RI | — | In-person, Beginner friendly, Lottery admission |

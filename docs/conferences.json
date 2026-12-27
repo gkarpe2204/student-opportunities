@@ -1,35 +1,7 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "count": 539,
  "conferences": [
-  {
-   "name": "HackTheCure",
-   "url": "https://hackthecure.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-27",
-   "end": "2027-01-02",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Beginner Friendly",
-    "Health",
-    "$CAD 1,540 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by HackTheCure",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-22",
-   "id": "hackthecure-2026",
-   "region": "Online",
-   "state": ""
-  },
   {
    "name": "ISPA 2026",
    "url": "https://ieee-ai-for-science.org/2026/ispa/",
@@ -481,33 +453,6 @@
    "dates_auto": false,
    "first_seen": "2026-11-07",
    "id": "checkpoint-1-games-for-good-2027",
-   "region": "Online",
-   "state": ""
-  },
-  {
-   "name": "CSAIC Hack-AI-Thon",
-   "url": "https://csaic-hackaithon.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2027-01-08",
-   "end": "2027-01-11",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Education",
-    "Machine Learning/AI"
-   ],
-   "rank": "",
-   "notes": "Hosted by Computer Science and AI Circle @ IISH",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-18",
-   "id": "csaic-hack-ai-thon-2027",
    "region": "Online",
    "state": ""
   },
@@ -1361,6 +1306,33 @@
    "first_seen": "2026-11-07",
    "id": "hipeac-2027",
    "region": "Europe",
+   "state": ""
+  },
+  {
+   "name": "CSAIC Hack-AI-Thon",
+   "url": "https://csaic-hackaithon.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-20",
+   "end": "2027-01-24",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Education",
+    "Machine Learning/AI"
+   ],
+   "rank": "",
+   "notes": "Hosted by Computer Science and AI Circle @ IISH",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-11-18",
+   "id": "csaic-hack-ai-thon-2027",
+   "region": "Online",
    "state": ""
   },
   {
@@ -9846,7 +9818,7 @@
    "location": "Sorrento, Italy",
    "country": "Italy",
    "online": false,
-   "deadline": "2027-01-10",
+   "deadline": "2027-01-15",
    "deadline_label": "Paper",
    "deadline_url": "",
    "topics": [
@@ -10864,6 +10836,31 @@
    "state": ""
   },
   {
+   "name": "APPT 2027",
+   "url": "https://www.appt-conference.com/2027",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-08-05",
+   "end": "2027-08-08",
+   "location": "Jeju, Republic of Korea",
+   "country": "South Korea",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Systems/Architecture"
+   ],
+   "rank": "CCF C",
+   "notes": "International Symposium on Advanced Parallel Programming Technologies",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-27",
+   "id": "appt-2027",
+   "region": "Asia",
+   "state": ""
+  },
+  {
    "name": "IJCAI 2027",
    "url": "https://2027.ijcai.org/",
    "category": "academic",
@@ -11040,7 +11037,7 @@
   },
   {
    "name": "CoNLL 2027",
-   "url": "https://conll.org/",
+   "url": "https://www.conll.org/2027",
    "category": "academic",
    "source": "ccfddl",
    "start": "2027-08-18",
