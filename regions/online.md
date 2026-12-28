@@ -1,29 +1,31 @@
 # 🌍 Student opportunities — Online
 
-44 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (184) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (150) · [Asia](asia.md) (76) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (11) · [Online](online.md) (44) · [Location TBA](location-tba.md) (55) · [Other](other.md) (5)
+47 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (186) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (151) · [Asia](asia.md) (75) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (11) · [Online](online.md) (47) · [Location TBA](location-tba.md) (57) · [Other](other.md) (5)
 
-_Last updated: December 27, 2026_
+_Last updated: December 28, 2026_
 
 ## 🏁 Hackathons
 
 | Hackathon | Dates | Location | Deadline | Format & focus |
 |---|---|---|---|---|
-| **[VentureForge: Winter Break Startup Challenge](https://ventureforge.devpost.com/)** 🆕 | Dec 27, 2026 – Jan 3, 2027 | 🌐 Online | — | Online, Beginner Friendly, Low/No Code |
 | **[evensonarisnord](https://evensonarisnord.devpost.com/)** | Dec 31, 2026 | 🌐 Online | — | Online, Communication, Databases, $150 in prizes |
 | **[JanHacks™ 2027](https://janhacks-2027.devpost.com/)** | Jan 1 – Mar 1, 2027 | 🌐 Online | — | Online, Beginner Friendly, Design |
 | **[MACHINE AGE](https://machineage.devpost.com/)** | Jan 1 – Mar 31, 2027 | 🌐 Online | — | Online, Machine Learning/AI, $10,000 in prizes |
-| **[MOROCCO DEV CHALLENGE 2027](https://morocco-dev-challenge-2027.devpost.com/)** | Jan 1–8, 2027 | 🌐 Online | — | Online, Beginner Friendly, Web |
 | **[Steel City Codes Healthcare Hackathon](https://scc-healthcare-hackathon.devpost.com/)** | Jan 1–15, 2027 | 🌐 Online | — | Online, Beginner Friendly, Health |
 | **[FrostByte](https://frost-byte.devpost.com/)** | Jan 2–17, 2027 | 🌐 Online | — | Online, Health, Machine Learning/AI, $98,382 in prizes |
+| **[Hack the Concrete Jungle: Las Vegas — CES 2027 Black Tech, AI & Business](https://htcj-las-vegas.devpost.com/)** 🆕 | Jan 3–10, 2027 | Hybrid: Las Vegas + Online (TBC) | — | In-person, Fintech, Machine Learning/AI |
 | **[checkpoint 1 — games for good](https://checkpoint-1.devpost.com/)** | Jan 8–10, 2027 | 🌐 Online | — | Online, Gaming, Machine Learning/AI, $18,221 in prizes |
 | **[LyfeHacks 2027](https://lyfehacks.devpost.com/)** | Jan 8–10, 2027 | 🌐 Online | — | Online, Beginner Friendly, Design |
 | **[Students in AI Build Challenge](https://students-in-ai-build-challenge.devpost.com/)** | Jan 9 – Feb 1, 2027 | 🌐 Online | — | Online, Beginner Friendly, Machine Learning/AI |
 | **[Innovation AI](https://innovation-ai.devpost.com/)** | Jan 15–22, 2027 | 🌐 Online | — | Online, Beginner Friendly, Web |
 | **[Neighborhood Hacks: Accessibility Challenge 2027](https://neighborhood-hacks-access-27.devpost.com/)** 🆕 | Jan 15–19, 2027 | 🌐 Online | — | Online, Beginner Friendly, Machine Learning/AI, $67,391 in prizes |
+| **[Hack the Concrete Jungle: Detroit — Mobility + Manufacturing](https://htcj-detroit.devpost.com/)** 🆕 | Jan 18–24, 2027 | Hybrid: Detroit + Online (pending) | — | In-person, IoT, Machine Learning/AI |
 | **[CSAIC Hack-AI-Thon](https://csaic-hackaithon.devpost.com/)** | Jan 20–24, 2027 | 🌐 Online | — | Online, Education, Machine Learning/AI |
 | **[Women in Data](https://women-in-data-2026.devpost.com/)** | Jan 20–23, 2027 | 🌐 Online | — | Online, Education, Fintech, €500 in prizes |
-| **[JerseyJam](https://jerseyjam.devpost.com/)** 🆕 | Jan 23–30, 2027 | 🌐 Online | — | Online, Beginner Friendly, Design, $1,000 in prizes |
-| **[DeveloperWeek 2027 Hackathon](https://developerweek-2027-hackathon.devpost.com/)** | Jan 25 – Feb 11, 2027 | Santa Clara Convention Center + Online | — | In-person, Enterprise, IoT, $13,000 in prizes |
+| **[BrewHacks 2027](https://brewhacks-2027.devpost.com/)** 🆕 | Jan 23, 2027 | 🌐 Online | — | Online, Beginner Friendly, Low/No Code |
+| **[JerseyJam](https://jerseyjam.devpost.com/)** | Jan 23–30, 2027 | 🌐 Online | — | Online, Beginner Friendly, Design, $1,000 in prizes |
+| **[MOROCCO DEV CHALLENGE 2027](https://morocco-dev-challenge-2027.devpost.com/)** | Jan 24–30, 2027 | 🌐 Online | — | Online, Beginner Friendly, Web |
+| **[DeveloperWeek 2027 Hackathon](https://developerweek-2027-hackathon.devpost.com/)** | Jan 25 – Feb 11, 2027 | Santa Clara Convention Center + Online | — | In-person, Enterprise, IoT, $15,000 in prizes |
 | **[Larpable Pitch Competition](https://larpable-pitch-competition.devpost.com/)** 🆕 | Jan 25 – Feb 1, 2027 | 🌐 Online | — | Online, Beginner Friendly, Low/No Code, $150 in prizes |
 | **[SunnyHacks Jan 2027](https://sunnyhacks-jan-2027.devpost.com/)** | Jan 25 – Feb 1, 2027 | 🌐 Online | — | Online, Beginner Friendly, Machine Learning/AI |
 | **[GNEC Hackathon 2027 Winter - Compete For UN-Affiliated/NGO Internships & Prizes](https://gnec-hackathon-2027-winter.devpost.com/)** | Jan 26 – Mar 26, 2027 | 🌐 Online | — | Online, Beginner Friendly, Education, $700 in prizes |
@@ -34,6 +36,7 @@ _Last updated: December 27, 2026_
 | **[HackTitan](https://hacktitan.devpost.com/)** | Feb 2–4, 2027 | 🌐 Online | — | Online, Beginner Friendly, Databases, $10,000 in prizes |
 | **[BurHacks - AI For The Little Things](https://burhacks.devpost.com/)** | Feb 5–12, 2027 | 🌐 Online | — | Online, AR/VR, Machine Learning/AI, $4,590 in prizes |
 | **[AI for Human Impact](https://aiforhumanimpact.devpost.com/)** | Feb 6–13, 2027 | 🌐 Online | — | Online, Beginner Friendly, Machine Learning/AI, $10,200 in prizes |
+| **[Devsprint](https://devsprint.devpost.com/)** 🆕 | Feb 7–27, 2027 | 🌐 Online | — | Online, Beginner Friendly, Open Ended |
 | **[MEGA Hackathon 2027](https://megahackathon-27.devpost.com/)** | Feb 14–21, 2027 | 🌐 Online | — | Online, COVID-19, Health |
 | **[WiCS Hackathon](https://wics-hackathon.devpost.com/)** | Feb 28 – Mar 2, 2027 | 🌐 Online | — | Online, Beginner Friendly, Design |
 | **[Build Beyond Hackathon](https://build-beyond.devpost.com/)** | Mar 1–15, 2027 | 🌐 Online | — | Online, Beginner Friendly, Open Ended, $5,000 in prizes |
@@ -55,7 +58,7 @@ _Last updated: December 27, 2026_
 
 | Conference | Topics | Dates | Location | CFP closes |
 |---|---|---|---|---|
-| **[M365 Con](https://m365con.net)** | general | Jan 11–21, 2027 | 🌐 Online | [CFP: Dec 31](https://m365con.net/talks/submit-suggestion) ⏰ 4d |
+| **[M365 Con](https://m365con.net)** | general | Jan 11–21, 2027 | 🌐 Online | [CFP: Dec 31](https://m365con.net/talks/submit-suggestion) ⏰ 3d |
 | **[JChampions Conference](https://jchampionsconf.com)** | java | Jan 21–26, 2027 | 🌐 Online | — |
 | **[betterCode() ArchDoc](https://archdoc.bettercode.eu)** | tech-comm | Mar 17, 2027 | 🌐 Online | — |
 | **[betterCode() ABAP](https://abap.bettercode.eu)** | general | Apr 14, 2027 | 🌐 Online | — |

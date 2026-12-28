@@ -1,8 +1,8 @@
 # 🌍 Student opportunities — North America
 
-184 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (184) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (150) · [Asia](asia.md) (76) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (11) · [Online](online.md) (44) · [Location TBA](location-tba.md) (55) · [Other](other.md) (5)
+186 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (186) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (151) · [Asia](asia.md) (75) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (11) · [Online](online.md) (47) · [Location TBA](location-tba.md) (57) · [Other](other.md) (5)
 
-_Last updated: December 27, 2026_
+_Last updated: December 28, 2026_
 
 ## 🎓 Student & Diversity Conferences
 
@@ -22,7 +22,7 @@ _Last updated: December 27, 2026_
 
 | Conference | Dates | Location | Deadline | Focus |
 |---|---|---|---|---|
-| **[SIGCSE Technical Symposium](https://sigcse-ts.acm.org/2027/)** 💰 | Feb 17–20, 2027 | Sacramento, CA | [Early-bird registration: Jan 4](https://2027.sigcse-ts.acm.org/attending/registration) ⏰ 8d | CS education<br>💰 SIGCSE travel grants up to $1,000 for first-time attendees (SIGCSE members) |
+| **[SIGCSE Technical Symposium](https://sigcse-ts.acm.org/2027/)** 💰 | Feb 17–20, 2027 | Sacramento, CA | [Early-bird registration: Jan 4](https://2027.sigcse-ts.acm.org/attending/registration) ⏰ 7d | CS education<br>💰 SIGCSE travel grants up to $1,000 for first-time attendees (SIGCSE members) |
 | **[Harvard WECode](https://www.wecodeharvard.org)** | Feb 19–20, 2027 | Boston, MA | — | Women in CS, Student-run |
 | **[PyCon US](https://us.pycon.org)** | May 12–18, 2027 ⚠️ | Long Beach, CA | Deadline ⚠️: Feb 15 | Python, Student travel grants |
 
@@ -80,7 +80,7 @@ _Last updated: December 27, 2026_
 | **[PolyHacks 2027](https://polyhacks.io)** | Jan 30–31, 2027 | Montreal, Quebec | — | In-person, Beginner, MLH |
 | **[RoseHack](https://rosehackucr.com/)** | Jan 30–31, 2027 | Riverside, California | — | In-person, Diversity, Beginner, MLH |
 | **[TAMUhack 2027](https://th27.tamuhack.org/)** | Jan 30–31, 2027 | College Station, TX | — | In-person, MLH |
-| **[PennApps](https://pennapps.com)** | Feb 5–7, 2027 ⚠️ | Philadelphia, PA | Deadline ⚠️: Jan 6 ⏰ 10d | In-person, UPenn |
+| **[PennApps](https://pennapps.com)** | Feb 5–7, 2027 ⚠️ | Philadelphia, PA | Deadline ⚠️: Jan 6 ⏰ 9d | In-person, UPenn |
 | **[UGAHacks ](https://12.ugahacks.com/)** | Feb 5–7, 2027 | Athens , Georgia | — | In-person, MLH |
 | **[ConUHacksXI](https://www.conuhacks.io/)** | Feb 6–7, 2027 | Montreal, QC | — | In-person, MLH |
 | **[Hack@Brown](https://hackatbrown.org)** | Feb 6–7, 2027 ⚠️ | Providence, RI | — | In-person, Beginner friendly, Lottery admission |
@@ -174,7 +174,7 @@ _Last updated: December 27, 2026_
 | **[HPDC 2027](https://hpdc.sci.utah.edu/2027/)** | Systems/Architecture | CCF A · CORE A | Jun 7–9, 2027 | Atlanta, GA, USA | Paper: Jan 18 |
 | **[IWQoS 2027](https://iwqos2027.ieee-iwqos.org/)** | Networking | CCF B · CORE B | Jun 7–9, 2027 | Atlanta, Georgia, United States | Paper: Feb 1 |
 | **[SAIS 2027](https://www.usenix.org/conference/sais27)** | Security | — | Jun 7–8, 2027 | Santa Clara, CA, USA | Paper: Feb 4 |
-| **[SIGMETRICS 2027](https://www.sigmetrics.org/sigmetrics2027/)** | Systems/Architecture | CCF B · CORE A* | Jun 7–10, 2027 | Atlanta, Georgia, USA | Paper: Jan 11 |
+| **[SIGMETRICS 2027](https://www.sigmetrics.org/sigmetrics2027/)** | Systems/Architecture | CCF B · CORE A* | Jun 7–10, 2027 | Atlanta, Georgia, USA | Paper: Jan 11 ⏰ 14d |
 | **[PODS 2027](https://2027.sigmod.org/)** | Databases/Data Mining | CCF B · CORE A* | Jun 13–18, 2027 | Huntington Beach, California, USA | — |
 | **[SIGMOD 2027](https://2027.sigmod.org/)** | Databases/Data Mining | CCF A · CORE A* | Jun 13–18, 2027 | Huntington Beach, CA, USA | — |
 | **[CODASPY 2027](https://www.codaspy.org/2027/)** | Security | CCF C | Jun 14–17, 2027 | Fort Collins, Colorado, USA | — |
@@ -201,9 +201,11 @@ _Last updated: December 27, 2026_
 | **[RecSys 2027](https://recsys.acm.org/recsys27/)** | Databases/Data Mining | CCF B · CORE A | Aug 23–27, 2027 | Honolulu, Oâahu, Hawaii, USA | Paper: Apr 8 |
 | **[CHES 2027](https://ches.iacr.org/2027/)** | Security | CCF B · CORE A | Sep 6–9, 2027 | CancÃºn, Mexico | Paper: Jan 15 |
 | **[ICSME 2027](https://conf.researchr.org/home/icsme-2027)** | Software Eng. | CCF B · CORE A | Sep 7–11, 2027 | Toronto, Canada | Paper: Feb 26 |
+| **[CODES+ISSS 2027](https://esweek.org/codes_isss_cfp/)** 🆕 | Systems/Architecture | CCF B | Oct 10–15, 2027 | Long Beach, California, USA | Paper: Mar 29 |
+| **[EMSOFT 2027](https://esweek.org/emsoft/)** 🆕 | Interdisciplinary | CCF B | Oct 10–15, 2027 | Long Beach, California, USA | Paper: Mar 29 |
 | **[CCS 2027](https://www.sigsac.org/ccs/CCS2027/)** | Security | CCF A · CORE A* | Oct 11–15, 2027 | Atlanta, USA | Paper: Jan 15 |
 | **[CSCW 2027](https://cscw.acm.org/2027/)** | HCI | CCF A · CORE A | Oct 16–20, 2027 | Philadelphia, USA | — |
-| **[ASE 2027](https://conf.researchr.org/home/ase-2027)** 🆕 | Software Eng. | CCF A · CORE A* | Oct 24–28, 2027 | El Paso, Texas, USA | Paper: Mar 10 |
+| **[ASE 2027](https://conf.researchr.org/home/ase-2027)** | Software Eng. | CCF A · CORE A* | Oct 24–28, 2027 | El Paso, Texas, USA | Paper: Mar 10 |
 | **[IMC 2027](https://conferences.sigcomm.org/imc/2027/)** | Networking | CCF B · CORE A | Oct 25–29, 2027 | Atlanta, GA, USA | Paper: Apr 7 |
 | **[EMNLP 2027](https://2027.emnlp.org/)** 🆕 | AI/ML | CCF B · CORE A* | Nov 2–7, 2027 | BarcelÃ³ Maya Riviera, Mexico | Paper: Apr 5 |
 | **[IEEE VIS 2027](https://ieeevis.org/year/2027/welcome/)** | Graphics/Multimedia | CCF A · CORE A | Nov 7–12, 2027 | Chicago, Illinois, USA | Paper: Mar 31 |
