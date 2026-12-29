@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28",
- "count": 546,
+ "updated": "2026-12-29",
+ "count": 547,
  "conferences": [
   {
    "name": "evensonarisnord",
@@ -456,33 +456,6 @@
    "first_seen": "2026-11-18",
    "id": "hack-canada-2027",
    "region": "North America",
-   "state": ""
-  },
-  {
-   "name": "LyfeHacks 2027",
-   "url": "https://lyfehacks.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2027-01-08",
-   "end": "2027-01-10",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Beginner Friendly",
-    "Design"
-   ],
-   "rank": "",
-   "notes": "Hosted by Nerds Room Singapore",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-16",
-   "id": "lyfehacks-2027",
-   "region": "Online",
    "state": ""
   },
   {
@@ -1259,33 +1232,6 @@
    "state": "New York"
   },
   {
-   "name": "Hack the Concrete Jungle: Detroit — Mobility + Manufacturing",
-   "url": "https://htcj-detroit.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2027-01-18",
-   "end": "2027-01-24",
-   "location": "Hybrid: Detroit + Online (pending)",
-   "country": "Online",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "In-person",
-    "IoT",
-    "Machine Learning/AI"
-   ],
-   "rank": "",
-   "notes": "Hosted by hack the concrete jungle",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-28",
-   "id": "hack-the-concrete-jungle-detroit-mobility-manufacturing-2027",
-   "region": "Online",
-   "state": ""
-  },
-  {
    "name": "HiPEAC 2027",
    "url": "https://www.hipeac.net/2027/glasgow/#/call-for-papers/",
    "category": "academic",
@@ -1520,6 +1466,33 @@
    "first_seen": "2026-12-21",
    "id": "lnmhacks-9-0-2027",
    "region": "Asia",
+   "state": ""
+  },
+  {
+   "name": "LyfeHacks 2027",
+   "url": "https://lyfehacks.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-22",
+   "end": "2027-01-24",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Beginner Friendly",
+    "Design"
+   ],
+   "rank": "",
+   "notes": "Hosted by Nerds Room Singapore",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-16",
+   "id": "lyfehacks-2027",
+   "region": "Online",
    "state": ""
   },
   {
@@ -2567,8 +2540,7 @@
    "topics": [
     "Online",
     "AR/VR",
-    "Machine Learning/AI",
-    "$4,590 in prizes"
+    "Machine Learning/AI"
    ],
    "rank": "",
    "notes": "Hosted by BurHacks",
@@ -3455,6 +3427,33 @@
    "first_seen": "2026-11-07",
    "id": "devhacks-2027",
    "region": "Other",
+   "state": ""
+  },
+  {
+   "name": "Hack the Concrete Jungle: Detroit — Mobility + Manufacturing",
+   "url": "https://htcj-detroit.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-02-19",
+   "end": "2027-02-21",
+   "location": "Hybrid: Detroit + Online (pending)",
+   "country": "Online",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "IoT",
+    "Machine Learning/AI"
+   ],
+   "rank": "",
+   "notes": "Hosted by hack the concrete jungle",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-28",
+   "id": "hack-the-concrete-jungle-detroit-mobility-manufacturing-2027",
+   "region": "Online",
    "state": ""
   },
   {
@@ -11243,6 +11242,31 @@
    "dates_auto": false,
    "first_seen": "2026-11-07",
    "id": "cade-2027",
+   "region": "Europe",
+   "state": ""
+  },
+  {
+   "name": "Euro-Par 2027",
+   "url": "https://2027.euro-par.org/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-08-23",
+   "end": "2027-08-27",
+   "location": "Groningen, Netherlands",
+   "country": "Netherlands",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Systems/Architecture"
+   ],
+   "rank": "CCF B · CORE B",
+   "notes": "European Conference on Parallel and Distributed Computing",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-29",
+   "id": "euro-par-2027",
    "region": "Europe",
    "state": ""
   },
