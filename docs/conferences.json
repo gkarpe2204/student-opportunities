@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29",
- "count": 547,
+ "updated": "2026-12-30",
+ "count": 551,
  "conferences": [
   {
    "name": "evensonarisnord",
@@ -128,7 +128,8 @@
    "topics": [
     "Online",
     "Beginner Friendly",
-    "Health"
+    "Health",
+    "$500 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by Steel City Codes",
@@ -605,7 +606,8 @@
    "topics": [
     "Online",
     "Beginner Friendly",
-    "Machine Learning/AI"
+    "Machine Learning/AI",
+    "$73,026 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by Students in AI",
@@ -640,6 +642,34 @@
    "id": "group-2027",
    "region": "North America",
    "state": "Georgia"
+  },
+  {
+   "name": "QuantHacks",
+   "url": "https://quanthacks.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-10",
+   "end": "2027-02-10",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Beginner Friendly",
+    "Fintech",
+    "$5,040 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by QuantHacks",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-30",
+   "id": "quanthacks-2027",
+   "region": "Online",
+   "state": ""
   },
   {
    "name": "M365 Con",
@@ -922,7 +952,7 @@
     "Online",
     "Beginner Friendly",
     "Machine Learning/AI",
-    "$67,391 in prizes"
+    "$68,651 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by Neighborhood Hacks",
@@ -9038,6 +9068,31 @@
    "state": "Georgia"
   },
   {
+   "name": "JCC 2027",
+   "url": "https://ieee-cisose-congress.org/2027/jcc/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-06-08",
+   "end": "2027-06-11",
+   "location": "Oxford Brookes University, Oxford, UK",
+   "country": "United Kingdom",
+   "online": false,
+   "deadline": "2027-02-01",
+   "deadline_label": "Paper",
+   "deadline_url": "",
+   "topics": [
+    "Systems/Architecture"
+   ],
+   "rank": "CCF C",
+   "notes": "International Conference on JointCloud Computing",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-30",
+   "id": "jcc-2027",
+   "region": "Europe",
+   "state": ""
+  },
+  {
    "name": "enterJS",
    "url": "https://enterjs.de",
    "category": "industry",
@@ -11827,6 +11882,31 @@
    "state": ""
   },
   {
+   "name": "ICPP 2027",
+   "url": "https://icpp2027.github.io/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-09-13",
+   "end": "2027-09-17",
+   "location": "Sapporo, Japan",
+   "country": "Japan",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Systems/Architecture"
+   ],
+   "rank": "CCF B · CORE B",
+   "notes": "International Conference on Parallel Processing",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-30",
+   "id": "icpp-2027",
+   "region": "Asia",
+   "state": ""
+  },
+  {
    "name": "IJCB 2027",
    "url": "https://ijcb2027.ieee-biometrics.org/",
    "category": "academic",
@@ -12227,6 +12307,31 @@
    "id": "emsoft-2027",
    "region": "North America",
    "state": "California"
+  },
+  {
+   "name": "ITC 2027",
+   "url": "https://www.itctestweek.org/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-10-10",
+   "end": "2027-10-15",
+   "location": "Grand Hyatt San Antonio Riverwalk, TX, USA",
+   "country": "United States",
+   "online": false,
+   "deadline": "2027-04-09",
+   "deadline_label": "Paper",
+   "deadline_url": "",
+   "topics": [
+    "Systems/Architecture"
+   ],
+   "rank": "CCF B · CORE A",
+   "notes": "International Test Conference",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-30",
+   "id": "itc-2027",
+   "region": "North America",
+   "state": "Texas"
   },
   {
    "name": "PG 2027",
