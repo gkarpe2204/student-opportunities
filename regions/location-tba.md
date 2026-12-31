@@ -1,8 +1,8 @@
 # 🌍 Student opportunities — Location TBA
 
-57 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (187) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (153) · [Asia](asia.md) (76) · [Middle East & Africa](middle-east-africa.md) (5) · [Oceania](oceania.md) (11) · [Online](online.md) (48) · [Location TBA](location-tba.md) (57) · [Other](other.md) (5)
+61 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (186) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (155) · [Asia](asia.md) (76) · [Middle East & Africa](middle-east-africa.md) (7) · [Oceania](oceania.md) (11) · [Online](online.md) (50) · [Location TBA](location-tba.md) (61) · [Other](other.md) (5)
 
-_Last updated: December 30, 2026_
+_Last updated: December 31, 2026_
 
 ## 🎓 Student & Diversity Conferences
 
@@ -68,22 +68,26 @@ _Last updated: December 30, 2026_
 | **[Hack McWiCS 2027](https://hack-mcwics-2027.devpost.com/)** 🆕 | Feb 6–7, 2027 | L.M. Trottier Building | — | In-person, Beginner Friendly, Design, $CAD 800 in prizes |
 | **[SpartaHack 12](https://spartahack-12.devpost.com/)** | Feb 6–7, 2027 | MSU - STEM Building | — | In-person, Beginner Friendly, Machine Learning/AI |
 | **[Stevens QuackHacks 2027](https://stevens-quackhacks-27.devpost.com/)** | Feb 6–7, 2027 |  SIT - Babbio Building | — | In-person, Beginner Friendly, Social Good |
+| **[TreeHacks 2027](https://treehacks-2027.devpost.com/)** 🆕 💰 | Feb 12–13, 2027 | duvhc | — | In-person, Databases, Design<br>💰 Travel reimbursed for accepted hackers |
 | **[BisonHacks 2027](https://bisonhacks-2027.devpost.com/)** | Feb 20–21, 2027 | Howard University School of Business | — | In-person, Beginner Friendly, Social Good |
 | **[Business Battlefield 2027](https://business-battkefuekd.devpost.com/)** | Feb 20, 2027 |  Virginia De Land Theatre | — | In-person, Low/No Code, Voice skills |
 | **[Civic Hacks 2027](https://civic-hacks-2027-32027.devpost.com/)** | Feb 20–21, 2027 | Boston University- CDS | — | In-person, Databases, Machine Learning/AI, $300 in prizes |
 | **[Ticket to Hack 2027 @ UVA](https://ticket-to-hack.devpost.com/)** | Feb 20–21, 2027 | Rice Hall | — | In-person, Beginner Friendly, Music/Art |
 | **[ATM: Agents, Trust & Money \| Agentic Payments Hackathon Toronto 2.0](https://atmhackathon.devpost.com/)** | Feb 21–28, 2027 | Highline Beta Hub | — | In-person, Blockchain, Fintech, $CAD 2,223 in prizes |
+| **[ Mission AIRA A27](https://mission-aira-a27.devpost.com/)** 🆕 | Feb 25–27, 2027 | ADITYA DEGREE COLLEGE KAKINADA  | — | In-person, IoT, Gaming, ₹ 300,000 in prizes |
 | **[HackTCNJ 2027](https://hacktcnj-2027.devpost.com/)** | Feb 27–28, 2027 | The College of New Jersey  | — | In-person, Beginner Friendly, Cybersecurity |
 | **[Tech to Treasure Hackathon](https://techtotreasure.devpost.com/)** | Mar 3–10, 2027 | Tully Community Branch Library | — | In-person, Beginner Friendly, Education, $450 in prizes |
 | **[RUMAD Appathon - SideQuest 2027](https://rumad-appathon-sidequest-2027.devpost.com/)** 🆕 | Mar 5–6, 2027 | Rutgers University- Busch Student Center | — | In-person, Beginner Friendly, Design |
 | **[Hack the Galaxy 2027](https://hack-the-galaxy-2027.devpost.com/)** | Mar 6–7, 2027 | Applied Sciences Building - SFU Burnaby | — | In-person, Beginner Friendly, Databases |
 | **[EagleHacks 2027](https://eaglehacks2027.devpost.com/)** | Mar 12–14, 2027 | Florida Gulf Coast University | — | In-person, Beginner Friendly, Machine Learning/AI, $250 in prizes |
 | **[Daniel H. Plotnick Memorial Computing Competition](https://dhpmcc.devpost.com/)** | Mar 13, 2027 | Bergen County Academies | — | In-person, Beginner Friendly, Education |
+| **[QDSHacks 2027](https://qdshacks-2027.devpost.com/)** 🆕 | Mar 13–14, 2027 | BCIT SE2 | — | In-person, Beginner Friendly, DevOps |
 | **[Against the Clock](https://againsttheclock.devpost.com/)** | Mar 15–16, 2027 | Nokia Office | — | In-person, Beginner Friendly, Education |
 | **[AdaHacks 2027](https://adahacks-2027.devpost.com/)** | Mar 19–21, 2027 | TBD | — | In-person, Beginner Friendly, Design |
 | **[checkpoint journeys — hanoi](https://checkpoint-journeys-hanoi.devpost.com/)** | Mar 19–20, 2027 | True North International School | — | In-person, Beginner Friendly, Open Ended, $9,934 in prizes |
-| **[AiXelerate Build Sprint 2027](https://aixelerate-build-sprint-2027.devpost.com/)** 🆕 | Mar 20, 2027 | University of Portland | — | In-person, Beginner Friendly, Low/No Code, $25 in prizes |
+| **[AiXelerate Build Sprint 2027](https://aixelerate-build-sprint-2027.devpost.com/)** | Mar 20, 2027 | University of Portland | — | In-person, Beginner Friendly, Low/No Code, $25 in prizes |
 | **[HackUNCP 2027](https://hackuncp-2027.devpost.com/)** | Mar 20–21, 2027 | UNC Pembroke | — | In-person, Beginner Friendly, Open Ended |
+| **[HTCJ Fashion Tech Hackathon](https://htcj-fashion-tech-hackathon.devpost.com/)** 🆕 | Mar 20, 2027 | Los Angeles — venue TBA | — | In-person, Design, E-commerce/Retail |
 | **[WiCS Geaux Hack 2027](https://wics-geaux-hack-2027.devpost.com/)** | Mar 21, 2027 | LSU - Patrick F. Taylor Hall | — | In-person, Machine Learning/AI, Mobile |
 | **[GoatHacks 2027](https://goathacks-2027.devpost.com/)** | Mar 26–28, 2027 | WPI - Campus Center | — | In-person, Beginner Friendly, IoT |
 | **[BISV Hacks 2027](https://bisv-hacks-2027.devpost.com/)** | Mar 27, 2027 | BASIS Independent Silicon Valley | — | In-person, Beginner Friendly, Open Ended, $250 in prizes |

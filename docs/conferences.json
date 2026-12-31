@@ -1,35 +1,7 @@
 {
- "updated": "2026-12-30",
- "count": 551,
+ "updated": "2026-12-31",
+ "count": 560,
  "conferences": [
-  {
-   "name": "evensonarisnord",
-   "url": "https://evensonarisnord.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Communication",
-    "Databases",
-    "$150 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by HoustonHacks2026",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "evensonarisnord-2026",
-   "region": "Online",
-   "state": ""
-  },
   {
    "name": "Interloop AI Hackathon",
    "url": "https://interloop-ai-hackathon.devpost.com/",
@@ -113,6 +85,61 @@
    "state": ""
   },
   {
+   "name": "Marina Winter STEM Challenge 2027",
+   "url": "https://marina-stem-winter-2027.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-01",
+   "end": "2027-03-20",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Beginner Friendly",
+    "Design",
+    "$25 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by Hack Club Marina Chapter",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-31",
+   "id": "marina-winter-stem-challenge-2027",
+   "region": "Online",
+   "state": ""
+  },
+  {
+   "name": "New years goal hackothon",
+   "url": "https://thanksgiving-code.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-01",
+   "end": "2027-01-07",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Education",
+    "Productivity"
+   ],
+   "rank": "",
+   "notes": "Hosted by shrimat koti",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-31",
+   "id": "new-years-goal-hackothon-2027",
+   "region": "Online",
+   "state": ""
+  },
+  {
    "name": "Steel City Codes Healthcare Hackathon",
    "url": "https://scc-healthcare-hackathon.devpost.com/",
    "category": "hackathon",
@@ -129,7 +156,7 @@
     "Online",
     "Beginner Friendly",
     "Health",
-    "$500 in prizes"
+    "$680 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by Steel City Codes",
@@ -224,33 +251,6 @@
    "state": ""
   },
   {
-   "name": "Hack the Concrete Jungle: Las Vegas — CES 2027 Black Tech, AI & Business",
-   "url": "https://htcj-las-vegas.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2027-01-03",
-   "end": "2027-01-10",
-   "location": "Hybrid: Las Vegas + Online (TBC)",
-   "country": "Online",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "In-person",
-    "Fintech",
-    "Machine Learning/AI"
-   ],
-   "rank": "",
-   "notes": "Hosted by hack the concrete jungle",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-28",
-   "id": "hack-the-concrete-jungle-las-vegas-ces-black-tech-ai-business-2027",
-   "region": "Online",
-   "state": ""
-  },
-  {
    "name": "HICSS 2027",
    "url": "https://hicss.hawaii.edu/",
    "category": "academic",
@@ -325,6 +325,33 @@
    "first_seen": "2026-12-28",
    "id": "code-a-thon-2-0-2027",
    "region": "Location TBA",
+   "state": ""
+  },
+  {
+   "name": "Hack the Concrete Jungle: Las Vegas — CES 2027 Black Tech, AI & Business",
+   "url": "https://htcj-las-vegas.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-06",
+   "end": "2027-01-10",
+   "location": "Hybrid: Las Vegas + Online (TBC)",
+   "country": "Online",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Fintech",
+    "Machine Learning/AI"
+   ],
+   "rank": "",
+   "notes": "Hosted by hack the concrete jungle",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-28",
+   "id": "hack-the-concrete-jungle-las-vegas-ces-black-tech-ai-business-2027",
+   "region": "Online",
    "state": ""
   },
   {
@@ -3197,6 +3224,33 @@
    "state": "California"
   },
   {
+   "name": "TreeHacks 2027",
+   "url": "https://treehacks-2027.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-02-12",
+   "end": "2027-02-13",
+   "location": "duvhc",
+   "country": "Location TBA",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Databases",
+    "Design"
+   ],
+   "rank": "",
+   "notes": "Hosted by TreeHacks",
+   "funding": "Travel reimbursed for accepted hackers",
+   "dates_auto": false,
+   "first_seen": "2026-12-31",
+   "id": "treehacks-2027",
+   "region": "Location TBA",
+   "state": ""
+  },
+  {
    "name": "ImpactHack Bristol",
    "url": "https://impact-hack.com",
    "category": "hackathon",
@@ -3857,6 +3911,34 @@
    "first_seen": "2026-11-07",
    "id": "confoo-montreal-2027",
    "region": "North America",
+   "state": ""
+  },
+  {
+   "name": " Mission AIRA A27",
+   "url": "https://mission-aira-a27.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-02-25",
+   "end": "2027-02-27",
+   "location": "ADITYA DEGREE COLLEGE KAKINADA ",
+   "country": "Location TBA",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "IoT",
+    "Gaming",
+    "₹ 300,000 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by Aditya University",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-31",
+   "id": "mission-aira-a27-2027",
+   "region": "Location TBA",
    "state": ""
   },
   {
@@ -4834,6 +4916,33 @@
    "state": ""
   },
   {
+   "name": "QDSHacks 2027",
+   "url": "https://qdshacks-2027.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-03-13",
+   "end": "2027-03-14",
+   "location": "BCIT SE2",
+   "country": "Location TBA",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Beginner Friendly",
+    "DevOps"
+   ],
+   "rank": "",
+   "notes": "Hosted by BCITSA Chair SoCAS",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-31",
+   "id": "qdshacks-2027",
+   "region": "Location TBA",
+   "state": ""
+  },
+  {
    "name": "VaultHacks",
    "url": "https://vaulthacks.devpost.com/",
    "category": "hackathon",
@@ -5247,6 +5356,33 @@
    "id": "hpca-2027",
    "region": "North America",
    "state": "Utah"
+  },
+  {
+   "name": "HTCJ Fashion Tech Hackathon",
+   "url": "https://htcj-fashion-tech-hackathon.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "location": "Los Angeles — venue TBA",
+   "country": "Location TBA",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Design",
+    "E-commerce/Retail"
+   ],
+   "rank": "",
+   "notes": "Hosted by hack the concrete jungle",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-31",
+   "id": "htcj-fashion-tech-hackathon-2027",
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "IEEE/ACM CGO 2027",
@@ -9699,6 +9835,31 @@
    "state": ""
   },
   {
+   "name": "PODC 2027",
+   "url": "https://www.podc.org/podc2027/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-06-21",
+   "end": "2027-06-25",
+   "location": "Reykjavik University, Reykjavik, Iceland",
+   "country": "Iceland",
+   "online": false,
+   "deadline": "2027-02-08",
+   "deadline_label": "Paper",
+   "deadline_url": "",
+   "topics": [
+    "Systems/Architecture"
+   ],
+   "rank": "CCF B · CORE A*",
+   "notes": "ACM Symposium on Principles of Distributed Computing",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-31",
+   "id": "podc-2027",
+   "region": "Europe",
+   "state": ""
+  },
+  {
    "name": "SGP 2027",
    "url": "https://sgp2027.github.io/",
    "category": "academic",
@@ -10199,6 +10360,33 @@
    "state": "South Carolina"
   },
   {
+   "name": "Ryze Hacks 2027",
+   "url": "https://ryzehacks-27.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-06-30",
+   "end": "2027-07-21",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Beginner Friendly",
+    "Education"
+   ],
+   "rank": "",
+   "notes": "Hosted by ryze",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-31",
+   "id": "ryze-hacks-2027",
+   "region": "Online",
+   "state": ""
+  },
+  {
    "name": "CGI 2027",
    "url": "https://cgs-network.org/cgi27/",
    "category": "academic",
@@ -10221,6 +10409,31 @@
    "first_seen": "2026-11-07",
    "id": "cgi-2027",
    "region": "Oceania",
+   "state": ""
+  },
+  {
+   "name": "Cloud 2027",
+   "url": "https://services.conferences.computer.org/2027/cloud-2027/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-07-05",
+   "end": "2027-07-09",
+   "location": "Abu Dhabi, UAE",
+   "country": "United Arab Emirates",
+   "online": false,
+   "deadline": "2027-03-03",
+   "deadline_label": "Paper",
+   "deadline_url": "",
+   "topics": [
+    "Interdisciplinary"
+   ],
+   "rank": "CCF C · CORE B",
+   "notes": "IEEE International Conference on Cloud Computing",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-31",
+   "id": "cloud-2027",
+   "region": "Middle East & Africa",
    "state": ""
   },
   {
@@ -10346,6 +10559,31 @@
    "first_seen": "2026-11-07",
    "id": "icdcs-2027",
    "region": "Oceania",
+   "state": ""
+  },
+  {
+   "name": "ICWS 2027",
+   "url": "https://services.conferences.computer.org/2027/icws-2027/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-07-05",
+   "end": "2027-07-09",
+   "location": "Abu Dhabi, UAE",
+   "country": "United Arab Emirates",
+   "online": false,
+   "deadline": "2027-03-03",
+   "deadline_label": "Paper",
+   "deadline_url": "",
+   "topics": [
+    "Software Eng."
+   ],
+   "rank": "CCF B · CORE A",
+   "notes": "IEEE International Conference on Web Services (Research Track)",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-31",
+   "id": "icws-2027",
+   "region": "Middle East & Africa",
    "state": ""
   },
   {
@@ -10772,6 +11010,31 @@
    "dates_auto": false,
    "first_seen": "2026-11-07",
    "id": "sacmat-2027",
+   "region": "Europe",
+   "state": ""
+  },
+  {
+   "name": "QRS 2027",
+   "url": "https://qrs27.techconf.org/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-07-20",
+   "end": "2027-07-22",
+   "location": "Paris, France",
+   "country": "France",
+   "online": false,
+   "deadline": "2027-04-20",
+   "deadline_label": "Paper",
+   "deadline_url": "",
+   "topics": [
+    "Software Eng."
+   ],
+   "rank": "CCF C · CORE C",
+   "notes": "IEEE International Conference on Software Quality, Reliability and Security",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2026-12-31",
+   "id": "qrs-2027",
    "region": "Europe",
    "state": ""
   },
@@ -11663,7 +11926,7 @@
    "location": "CancÃºn, Mexico",
    "country": "Mexico",
    "online": false,
-   "deadline": "2027-01-15",
+   "deadline": "2027-02-15",
    "deadline_label": "Paper",
    "deadline_url": "",
    "topics": [
@@ -13307,7 +13570,7 @@
     "Online",
     "Beginner Friendly",
     "Education",
-    "$1 in prizes"
+    "$18,950 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by Hack United",
@@ -14146,33 +14409,6 @@
    "id": "richard-tapia-celebration-of-diversity-in-computing-tba",
    "region": "Location TBA",
    "state": ""
-  },
-  {
-   "name": "TreeHacks",
-   "url": "https://www.treehacks.com",
-   "category": "hackathon",
-   "source": "watchlist",
-   "start": null,
-   "end": null,
-   "location": "Stanford, CA",
-   "country": "United States",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "In-person",
-    "Stanford",
-    "Large prizes"
-   ],
-   "rank": "",
-   "notes": "Usually mid-February (2026: Feb 13–15); travel reimbursed",
-   "funding": "Travel reimbursed for accepted hackers",
-   "dates_auto": false,
-   "first_seen": "2026-11-07",
-   "id": "treehacks-tba",
-   "region": "North America",
-   "state": "California"
   },
   {
    "name": "WiDS Worldwide Conference (Women in Data Science)",
