@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31",
- "count": 560,
+ "updated": "2027-01-01",
+ "count": 559,
  "conferences": [
   {
    "name": "Interloop AI Hackathon",
@@ -28,143 +28,6 @@
    "first_seen": "2026-12-04",
    "id": "interloop-ai-hackathon-2027",
    "region": "Other",
-   "state": ""
-  },
-  {
-   "name": "JanHacks™ 2027",
-   "url": "https://janhacks-2027.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2027-01-01",
-   "end": "2027-03-01",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Beginner Friendly",
-    "Design"
-   ],
-   "rank": "",
-   "notes": "Hosted by JanHacks",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-22",
-   "id": "janhacks-2027",
-   "region": "Online",
-   "state": ""
-  },
-  {
-   "name": "MACHINE AGE",
-   "url": "https://machineage.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2027-01-01",
-   "end": "2027-03-31",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Machine Learning/AI",
-    "$10,000 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by Paramam",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-23",
-   "id": "machine-age-2027",
-   "region": "Online",
-   "state": ""
-  },
-  {
-   "name": "Marina Winter STEM Challenge 2027",
-   "url": "https://marina-stem-winter-2027.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2027-01-01",
-   "end": "2027-03-20",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Beginner Friendly",
-    "Design",
-    "$25 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by Hack Club Marina Chapter",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-31",
-   "id": "marina-winter-stem-challenge-2027",
-   "region": "Online",
-   "state": ""
-  },
-  {
-   "name": "New years goal hackothon",
-   "url": "https://thanksgiving-code.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2027-01-01",
-   "end": "2027-01-07",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Education",
-    "Productivity"
-   ],
-   "rank": "",
-   "notes": "Hosted by shrimat koti",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-31",
-   "id": "new-years-goal-hackothon-2027",
-   "region": "Online",
-   "state": ""
-  },
-  {
-   "name": "Steel City Codes Healthcare Hackathon",
-   "url": "https://scc-healthcare-hackathon.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2027-01-01",
-   "end": "2027-01-15",
-   "location": "",
-   "country": "Online",
-   "online": true,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "Online",
-    "Beginner Friendly",
-    "Health",
-    "$680 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by Steel City Codes",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-11-24",
-   "id": "steel-city-codes-healthcare-hackathon-2027",
-   "region": "Online",
    "state": ""
   },
   {
@@ -539,6 +402,34 @@
    "state": ""
   },
   {
+   "name": "CureHacks 2027",
+   "url": "https://curehacks-2027.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "location": "The Fallser Club",
+   "country": "Location TBA",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Beginner Friendly",
+    "Health",
+    "$1,750 in prizes"
+   ],
+   "rank": "",
+   "notes": "Hosted by CureOn",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2027-01-01",
+   "id": "curehacks-2027",
+   "region": "Location TBA",
+   "state": ""
+  },
+  {
    "name": "DeFy'27",
    "url": "https://defy.daocommunity.in",
    "category": "hackathon",
@@ -687,7 +578,7 @@
     "Online",
     "Beginner Friendly",
     "Fintech",
-    "$5,040 in prizes"
+    "$23,000 in prizes"
    ],
    "rank": "",
    "notes": "Hosted by QuantHacks",
@@ -708,8 +599,8 @@
    "location": "Online",
    "country": "Online",
    "online": true,
-   "deadline": "2026-12-31",
-   "deadline_label": "CFP",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "https://m365con.net/talks/submit-suggestion",
    "topics": [
     "general"
@@ -987,6 +878,33 @@
    "dates_auto": false,
    "first_seen": "2026-12-23",
    "id": "neighborhood-hacks-accessibility-challenge-2027",
+   "region": "Online",
+   "state": ""
+  },
+  {
+   "name": "Swift Hacks",
+   "url": "https://swifthacks.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-15",
+   "end": "2027-02-07",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Beginner Friendly",
+    "Web"
+   ],
+   "rank": "",
+   "notes": "Hosted by Swift Hacks",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2027-01-01",
+   "id": "swift-hacks-2027",
    "region": "Online",
    "state": ""
   },
@@ -6368,8 +6286,8 @@
    "location": "Prague, Czech Republic",
    "country": "Czech Republic",
    "online": false,
-   "deadline": "2026-12-31",
-   "deadline_label": "CFP",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "https://cfp.bsidesprg.cz/2027/cfp",
    "topics": [
     "security"
@@ -7145,8 +7063,8 @@
    "location": "London, U.K.",
    "country": "United Kingdom",
    "online": false,
-   "deadline": "2026-12-31",
-   "deadline_label": "CFP",
+   "deadline": null,
+   "deadline_label": "",
    "deadline_url": "https://sessionize.com/cityai2027/",
    "topics": [
     "data",
@@ -10335,6 +10253,31 @@
    "state": ""
   },
   {
+   "name": "WiSec 2027",
+   "url": "https://ntu-dtc.github.io/wisec2027/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-06-29",
+   "end": "2027-07-02",
+   "location": "Singapore",
+   "country": "Singapore",
+   "online": false,
+   "deadline": "2027-02-15",
+   "deadline_label": "Paper",
+   "deadline_url": "",
+   "topics": [
+    "Security"
+   ],
+   "rank": "CCF C · CORE B",
+   "notes": "ACM Conference on Security and Privacy in Wireless and Mobile Networks",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2027-01-01",
+   "id": "wisec-2027",
+   "region": "Asia",
+   "state": ""
+  },
+  {
    "name": "ICAPS 2027",
    "url": "https://icaps27.icaps-conference.org/",
    "category": "academic",
@@ -12998,6 +12941,31 @@
    "id": "ase-2027",
    "region": "North America",
    "state": "Texas"
+  },
+  {
+   "name": "ASSETS 2027",
+   "url": "https://assets27.sigaccess.org/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-10-24",
+   "end": "2027-10-27",
+   "location": "Tokyo, Japan",
+   "country": "Japan",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "HCI"
+   ],
+   "rank": "CCF C · CORE A",
+   "notes": "ACM SIGACCESS Conference on Computers and Accessibility",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2027-01-01",
+   "id": "assets-2027",
+   "region": "Asia",
+   "state": ""
   },
   {
    "name": "ISWC 2027",

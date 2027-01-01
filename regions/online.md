@@ -1,25 +1,21 @@
 # 🌍 Student opportunities — Online
 
-50 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (186) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (155) · [Asia](asia.md) (76) · [Middle East & Africa](middle-east-africa.md) (7) · [Oceania](oceania.md) (11) · [Online](online.md) (50) · [Location TBA](location-tba.md) (61) · [Other](other.md) (5)
+46 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (186) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (155) · [Asia](asia.md) (78) · [Middle East & Africa](middle-east-africa.md) (7) · [Oceania](oceania.md) (11) · [Online](online.md) (46) · [Location TBA](location-tba.md) (62) · [Other](other.md) (5)
 
-_Last updated: December 31, 2026_
+_Last updated: January 1, 2027_
 
 ## 🏁 Hackathons
 
 | Hackathon | Dates | Location | Deadline | Format & focus |
 |---|---|---|---|---|
-| **[JanHacks™ 2027](https://janhacks-2027.devpost.com/)** | Jan 1 – Mar 1, 2027 | 🌐 Online | — | Online, Beginner Friendly, Design |
-| **[MACHINE AGE](https://machineage.devpost.com/)** | Jan 1 – Mar 31, 2027 | 🌐 Online | — | Online, Machine Learning/AI, $10,000 in prizes |
-| **[Marina Winter STEM Challenge 2027](https://marina-stem-winter-2027.devpost.com/)** 🆕 | Jan 1 – Mar 20, 2027 | 🌐 Online | — | Online, Beginner Friendly, Design, $25 in prizes |
-| **[New years goal hackothon](https://thanksgiving-code.devpost.com/)** 🆕 | Jan 1–7, 2027 | 🌐 Online | — | Online, Education, Productivity |
-| **[Steel City Codes Healthcare Hackathon](https://scc-healthcare-hackathon.devpost.com/)** | Jan 1–15, 2027 | 🌐 Online | — | Online, Beginner Friendly, Health, $680 in prizes |
 | **[FrostByte](https://frost-byte.devpost.com/)** | Jan 2–17, 2027 | 🌐 Online | — | Online, Health, Machine Learning/AI, $98,382 in prizes |
 | **[Hack the Concrete Jungle: Las Vegas — CES 2027 Black Tech, AI & Business](https://htcj-las-vegas.devpost.com/)** 🆕 | Jan 6–10, 2027 | Hybrid: Las Vegas + Online (TBC) | — | In-person, Fintech, Machine Learning/AI |
 | **[checkpoint 1 — games for good](https://checkpoint-1.devpost.com/)** | Jan 8–10, 2027 | 🌐 Online | — | Online, Gaming, Machine Learning/AI, $18,221 in prizes |
 | **[Students in AI Build Challenge](https://students-in-ai-build-challenge.devpost.com/)** | Jan 9 – Feb 1, 2027 | 🌐 Online | — | Online, Beginner Friendly, Machine Learning/AI, $73,026 in prizes |
-| **[QuantHacks](https://quanthacks.devpost.com/)** 🆕 | Jan 10 – Feb 10, 2027 | 🌐 Online | — | Online, Beginner Friendly, Fintech, $5,040 in prizes |
+| **[QuantHacks](https://quanthacks.devpost.com/)** 🆕 | Jan 10 – Feb 10, 2027 | 🌐 Online | — | Online, Beginner Friendly, Fintech, $23,000 in prizes |
 | **[Innovation AI](https://innovation-ai.devpost.com/)** | Jan 15–22, 2027 | 🌐 Online | — | Online, Beginner Friendly, Web |
 | **[Neighborhood Hacks: Accessibility Challenge 2027](https://neighborhood-hacks-access-27.devpost.com/)** | Jan 15–19, 2027 | 🌐 Online | — | Online, Beginner Friendly, Machine Learning/AI, $68,651 in prizes |
+| **[Swift Hacks](https://swifthacks.devpost.com/)** 🆕 | Jan 15 – Feb 7, 2027 | 🌐 Online | — | Online, Beginner Friendly, Web |
 | **[CSAIC Hack-AI-Thon](https://csaic-hackaithon.devpost.com/)** | Jan 20–24, 2027 | 🌐 Online | — | Online, Education, Machine Learning/AI |
 | **[Women in Data](https://women-in-data-2026.devpost.com/)** | Jan 20–23, 2027 | 🌐 Online | — | Online, Education, Fintech, €500 in prizes |
 | **[LyfeHacks 2027](https://lyfehacks.devpost.com/)** | Jan 22–24, 2027 | 🌐 Online | — | Online, Beginner Friendly, Design |
@@ -61,7 +57,7 @@ _Last updated: December 31, 2026_
 
 | Conference | Topics | Dates | Location | CFP closes |
 |---|---|---|---|---|
-| **[M365 Con](https://m365con.net)** | general | Jan 11–21, 2027 | 🌐 Online | [CFP: Dec 31](https://m365con.net/talks/submit-suggestion) ⏰ 0d |
+| **[M365 Con](https://m365con.net)** | general | Jan 11–21, 2027 | 🌐 Online | — |
 | **[JChampions Conference](https://jchampionsconf.com)** | java | Jan 21–26, 2027 | 🌐 Online | — |
 | **[betterCode() ArchDoc](https://archdoc.bettercode.eu)** | tech-comm | Mar 17, 2027 | 🌐 Online | — |
 | **[betterCode() ABAP](https://abap.bettercode.eu)** | general | Apr 14, 2027 | 🌐 Online | — |

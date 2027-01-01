@@ -1,8 +1,8 @@
 # 🌍 Student opportunities — Location TBA
 
-61 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (186) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (155) · [Asia](asia.md) (76) · [Middle East & Africa](middle-east-africa.md) (7) · [Oceania](oceania.md) (11) · [Online](online.md) (50) · [Location TBA](location-tba.md) (61) · [Other](other.md) (5)
+62 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (186) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (155) · [Asia](asia.md) (78) · [Middle East & Africa](middle-east-africa.md) (7) · [Oceania](oceania.md) (11) · [Online](online.md) (46) · [Location TBA](location-tba.md) (62) · [Other](other.md) (5)
 
-_Last updated: December 31, 2026_
+_Last updated: January 1, 2027_
 
 ## 🎓 Student & Diversity Conferences
 
@@ -56,9 +56,10 @@ _Last updated: December 31, 2026_
 | **[Interlake Programming Club 2026 Winter Hackathon](https://ipc-26-winter-hackathon.devpost.com/)** | Jan 2–4, 2027 | Interlake High School | — | In-person, Beginner Friendly, Cybersecurity |
 | **[QTigerTraceX](https://qtigertracex.devpost.com/)** | Jan 2–4, 2027 | Chennai- tamilnadu | — | In-person, Low/No Code, Machine Learning/AI, ₹ 30,000 in prizes |
 | **[CODE-A-THON 2.0](https://code-a-thon-2-0.devpost.com/)** 🆕 | Jan 6–7, 2027 | Knowledge Institute of Technology (KIOT) | — | In-person, Beginner Friendly, Open Ended |
+| **[CureHacks 2027](https://curehacks-2027.devpost.com/)** 🆕 | Jan 9–10, 2027 | The Fallser Club | — | In-person, Beginner Friendly, Health, $1,750 in prizes |
 | **[DragonHacks 2027: Fire and Ice](https://dragonhacks-2027.devpost.com/)** | Jan 16–17, 2027 | Bossone Research Ctr - Drexel University | — | In-person, Beginner Friendly, IoT |
 | **[HackCWRU2027](https://hackcwru2027.devpost.com/)** | Jan 22–24, 2027 | Sears Think[box] | — | In-person, Enterprise, Machine Learning/AI, $10,000 in prizes |
-| **[CODE RED 5.0 Designathon ](https://code-red-5-0-designathon-32467.devpost.com/)** 🆕 | Jan 23–24, 2027 | Jaipur | — | In-person, Beginner Friendly, Design, ₹ 19,200,000 in prizes |
+| **[CODE RED 5.0 Designathon ](https://code-red-5-0-designathon-32467.devpost.com/)** | Jan 23–24, 2027 | Jaipur | — | In-person, Beginner Friendly, Design, ₹ 19,200,000 in prizes |
 | **[H.A.R.D. Hack 2027](https://h-a-r-d-hack-2027.devpost.com/)** | Jan 23–24, 2027 | University of California - Jacobs Hall | — | In-person, Beginner Friendly, Education, $300 in prizes |
 | **[NSH @RPI 2027](https://nsh-rpi-2027.devpost.com/)** | Jan 30–31, 2027 | RPI DCC  | — | In-person, Beginner Friendly, Productivity, $3,600 in prizes |
 | **[Africa Digital ID Hackathon 2027](https://africadigitalidhackathon2027.devpost.com/)** | Jan 31 – Feb 1, 2027 | Kigali Rwanda | — | In-person, Beginner Friendly, Social Good |
