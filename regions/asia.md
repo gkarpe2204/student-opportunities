@@ -1,8 +1,8 @@
 # 🌍 Student opportunities — Asia
 
-78 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (186) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (155) · [Asia](asia.md) (78) · [Middle East & Africa](middle-east-africa.md) (7) · [Oceania](oceania.md) (11) · [Online](online.md) (46) · [Location TBA](location-tba.md) (62) · [Other](other.md) (5)
+78 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (187) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (156) · [Asia](asia.md) (78) · [Middle East & Africa](middle-east-africa.md) (7) · [Oceania](oceania.md) (11) · [Online](online.md) (47) · [Location TBA](location-tba.md) (62) · [Other](other.md) (4)
 
-_Last updated: January 1, 2027_
+_Last updated: January 2, 2027_
 
 ## 🖥️ CS & Tech Student Conferences
 
@@ -62,20 +62,20 @@ _Last updated: January 1, 2027_
 | **[WiSec 2027](https://ntu-dtc.github.io/wisec2027/)** 🆕 | Security | CCF C · CORE B | Jun 29 – Jul 2, 2027 | Singapore | Paper: Feb 15 |
 | **[AsiaCCS 2027](https://asiaccs2027.cityu.edu.mo/index.html)** | Security | CCF C · CORE A | Jul 12–16, 2027 | Macau, China | — |
 | **[COMPSAC 2027](https://ieeecompsac.computer.org/2027/)** | Software Eng. | CCF C · CORE B | Jul 13–16, 2027 | Tokyo, Japan | Paper: Jan 31 |
-| **[ICME 2027](https://2027.ieeeicme.org/)** | Graphics/Multimedia | CCF B · CORE A | Jul 13–17, 2027 | Xiamen, China | Paper: Jan 10 ⏰ 9d |
+| **[ICME 2027](https://2027.ieeeicme.org/)** | Graphics/Multimedia | CCF B · CORE A | Jul 13–17, 2027 | Xiamen, China | Paper: Jan 10 ⏰ 8d |
 | **[ICIC 2027](http://ic-icc.cn/2027/index.php)** | Interdisciplinary | CCF C | Jul 22–26, 2027 | Jinan, China | Paper: Mar 15 |
 | **[IEEE CoG 2027](https://cog2027.u-aizu.ac.jp/)** | Graphics/Multimedia | CORE C | Aug 2–5, 2027 | Aizuwakamatsu, Japan | Paper: Mar 1 |
 | **[APPT 2027](https://www.appt-conference.com/2027)** 🆕 | Systems/Architecture | CCF C | Aug 5–8, 2027 | Jeju, Republic of Korea | — |
-| **[IJCAI 2027](https://2027.ijcai.org/)** | AI/ML | CCF B · CORE A* | Aug 7–13, 2027 | Kyoto, Japan | Paper: Jan 11 ⏰ 10d |
+| **[IJCAI 2027](https://2027.ijcai.org/)** | AI/ML | CCF B · CORE A* | Aug 7–13, 2027 | Kyoto, Japan | Paper: Jan 11 ⏰ 9d |
 | **[SIGCOMM 2027](https://conferences.sigcomm.org/sigcomm/2027/)** | Networking | CCF A · CORE A* | Aug 8–12, 2027 | Bangkok, Thailand | Paper: Feb 2 |
 | **[CoNLL 2027](https://www.conll.org/2027)** 🆕 | AI/ML | CCF C · CORE B | Aug 18–19, 2027 | Kyoto, Japan | Paper: Mar 18 |
 | **[ICDAR 2027](https://icdar2027.org/)** | AI/ML | CCF C · CORE A | Aug 18–22, 2027 | Kuala Lumpur, Malaysia | Paper: Mar 5 |
-| **[ACL 2027](https://2027.aclweb.org/)** | AI/ML | CCF A · CORE A* | Aug 20–22, 2027 | Kyoto, Japan | Paper: Jan 4 ⏰ 3d |
+| **[ACL 2027](https://2027.aclweb.org/)** | AI/ML | CCF A · CORE A* | Aug 20–22, 2027 | Kyoto, Japan | Paper: Jan 4 ⏰ 2d |
 | **[APWeb-WAIM 2027](https://conferences.sigappfr.org/apweb2027/)** | Databases/Data Mining | CCF C · CORE C | Aug 29–31, 2027 | Guiyang, China / Online | Paper: Mar 9 |
-| **[ISSTA 2027](https://conf.researchr.org/home/issta-2027)** | Software Eng. | CCF A · CORE A | Sep 7–10, 2027 | Singapore | Paper: Jan 11 ⏰ 10d |
+| **[ISSTA 2027](https://conf.researchr.org/home/issta-2027)** | Software Eng. | CCF A · CORE A | Sep 7–10, 2027 | Singapore | Paper: Jan 11 ⏰ 9d |
 | **[CSFW 2027](https://www.ieee-security.org/TC/CSF2027/)** | Security | CCF B · CORE A | Sep 13–17, 2027 | Tokyo, Japan | Paper: Jan 28 |
 | **[ICPP 2027](https://icpp2027.github.io/)** 🆕 | Systems/Architecture | CCF B · CORE B | Sep 13–17, 2027 | Sapporo, Japan | — |
-| **[UbiComp/ISWC 2027](https://sigchi.org/events/ubicomp-2027/)** | HCI | CCF A | Oct 3–7, 2027 | Seoul, Republic of Korea | — |
+| **[UbiComp/ISWC 2027](https://www.ubicomp.org/ubicomp-iswc-2027/)** | HCI | CCF A | Oct 3–7, 2027 | Seoul, Republic of Korea | — |
 | **[ICCV 2027](https://iccv.thecvf.com/Conferences/2027)** | AI/ML | CCF A · CORE A* | Oct 5–7, 2027 | Hong Kong, China | Paper: Mar 11 |
 | **[PG 2027](https://pacificgraphics2027.github.io/)** | Graphics/Multimedia | CCF B | Oct 10–13, 2027 | Hong Kong, China | — |
 | **[ISMAR 2027](https://www.ieeeismar.net/2027/)** | Graphics/Multimedia | CCF B · CORE A* | Oct 11–15, 2027 | Kobe, Japan | Paper: Mar 15 |
@@ -83,14 +83,14 @@ _Last updated: January 1, 2027_
 | **[SecureComm 2027](https://securecomm.eai-conferences.org/2027/)** | Security | CCF C · CORE C | Oct 15–18, 2027 | Hefei, China | Paper: Feb 1 |
 | **[ISSRE 2027](https://conf.researchr.org/home/issre-2027)** | Software Eng. | CCF B · CORE A | Oct 19–22, 2027 | Taipa, Macao SAR, China | — |
 | **[ASSETS 2027](https://assets27.sigaccess.org/)** 🆕 | HCI | CCF C · CORE A | Oct 24–27, 2027 | Tokyo, Japan | — |
-| **[WISE 2027](https://www.wise-conferences.org/2027/index.html)** 🆕 | Databases/Data Mining | CCF B · CORE B | Nov 1–5, 2027 | Hangzhou, China | — |
+| **[WISE 2027](https://www.wise-conferences.org/2027/index.html)** | Databases/Data Mining | CCF B · CORE B | Nov 1–5, 2027 | Hangzhou, China | — |
 | **[ACM MM 2027](https://2027.acmmm.org/)** | Graphics/Multimedia | CCF A · CORE A* | Nov 8–12, 2027 | Hong Kong SAR, China | — |
 | **[ICIP 2027](https://2027.ieeeicip.org/)** | Graphics/Multimedia | CCF C · CORE B | Nov 29 – Dec 3, 2027 | Singapore | Paper: Mar 31 |
 | **[ACM SIGGRAPH ASIA 2027](https://asia.siggraph.org/2026/about-the-event/siggraph-asia-2027/)** | Graphics/Multimedia | CORE A* | Nov 30 – Dec 3, 2027 | Tokyo International Forum, Tokyo, Japan | — |
 | **[Middleware 2027](https://middleware-conf.github.io/2027/)** | Software Eng. | CCF B · CORE A | Dec 13–17, 2027 | Kyoto, Japan | Paper: Jun 4 |
 | **[ICASSP 2028](https://2028.ieeeicassp.org/)** | Graphics/Multimedia | CCF B · CORE B | May 28 – Jun 2, 2028 | Tokyo, Japan | — |
-| **[PODS 2028](https://2028.sigmod.org/calls/pods-research/)** 🆕 | Databases/Data Mining | CCF B · CORE A* | Jun 17–23, 2028 | Seoul, South Korea | Paper: Jun 2 |
-| **[SIGMOD 2028](https://2028.sigmod.org/)** 🆕 | Databases/Data Mining | CCF A · CORE A* | Jun 17–23, 2028 | Seoul, South Korea | Paper: Jan 17 |
+| **[PODS 2028](https://2028.sigmod.org/calls/pods-research/)** | Databases/Data Mining | CCF B · CORE A* | Jun 17–23, 2028 | Seoul, South Korea | Paper: Jun 2 |
+| **[SIGMOD 2028](https://2028.sigmod.org/)** | Databases/Data Mining | CCF A · CORE A* | Jun 17–23, 2028 | Seoul, South Korea | Paper: Jan 17 |
 
 [⬆️ Back to top](#)
 
@@ -101,9 +101,9 @@ _Last updated: January 1, 2027_
 | **[AI Conf Asia](https://aiconf.asia)** | data | Jan 9–10, 2027 | Kathmandu, Nepal | — |
 | **[FUN OCaml](https://fun-ocaml.com)** | opensource | Jan 25–26, 2027 | Bangalore, India 🌐 | — |
 | **[ChurConf](https://kr.churconf.com)** | java | Apr 3, 2027 | Seoul, South Korea | — |
-| **[AI Coding Summit Asia](https://aicodingsummit.com/asia)** | data | Apr 15–19, 2027 | Singapore, Singapore | [CFP: Jan 12](https://gitnation.com/events/ai-coding-summit-singapore-2027/cfp) ⏰ 11d |
+| **[AI Coding Summit Asia](https://aicodingsummit.com/asia)** | data | Apr 15–19, 2027 | Singapore, Singapore | [CFP: Jan 12](https://gitnation.com/events/ai-coding-summit-singapore-2027/cfp) ⏰ 10d |
 | **[GENAIX: Global Generative & Agentic AI Summit](https://genaixworld.com)** | general | Apr 15–16, 2027 | Singapore, Singapore | — |
-| **[React Summit Asia](https://reactsummit.asia)** | javascript | Apr 15–19, 2027 | Singapore, Singapore | [CFP: Jan 4](https://gitnation.com/events/react-summit-asia/cfp) ⏰ 3d |
+| **[React Summit Asia](https://reactsummit.asia)** | javascript | Apr 15–19, 2027 | Singapore, Singapore | [CFP: Jan 4](https://gitnation.com/events/react-summit-asia/cfp) ⏰ 2d |
 | **[Great International Developer Summit (GIDS)](https://developersummit.com)** | general | Apr 27–30, 2027 | Bangalore, India | — |
 | **[International Conference on Cybersecurity, AI & Future Digital Infrastructure](https://cyberfuture2027.com)** | security | Jun 9–11, 2027 | Singapore, Singapore | — |
 | **[International Conference on Robotics, Artificial Intelligence and Autonomous Systems](https://icraias2027.com)** | general | Jun 9–11, 2027 | Singapore, Singapore | — |

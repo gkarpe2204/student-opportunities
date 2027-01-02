@@ -1,8 +1,8 @@
 # 🌍 Student opportunities — Location TBA
 
-62 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (186) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (155) · [Asia](asia.md) (78) · [Middle East & Africa](middle-east-africa.md) (7) · [Oceania](oceania.md) (11) · [Online](online.md) (46) · [Location TBA](location-tba.md) (62) · [Other](other.md) (5)
+62 upcoming · [← All regions](../README.md) · Other regions: [North America](north-america.md) (187) · [Latin America & Caribbean](latin-america-caribbean.md) (9) · [Europe](europe.md) (156) · [Asia](asia.md) (78) · [Middle East & Africa](middle-east-africa.md) (7) · [Oceania](oceania.md) (11) · [Online](online.md) (47) · [Location TBA](location-tba.md) (62) · [Other](other.md) (4)
 
-_Last updated: January 1, 2027_
+_Last updated: January 2, 2027_
 
 ## 🎓 Student & Diversity Conferences
 
@@ -53,7 +53,6 @@ _Last updated: January 1, 2027_
 
 | Hackathon | Dates | Location | Deadline | Format & focus |
 |---|---|---|---|---|
-| **[Interlake Programming Club 2026 Winter Hackathon](https://ipc-26-winter-hackathon.devpost.com/)** | Jan 2–4, 2027 | Interlake High School | — | In-person, Beginner Friendly, Cybersecurity |
 | **[QTigerTraceX](https://qtigertracex.devpost.com/)** | Jan 2–4, 2027 | Chennai- tamilnadu | — | In-person, Low/No Code, Machine Learning/AI, ₹ 30,000 in prizes |
 | **[CODE-A-THON 2.0](https://code-a-thon-2-0.devpost.com/)** 🆕 | Jan 6–7, 2027 | Knowledge Institute of Technology (KIOT) | — | In-person, Beginner Friendly, Open Ended |
 | **[CureHacks 2027](https://curehacks-2027.devpost.com/)** 🆕 | Jan 9–10, 2027 | The Fallser Club | — | In-person, Beginner Friendly, Health, $1,750 in prizes |
@@ -75,6 +74,7 @@ _Last updated: January 1, 2027_
 | **[Civic Hacks 2027](https://civic-hacks-2027-32027.devpost.com/)** | Feb 20–21, 2027 | Boston University- CDS | — | In-person, Databases, Machine Learning/AI, $300 in prizes |
 | **[Ticket to Hack 2027 @ UVA](https://ticket-to-hack.devpost.com/)** | Feb 20–21, 2027 | Rice Hall | — | In-person, Beginner Friendly, Music/Art |
 | **[ATM: Agents, Trust & Money \| Agentic Payments Hackathon Toronto 2.0](https://atmhackathon.devpost.com/)** | Feb 21–28, 2027 | Highline Beta Hub | — | In-person, Blockchain, Fintech, $CAD 2,223 in prizes |
+| **[TGH Innovation Sprint](https://tgh-innovation-sprint.devpost.com/)** 🆕 | Feb 23, 2027 | TGH Innovation Center | — | In-person, Beginner Friendly, Health |
 | **[ Mission AIRA A27](https://mission-aira-a27.devpost.com/)** 🆕 | Feb 25–27, 2027 | ADITYA DEGREE COLLEGE KAKINADA  | — | In-person, IoT, Gaming, ₹ 300,000 in prizes |
 | **[HackTCNJ 2027](https://hacktcnj-2027.devpost.com/)** | Feb 27–28, 2027 | The College of New Jersey  | — | In-person, Beginner Friendly, Cybersecurity |
 | **[Tech to Treasure Hackathon](https://techtotreasure.devpost.com/)** | Mar 3–10, 2027 | Tully Community Branch Library | — | In-person, Beginner Friendly, Education, $450 in prizes |

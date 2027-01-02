@@ -1,35 +1,7 @@
 {
- "updated": "2027-01-01",
- "count": 559,
+ "updated": "2027-01-02",
+ "count": 561,
  "conferences": [
-  {
-   "name": "Interloop AI Hackathon",
-   "url": "https://interloop-ai-hackathon.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2027-01-01",
-   "end": "2027-01-07",
-   "location": "Gurugram, Delhi NCR (Exact Venue TBA)",
-   "country": "Delhi NCR",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "In-person",
-    "Cybersecurity",
-    "E-commerce/Retail",
-    "₹ 65,000 in prizes"
-   ],
-   "rank": "",
-   "notes": "Hosted by Interloop Consulting",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-04",
-   "id": "interloop-ai-hackathon-2027",
-   "region": "Other",
-   "state": ""
-  },
   {
    "name": "FrostByte",
    "url": "https://frost-byte.devpost.com/",
@@ -56,33 +28,6 @@
    "first_seen": "2026-12-03",
    "id": "frostbyte-2027",
    "region": "Online",
-   "state": ""
-  },
-  {
-   "name": "Interlake Programming Club 2026 Winter Hackathon",
-   "url": "https://ipc-26-winter-hackathon.devpost.com/",
-   "category": "hackathon",
-   "source": "devpost",
-   "start": "2027-01-02",
-   "end": "2027-01-04",
-   "location": "Interlake High School",
-   "country": "Location TBA",
-   "online": false,
-   "deadline": null,
-   "deadline_label": "",
-   "deadline_url": "",
-   "topics": [
-    "In-person",
-    "Beginner Friendly",
-    "Cybersecurity"
-   ],
-   "rank": "",
-   "notes": "Hosted by Interlake Programming Club",
-   "funding": "",
-   "dates_auto": false,
-   "first_seen": "2026-12-18",
-   "id": "interlake-programming-club-winter-hackathon-2027",
-   "region": "Location TBA",
    "state": ""
   },
   {
@@ -1581,6 +1526,33 @@
    "first_seen": "2026-11-07",
    "id": "h-a-r-d-hack-2027",
    "region": "Location TBA",
+   "state": ""
+  },
+  {
+   "name": "HackEMinds 2027",
+   "url": "https://hackeminds2027.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "location": "",
+   "country": "Online",
+   "online": true,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "Online",
+    "Beginner Friendly",
+    "DevOps"
+   ],
+   "rank": "",
+   "notes": "Hosted by MakEMinds",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2027-01-02",
+   "id": "hackeminds-2027",
+   "region": "Online",
    "state": ""
   },
   {
@@ -3805,6 +3777,33 @@
    "id": "fast-2027",
    "region": "North America",
    "state": "Washington"
+  },
+  {
+   "name": "TGH Innovation Sprint",
+   "url": "https://tgh-innovation-sprint.devpost.com/",
+   "category": "hackathon",
+   "source": "devpost",
+   "start": "2027-02-23",
+   "end": "2027-02-23",
+   "location": "TGH Innovation Center",
+   "country": "Location TBA",
+   "online": false,
+   "deadline": null,
+   "deadline_label": "",
+   "deadline_url": "",
+   "topics": [
+    "In-person",
+    "Beginner Friendly",
+    "Health"
+   ],
+   "rank": "",
+   "notes": "Hosted by BŪP INNO",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2027-01-02",
+   "id": "tgh-innovation-sprint-2027",
+   "region": "Location TBA",
+   "state": ""
   },
   {
    "name": "ConFoo Montreal",
@@ -11641,7 +11640,7 @@
    "location": "Athens, Greece",
    "country": "Greece",
    "online": false,
-   "deadline": "2027-01-01",
+   "deadline": "2027-02-01",
    "deadline_label": "Paper",
    "deadline_url": "",
    "topics": [
@@ -12341,7 +12340,7 @@
   },
   {
    "name": "UbiComp/ISWC 2027",
-   "url": "https://sigchi.org/events/ubicomp-2027/",
+   "url": "https://www.ubicomp.org/ubicomp-iswc-2027/",
    "category": "academic",
    "source": "ccfddl",
    "start": "2027-10-03",
@@ -12437,6 +12436,31 @@
    "first_seen": "2026-11-07",
    "id": "iccv-2027",
    "region": "Asia",
+   "state": ""
+  },
+  {
+   "name": "ICMI 2027",
+   "url": "https://icmi.acm.org/2027/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-10-05",
+   "end": "2027-10-07",
+   "location": "Rapperswil-Jona, Switzerland",
+   "country": "Switzerland",
+   "online": false,
+   "deadline": "2027-04-22",
+   "deadline_label": "Paper",
+   "deadline_url": "",
+   "topics": [
+    "HCI"
+   ],
+   "rank": "CCF C · CORE B",
+   "notes": "ACM International Conference on Multimodal Interaction",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2027-01-02",
+   "id": "icmi-2027",
+   "region": "Europe",
    "state": ""
   },
   {
@@ -13268,6 +13292,31 @@
    "first_seen": "2026-11-07",
    "id": "w-jax-2027",
    "region": "Europe",
+   "state": ""
+  },
+  {
+   "name": "ISS 2027",
+   "url": "https://iss.acm.org/2027/",
+   "category": "academic",
+   "source": "ccfddl",
+   "start": "2027-11-13",
+   "end": "2027-11-17",
+   "location": "Banff, Canada",
+   "country": "Canada",
+   "online": false,
+   "deadline": "2027-02-18",
+   "deadline_label": "Paper",
+   "deadline_url": "",
+   "topics": [
+    "HCI"
+   ],
+   "rank": "CCF B",
+   "notes": "ACM International Conference on Interactive Surfaces and Spaces",
+   "funding": "",
+   "dates_auto": false,
+   "first_seen": "2027-01-02",
+   "id": "iss-2027",
+   "region": "North America",
    "state": ""
   },
   {
